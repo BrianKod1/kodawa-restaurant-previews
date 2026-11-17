@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 47,
-    "institutionName": "ONE°15 Marina Sentosa Cove",
-    "slug": "one15-marina-sentosa-cove",
-    "institutionType": "integrated yacht marina and waterfront hospitality destination",
-    "sector": "marina-hospitality",
-    "canonicalPath": "khds/research/institutions/marina-hospitality/one15-marina-sentosa-cove/",
+    "caseNumber": 48,
+    "institutionName": "Whistler Blackcomb",
+    "slug": "whistler-blackcomb",
+    "institutionType": "integrated alpine ski resort and mountain-access hospitality system",
+    "sector": "mountain-resort-hospitality",
+    "canonicalPath": "khds/research/institutions/mountain-resort-hospitality/whistler-blackcomb/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 48,
+  "expectedNextCase": 49,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-47-one15-marina-sentosa-cove/publication.json",
+    "journalPath": "khds/staging/case-48-whistler-blackcomb/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-11-12T18:02:14.422Z",
-    "contentDigest": "ef76a205c91e6b30a54c3caca7cd9f1ae2d44b7f45450af685ee5bfdc974a9ac",
+    "approvedAt": "2026-11-17T13:21:26.310Z",
+    "contentDigest": "83913f80aef180bd404d8ae562fae7f49f8163e72d285b7379230c96055f7020",
     "controlChanges": []
   },
   "historyReconciliation": {

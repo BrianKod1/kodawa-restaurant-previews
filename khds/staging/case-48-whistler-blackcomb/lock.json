@@ -1,0 +1,27 @@
+{
+  "caseNumber": 48,
+  "institutionName": "Whistler Blackcomb",
+  "slug": "whistler-blackcomb",
+  "institutionType": "integrated alpine ski resort and mountain-access hospitality system",
+  "sector": "mountain-resort-hospitality",
+  "canonicalPath": "khds/research/institutions/mountain-resort-hospitality/whistler-blackcomb/",
+  "stagingPath": "khds/staging/case-48-whistler-blackcomb",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-11-17T13:04:23.687Z",
+  "baseCommit": "6405700bd0a8c0013957c9682a1296c27c1fe690"
+}

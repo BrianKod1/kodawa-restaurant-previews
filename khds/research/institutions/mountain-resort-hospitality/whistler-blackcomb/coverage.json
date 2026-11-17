@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "How does a guest discover usable mountain inventory when operating state, entitlement and guest ability differ?",
+      "scopeChange": "Discovery is treated as usable-state discovery rather than resort discovery alone.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S11"
+      ],
+      "observations": [
+        {
+          "text": "Whistler and Blackcomb can have different operating states inside one resort.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "text": "Published acreage is different from live usable terrain.",
+          "sources": [
+            "S1",
+            "S3"
+          ]
+        },
+        {
+          "text": "Lift operation can diverge from terrain availability.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "text": "Pass and ticket products have different access rules.",
+          "sources": [
+            "S5",
+            "S6"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Live guest counts are not public.",
+        "Internal pass/lift/terrain state architecture is unknown.",
+        "Guest understanding of mountain-state differences is not established."
+      ],
+      "rating": "partial",
+      "reason": "Discovery structure is clear, but live capacity and internal orchestration remain incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "reservation",
+      "question": "What does each reservation or access product actually secure?",
+      "scopeChange": "Reservation is treated as multiple independent entitlements and prerequisites.",
+      "sources": [
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "observations": [
+        {
+          "text": "Lift-ticket inventory and passholder access are separate states.",
+          "sources": [
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "Mobile lift access requires technical activation.",
+          "sources": [
+            "S7"
+          ]
+        },
+        {
+          "text": "Lesson booking does not include every prerequisite.",
+          "sources": [
+            "S8"
+          ]
+        },
+        {
+          "text": "Parking can require its own reservation/carpool state.",
+          "sources": [
+            "S10"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Ticket-capacity thresholds are unknown.",
+        "Lesson capacity logic is not public.",
+        "Cross-product recovery ownership is unknown."
+      ],
+      "rating": "partial",
+      "reason": "Parallel commercial commitments are explicit, but internal allocation and recovery remain incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "How must entitlement, activation, equipment, parking and mountain state align before arrival?",
+      "scopeChange": "Pre-arrival is treated as synchronized guest and mountain readiness.",
+      "sources": [
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S7",
+        "S8",
+        "S9",
+        "S10"
+      ],
+      "observations": [
+        {
+          "text": "Published hours remain subject to weather and conditions.",
+          "sources": [
+            "S2",
+            "S3"
+          ]
+        },
+        {
+          "text": "Pass-date validity must be checked before travel.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "text": "Mobile access, equipment and lesson location are separate readiness states.",
+          "sources": [
+            "S7",
+            "S8",
+            "S9"
+          ]
+        },
+        {
+          "text": "Parking state can alter the arrival plan.",
+          "sources": [
+            "S10"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Mobile activation failure rates are unknown.",
+        "Rental stockout rates are unknown.",
+        "Wrong-base arrival frequency is unknown."
+      ],
+      "rating": "partial",
+      "reason": "Readiness separation is strong, but failure frequencies and recovery are incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "arrival",
+      "question": "How does physical arrival become usable mountain access?",
+      "scopeChange": "Arrival is treated as activation of access, location and readiness rather than physical presence.",
+      "sources": [
+        "S2",
+        "S3",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11"
+      ],
+      "observations": [
+        {
+          "text": "Physical arrival does not equal activated mountain access.",
+          "sources": [
+            "S7",
+            "S8"
+          ]
+        },
+        {
+          "text": "Base location and parking remain independent arrival states.",
+          "sources": [
+            "S2",
+            "S10"
+          ]
+        },
+        {
+          "text": "Lesson check-in depends on timing and correct location.",
+          "sources": [
+            "S8"
+          ]
+        },
+        {
+          "text": "Target terrain may be unavailable despite valid lift entry.",
+          "sources": [
+            "S3",
+            "S11"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Lift-gate rejection rates are unknown.",
+        "Credential recovery time is unknown.",
+        "Equipment fitting delays are unknown."
+      ],
+      "rating": "partial",
+      "reason": "Arrival-state decomposition is clear, but operational performance remains incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "stay",
+      "question": "How does the resort-day state evolve while terrain, lift, weather and safety change?",
+      "scopeChange": "Stay is treated as time-varying mountain use rather than a stable resort-day product.",
+      "sources": [
+        "S3",
+        "S4",
+        "S11",
+        "S16",
+        "S17",
+        "S19"
+      ],
+      "observations": [
+        {
+          "text": "Terrain can change by time and condition during the resort day.",
+          "sources": [
+            "S16"
+          ]
+        },
+        {
+          "text": "Lift and terrain state can diverge.",
+          "sources": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "text": "Village and alpine weather can differ.",
+          "sources": [
+            "S19"
+          ]
+        },
+        {
+          "text": "Backcountry access has separate route and safety state.",
+          "sources": [
+            "S17"
+          ]
+        }
+      ],
+      "unanswered": [
+        "State-change disruption frequency is unknown.",
+        "Guest rerouting performance is unknown.",
+        "Cross-domain recovery ownership is not public."
+      ],
+      "rating": "partial",
+      "reason": "On-mountain state variability is clear, but recovery performance is incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "dining",
+      "question": "How does dining depend on access, location, reservation and mountain state?",
+      "scopeChange": "Dining is treated as a location- and access-dependent hospitality state.",
+      "sources": [
+        "S2",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S18",
+        "S20",
+        "S21"
+      ],
+      "observations": [
+        {
+          "text": "On-mountain restaurants require valid mountain access.",
+          "sources": [
+            "S2",
+            "S14",
+            "S15"
+          ]
+        },
+        {
+          "text": "Restaurant reservations and physical reachability are separate.",
+          "sources": [
+            "S14",
+            "S15"
+          ]
+        },
+        {
+          "text": "Mountain opening and restaurant opening can differ.",
+          "sources": [
+            "S2",
+            "S15"
+          ]
+        },
+        {
+          "text": "Base dining can remain available after mountain operation.",
+          "sources": [
+            "S20",
+            "S21"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Dining recovery after lift changes is unknown.",
+        "No-show handling caused by access disruption is unknown.",
+        "Reservation-system integration is not public."
+      ],
+      "rating": "partial",
+      "reason": "Mountain-dependent dining entitlement is explicit, but integration and recovery remain incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "departure",
+      "question": "How does the guest exit when terrain, lift and recovery states diverge?",
+      "scopeChange": "Departure is treated as dynamic exit and recovery rather than one closing time.",
+      "sources": [
+        "S2",
+        "S16",
+        "S17",
+        "S20",
+        "S21",
+        "S22",
+        "S23"
+      ],
+      "observations": [
+        {
+          "text": "Lift and terrain closing times can differ.",
+          "sources": [
+            "S2",
+            "S16"
+          ]
+        },
+        {
+          "text": "Normal upload can stop while recovery/download service remains active.",
+          "sources": [
+            "S22"
+          ]
+        },
+        {
+          "text": "Skiing can remain available while ski-out is unavailable.",
+          "sources": [
+            "S23"
+          ]
+        },
+        {
+          "text": "Base hospitality can continue after mountain operation ends.",
+          "sources": [
+            "S20",
+            "S21"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Download queue times are unknown.",
+        "Recovery performance is not public.",
+        "Guest-level compensation after disruption is unknown."
+      ],
+      "rating": "partial",
+      "reason": "Exit-state separation is clear, but recovery timing and outcomes remain incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "How does one resort identity span village, alpine and seasonal conditions?",
+      "scopeChange": "Atmosphere is treated as a cross-elevation, cross-season condition set.",
+      "sources": [
+        "S19",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S31"
+      ],
+      "observations": [
+        {
+          "text": "The resort identity spans mountain, village and community.",
+          "sources": [
+            "S24",
+            "S26",
+            "S29"
+          ]
+        },
+        {
+          "text": "Live cameras expose simultaneous visual-state differences across elevations.",
+          "sources": [
+            "S27"
+          ]
+        },
+        {
+          "text": "Village and alpine conditions can differ.",
+          "sources": [
+            "S19"
+          ]
+        },
+        {
+          "text": "Seasonal atmosphere changes while the resort identity remains unified.",
+          "sources": [
+            "S31"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Representative guest perception is not established.",
+        "Crowding differences across elevations are unknown.",
+        "The satisfaction impact of weather-state variation is unknown."
+      ],
+      "rating": "partial",
+      "reason": "Cross-environment atmosphere is strong, but lived-experience evidence remains incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "photography",
+      "question": "What does the visual record reveal about current versus curated mountain state?",
+      "scopeChange": "Photography is treated as both identity and incomplete operational evidence.",
+      "sources": [
+        "S4",
+        "S24",
+        "S27",
+        "S28",
+        "S30"
+      ],
+      "observations": [
+        {
+          "text": "Live cameras show multiple concurrent visual states.",
+          "sources": [
+            "S27"
+          ]
+        },
+        {
+          "text": "Curated photography contributes to mountain culture and identity.",
+          "sources": [
+            "S30"
+          ]
+        },
+        {
+          "text": "Photo locations can depend on lift/gondola access.",
+          "sources": [
+            "S28"
+          ]
+        },
+        {
+          "text": "Visible terrain may remain closed operationally.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Image-selection methodology is not public.",
+        "Representativeness of crowding and visibility is unknown.",
+        "Visual treatment of disruption is incomplete."
+      ],
+      "rating": "partial",
+      "reason": "Visual-state separation is clear, but representativeness remains incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    },
+    {
+      "dimension": "story",
+      "question": "How does one story of home and adventure coexist with condition-dependent operations?",
+      "scopeChange": "Story includes community, legacy and the gap between narrative unity and operating-state unity.",
+      "sources": [
+        "S2",
+        "S3",
+        "S4",
+        "S24",
+        "S25",
+        "S26",
+        "S29",
+        "S30"
+      ],
+      "observations": [
+        {
+          "text": "The resort story extends beyond skiing into community, village and legacy.",
+          "sources": [
+            "S24",
+            "S25",
+            "S26",
+            "S29"
+          ]
+        },
+        {
+          "text": "Two mountains are narratively connected while operating states remain distinct.",
+          "sources": [
+            "S25"
+          ]
+        },
+        {
+          "text": "Operational mountain state can diverge from the unified story.",
+          "sources": [
+            "S2",
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "text": "Photography and community participate in institutional storytelling.",
+          "sources": [
+            "S30"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Internal architecture behind cross-product continuity is not public.",
+        "Cross-domain recovery performance is unknown.",
+        "Journey-level economics remain unverified."
+      ],
+      "rating": "partial",
+      "reason": "The integrated mountain story is strong, but the operating architecture behind it remains incomplete.",
+      "nextEvidence": "Seek direct evidence on internal orchestration, failure handling, recovery performance and guest-level outcomes."
+    }
+  ]
+}
