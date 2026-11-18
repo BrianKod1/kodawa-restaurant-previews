@@ -312,6 +312,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-48-whistler-blackcomb/publication.json"
+    },
+    {
+      "caseNumber": 49,
+      "institutionName": "Robben Island Museum",
+      "slug": "robben-island-museum",
+      "institutionType": "Island heritage museum and guided former-prison visitor destination",
+      "sector": "heritage-museums",
+      "canonicalPath": "khds/research/institutions/heritage-museums/robben-island-museum/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-49-robben-island-museum/publication.json"
     }
   ],
   "priorIdentities": [

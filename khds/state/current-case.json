@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 48,
-    "institutionName": "Whistler Blackcomb",
-    "slug": "whistler-blackcomb",
-    "institutionType": "integrated alpine ski resort and mountain-access hospitality system",
-    "sector": "mountain-resort-hospitality",
-    "canonicalPath": "khds/research/institutions/mountain-resort-hospitality/whistler-blackcomb/",
+    "caseNumber": 49,
+    "institutionName": "Robben Island Museum",
+    "slug": "robben-island-museum",
+    "institutionType": "Island heritage museum and guided former-prison visitor destination",
+    "sector": "heritage-museums",
+    "canonicalPath": "khds/research/institutions/heritage-museums/robben-island-museum/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 49,
+  "expectedNextCase": 50,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-48-whistler-blackcomb/publication.json",
+    "journalPath": "khds/staging/case-49-robben-island-museum/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-11-17T13:21:26.310Z",
-    "contentDigest": "83913f80aef180bd404d8ae562fae7f49f8163e72d285b7379230c96055f7020",
+    "approvedAt": "2026-11-18T17:54:03.111Z",
+    "contentDigest": "a4ecc811ea3a8e6779daa87db10ea5f5614030ea8c4812e82538adade2d40652",
     "controlChanges": []
   },
   "historyReconciliation": {

@@ -1,0 +1,12 @@
+<!-- KHDS {"caseNumber":49,"institutionName":"Robben Island Museum","slug":"robben-island-museum","institutionType":"Island heritage museum and guided former-prison visitor destination","sector":"heritage-museums","canonicalPath":"khds/research/institutions/heritage-museums/robben-island-museum/"} -->
+# Story and interpretation
+
+**Question.** How does the published route help visitors connect individual landmarks to the history of political imprisonment?
+
+The booking description introduces the history of family and lawyer visits during the walk from the harbour. The standard itinerary later identifies the Bluestone Quarry and the Maximum Security Prison and describes the viewing of Nelson Mandela's cell as the culmination of the visit. The first historical cue is available to a visitor reading the booking page before departure. [Robben Island Museum Tour](https://robbenisland.plankton.mobi/event/6334e42d-2237-ec11-80db-0cc47a93d288) / [Tour Types](https://www.robben-island.org.za/tour-types/)
+
+The museum's account of the prison gives the quarry a specific role in the story. Political and common-law prisoners built the prison in the early 1960s using material from the Jan van Riebeeck and Bluestone quarries. Read together, the itinerary and the prison description allow a visitor to connect the source of the stone, the people who worked it and the building in which people were confined. The published itinerary alone does not establish that a guide makes that connection on every tour. [Maximum Security Prison](https://www.robben-island.org.za/maximum-security-prison/) / [Tour Types](https://www.robben-island.org.za/tour-types/)
+
+**Access to the story.** A Deaf visitor can read the harbour account before travelling. The FAQ also describes arrangements for bringing an interpreter. A field question remains at the quarry and prison: when a guide points out a feature while speaking, can the visitor see both the feature and the interpreter, and is there time to look between them? [Frequently Asked Questions](https://www.robben-island.org.za/frequently-asked-questions/)
+
+**Coverage: partial.** The written account supports a connection between sites. To assess delivery, document one guide's explanation at a named stop, the physical feature it refers to, and the forms in which visitors receive it. Attribute observations to that visit. Visitor understanding and emotional response require evidence from visitors themselves.

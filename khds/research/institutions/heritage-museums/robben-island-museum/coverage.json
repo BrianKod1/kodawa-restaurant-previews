@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can a visitor identify the departure point and official ticket route before choosing a sailing?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "The Visit Us header links to Plankton, while body ticket links lead to a demonstration site beside a California address and dollar prices.",
+          "sources": [
+            "S01"
+          ]
+        },
+        {
+          "text": "Tour Types identifies the Cape Town departure point and gives fares in rand.",
+          "sources": [
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which route do first-time visitors actually follow?"
+      ],
+      "rating": "partial",
+      "reason": "The conflicts are visible; their effect on visitors is unmeasured.",
+      "nextEvidence": "Observe first-time visitors locating the departure point and selecting a ticket link."
+    },
+    {
+      "dimension": "reservation",
+      "question": "Can visitors choose a sailing and determine how to secure places for their party, including an interpreter?",
+      "scopeChange": "None",
+      "sources": [
+        "S04",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "On November 18 the November 30 11:00 fare selector offered adult and child quantities, directed infant tickets to the venue, and showed no interpreter category in the visible list.",
+          "sources": [
+            "S04"
+          ]
+        },
+        {
+          "text": "The FAQ permits an accompanying sign-language interpreter without an additional admission charge and directs arrangements through DeafSA Western Cape.",
+          "sources": [
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Who issues the companion place and links it to the same sailing?"
+      ],
+      "rating": "partial",
+      "reason": "The session reached ticket quantities. Later screens and staff procedures were not inspected.",
+      "nextEvidence": "Inspect fare descriptions and later booking steps and confirm the companion-ticket procedure with the operator."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "What can visitors establish about timing, transfers and disruption before travelling?",
+      "scopeChange": "None",
+      "sources": [
+        "S03",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "Visitors are instructed to arrive 30 minutes before departure. The gate closes 10 minutes before sailing.",
+          "sources": [
+            "S03"
+          ]
+        },
+        {
+          "text": "The published standard route includes a walk between the harbour and buses.",
+          "sources": [
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What transfer equipment and assistance apply to a selected boat and bus, including after a vessel change?"
+      ],
+      "rating": "partial",
+      "reason": "Published timings and route descriptions leave sailing-specific access unresolved.",
+      "nextEvidence": "Verify both boarding points and the process for communicating a substitution."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Between disembarkation and meeting the guide, what helps a visitor find the bus and understand the first historic buildings?",
+      "scopeChange": "None",
+      "sources": [
+        "S02",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "Visitors pass former family and lawyer visiting buildings on the way to the buses. The itinerary places the guide introduction aboard the bus.",
+          "sources": [
+            "S02",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Where do visitors on standard and assisted routes first receive directions and historical interpretation?"
+      ],
+      "rating": "partial",
+      "reason": "The itinerary identifies the sequence. On-site delivery was not observed.",
+      "nextEvidence": "Trace one arrival and document the first directions, historical explanation and guide handoff."
+    },
+    {
+      "dimension": "stay",
+      "question": "How does the guided route connect the island's historic sites, and what can a visitor learn if part of the route or narration is inaccessible?",
+      "scopeChange": "None",
+      "sources": [
+        "S02",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The tour lists Bluestone Quarry and the Maximum Security Prison.",
+          "sources": [
+            "S02"
+          ]
+        },
+        {
+          "text": "The museum attributes construction of the prison to prisoners using materials from two island quarries, including Bluestone.",
+          "sources": [
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How does a guide explain that connection, and what account reaches visitors unable to enter a space?"
+      ],
+      "rating": "partial",
+      "reason": "The site descriptions support the connection. Narration and accessible circulation remain unverified.",
+      "nextEvidence": "Document one quarry stop and one prison stop on the same guided visit."
+    },
+    {
+      "dimension": "dining",
+      "question": "Can a visitor plan when and how to eat during a standard island tour, including someone who needs more time to move between stops?",
+      "scopeChange": "None",
+      "sources": [
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The FAQ describes a snack shop, says there is no restaurant, and permits visitors to bring food other than alcohol.",
+          "sources": [
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "When can visitors reach the shop or eat food they brought before regrouping?"
+      ],
+      "rating": "partial",
+      "reason": "Published food policy establishes provision but leaves break timing and physical access unresolved.",
+      "nextEvidence": "Record the break location, time allowance, shop access and regrouping point on one tour."
+    },
+    {
+      "dimension": "departure",
+      "question": "Before or during the tour, can a visitor identify when and where to rejoin the return ferry and how to obtain help if delayed?",
+      "scopeChange": "None",
+      "sources": [
+        "S03",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "The FAQ includes both crossings in the overall duration and limits early return to private charters.",
+          "sources": [
+            "S03"
+          ]
+        },
+        {
+          "text": "The advertised guided visit culminates at Nelson Mandela's cell.",
+          "sources": [
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Where and when do visitors regroup for return, and who confirms an assisted passenger has boarded?"
+      ],
+      "rating": "partial",
+      "reason": "The broad time commitment is documented; the return handoff was not observed.",
+      "nextEvidence": "Follow one group from the final stop to the ferry and record how visual and spoken instructions are delivered."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "What expectations does the museum establish before the crossing, and how does the transition from transport to a former prison appear in the public account?",
+      "scopeChange": "None",
+      "sources": [
+        "S04",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "The desktop booking screen paired a daylight photograph of a ferry at a quay with the tour title and departure location.",
+          "sources": [
+            "S04"
+          ]
+        },
+        {
+          "text": "The itinerary places historic visiting buildings on the walk before the guide introduction.",
+          "sources": [
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How do pace, sound and the opportunity to pause affect what visitors notice on arrival?"
+      ],
+      "rating": "partial",
+      "reason": "The sources establish advance presentation. Sensory conditions and visitor responses need field evidence.",
+      "nextEvidence": "Observe the harbour transfer and ask visitors which cues they noticed."
+    },
+    {
+      "dimension": "photography",
+      "question": "What does the booking photograph help a visitor recognise, and what guidance is available to someone planning to take photographs?",
+      "scopeChange": "None",
+      "sources": [
+        "S04",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The vessel name Krotoa was legible in the booking photograph. The selected departure was identified by date and time.",
+          "sources": [
+            "S04"
+          ]
+        },
+        {
+          "text": "The FAQ permits personal cameras, excludes drones and tripods, and directs commercial photography enquiries to the museum.",
+          "sources": [
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What location-specific guidance is given about photographing people and prison interiors?"
+      ],
+      "rating": "partial",
+      "reason": "One booking image and the public equipment rules were inspected.",
+      "nextEvidence": "Inspect notices and the guide briefing and record where additional instructions appear."
+    },
+    {
+      "dimension": "story",
+      "question": "How does the published route help visitors connect individual landmarks to the history of political imprisonment?",
+      "scopeChange": "None",
+      "sources": [
+        "S02",
+        "S04",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The public route introduces historic family and lawyer visits before the bus and culminates at Mandela's cell.",
+          "sources": [
+            "S02",
+            "S04"
+          ]
+        },
+        {
+          "text": "The prison description connects prisoner labour to stone from the island quarries.",
+          "sources": [
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How is the quarry-to-prison account delivered to visitors following a guide and an interpreter?"
+      ],
+      "rating": "partial",
+      "reason": "The published connection is documented. Delivery and visitor understanding remain open.",
+      "nextEvidence": "Record a guide explanation at a named stop and invite visitors to describe what they understood."
+    }
+  ]
+}

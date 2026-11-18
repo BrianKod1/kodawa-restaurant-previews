@@ -1,0 +1,27 @@
+{
+  "caseNumber": 49,
+  "institutionName": "Robben Island Museum",
+  "slug": "robben-island-museum",
+  "institutionType": "Island heritage museum and guided former-prison visitor destination",
+  "sector": "heritage-museums",
+  "canonicalPath": "khds/research/institutions/heritage-museums/robben-island-museum/",
+  "stagingPath": "khds/staging/case-49-robben-island-museum",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-11-18T16:42:25.663Z",
+  "baseCommit": "746de35c8769b300250c0be8df7f7cec2a6a1885"
+}

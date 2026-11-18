@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Visit Us",
+      "publisher": "Robben Island Museum",
+      "url": "https://www.robben-island.org.za/visit-us/",
+      "sections": "Museum location, fare examples, header and body ticket links",
+      "method": "Official page text and link destinations",
+      "limitations": "Visitor behaviour and booking losses were not measured.",
+      "accessedAt": "2026-11-18",
+      "sourceDate": "undated",
+      "accessDate": "2026-11-18",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "title": "Tour Types",
+      "publisher": "Robben Island Museum",
+      "url": "https://www.robben-island.org.za/tour-types/",
+      "sections": "Tour schedule, fares, harbour transfer and guided route",
+      "method": "Official page text",
+      "limitations": "Published itinerary. Equipment and assistance for a particular sailing remain unknown.",
+      "accessedAt": "2026-11-18",
+      "sourceDate": "undated",
+      "accessDate": "2026-11-18",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "title": "Frequently Asked Questions",
+      "publisher": "Robben Island Museum",
+      "url": "https://www.robben-island.org.za/frequently-asked-questions/",
+      "sections": "Interpreters, disability, tour duration, boarding, return and refund conditions",
+      "method": "Official page text",
+      "limitations": "Staff procedures, interpreter seat assignment and actual refund times remain unverified.",
+      "accessedAt": "2026-11-18",
+      "sourceDate": "undated",
+      "accessDate": "2026-11-18",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "title": "Robben Island Museum Tour",
+      "publisher": "Plankton Tickets",
+      "url": "https://robbenisland.plankton.mobi/event/6334e42d-2237-ec11-80db-0cc47a93d288",
+      "sections": "Desktop tour summary, November 19 and 30 calendars and timeslots, November 30 11:00 ticket quantities",
+      "method": "Rendered desktop browser, visual and accessibility inspection",
+      "limitations": "Initial text retrieval exposed only a support link. Desktop inspection reached fare selection. Fare descriptions, passenger details, payment and mobile display remain unverified.",
+      "accessedAt": "2026-11-18",
+      "sourceDate": "undated",
+      "accessDate": "2026-11-18",
+      "access": "partial"
+    },
+    {
+      "id": "S05",
+      "title": "Maximum Security Prison",
+      "publisher": "Robben Island Museum",
+      "url": "https://www.robben-island.org.za/maximum-security-prison/",
+      "sections": "Opening site description: location, construction by prisoners, quarry materials and prison layout",
+      "method": "Official page text inspected directly",
+      "limitations": "Historical building description. Current visitor circulation, guide narration, accessible rooms and time spent inside remain unverified.",
+      "accessedAt": "2026-11-18",
+      "sourceDate": "undated",
+      "accessDate": "2026-11-18",
+      "access": "inspected"
+    }
+  ]
+}
