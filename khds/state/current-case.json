@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 49,
-    "institutionName": "Robben Island Museum",
-    "slug": "robben-island-museum",
-    "institutionType": "Island heritage museum and guided former-prison visitor destination",
-    "sector": "heritage-museums",
-    "canonicalPath": "khds/research/institutions/heritage-museums/robben-island-museum/",
+    "caseNumber": 50,
+    "institutionName": "Sydney Opera House",
+    "slug": "sydney-opera-house",
+    "institutionType": "Multi-venue performing arts centre and visitor destination",
+    "sector": "performing-arts-hospitality",
+    "canonicalPath": "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 50,
+  "expectedNextCase": 51,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-49-robben-island-museum/publication.json",
+    "journalPath": "khds/staging/case-50-sydney-opera-house/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-11-18T17:54:03.111Z",
-    "contentDigest": "a4ecc811ea3a8e6779daa87db10ea5f5614030ea8c4812e82538adade2d40652",
+    "approvedAt": "2026-11-25T15:03:14.992Z",
+    "contentDigest": "078e49da6aea2974d7528396d84c5c6f5b870264b1579e5f1c239cf5c6a54ca9",
     "controlChanges": []
   },
   "historyReconciliation": {

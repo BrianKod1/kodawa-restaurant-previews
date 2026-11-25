@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can a guest discover a dated Auslan-interpreted performance?",
+      "scopeChange": "Followed one event listing for the December 2026 production.",
+      "rating": "partial",
+      "reason": "The event page provides an answer once a guest reaches it.",
+      "sources": [
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "The accessibility section identifies the interpreted session on 23 December at 7 pm and explains the reserved seating block.",
+          "sources": [
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How readily can a first-time visitor find the session from the general programme?"
+      ],
+      "nextEvidence": "Trace the public programme and accessible-performance index to the dated session."
+    },
+    {
+      "dimension": "reservation",
+      "question": "Can a guest select a seat with a view of the interpreter and the stage?",
+      "scopeChange": "Traced the Auslan booking link as far as its date-selection destination.",
+      "rating": "partial",
+      "reason": "The link destination was visible. Live inventory, seat labels and checkout were unverified.",
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "The event offers online and Box Office booking. Its Auslan link opens a date-selection URL carrying an access parameter.",
+          "sources": [
+            "S01",
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a guest identify an available interpreter-view seat before committing to it?"
+      ],
+      "nextEvidence": "Inspect the interactive session and seat selectors and record their labels before purchase."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "What times should a guest use to plan a 7 pm Concert Hall visit?",
+      "scopeChange": "Applied the listed Concert Hall intervals to one session.",
+      "rating": "partial",
+      "reason": "The event page supplies planning times. The message delivered to a ticket holder was unavailable.",
+      "sources": [
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "The published guidance implies usual foyer opening at 5:30 pm, recommended ticket collection by 6 pm and auditorium opening at 6:30 pm.",
+          "sources": [
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which times and entrance directions reach the guest directly?"
+      ],
+      "nextEvidence": "Inspect a redacted confirmation or pre-event message supplied with the ticket holder's permission."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Where does a guest using lift access obtain help reaching the Concert Hall?",
+      "scopeChange": "Traced the route from concourse guidance to the named staff meeting point.",
+      "rating": "partial",
+      "reason": "The published route identifies the handoff. Finding staff and reaching the seat were unobserved.",
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The event describes public lift access to the foyers. The mobility guide directs guests needing onward lift access to Front of House in the Level 1 Box Office foyer.",
+          "sources": [
+            "S01",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a first-time guest identify the meeting point and obtain onward assistance in time?"
+      ],
+      "nextEvidence": "Trace the route and record signage, time to locate staff and time to the auditorium."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can a guest use an accessible bathroom and return within the interval?",
+      "scopeChange": "Combined the production's interval duration with the Concert Hall facility location.",
+      "rating": "partial",
+      "reason": "Duration and location are public. They do not establish the elapsed time from a given seat.",
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The listing includes a 20-minute interval. The mobility guide locates accessible bathrooms on Level 3 of the Northern Foyers.",
+          "sources": [
+            "S01",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How much of the interval is spent travelling and waiting?"
+      ],
+      "nextEvidence": "Time the round trip from an identified seating section, recording any queue separately."
+    },
+    {
+      "dimension": "dining",
+      "question": "Can a guest obtain and finish refreshments before the performance resumes?",
+      "scopeChange": "Examined theatre-bar service for a ticketed Concert Hall attendee.",
+      "rating": "partial",
+      "reason": "The service window and consumption rule are documented. Session-specific throughput is unknown.",
+      "sources": [
+        "S01",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "The bar serves attendees during intervals. Purchases ordinarily stay in designated foyer spaces, and this event advertises a 20-minute break.",
+          "sources": [
+            "S01",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Is interval pre-ordering available for this session, and how long does collection take?"
+      ],
+      "nextEvidence": "Inspect the session-specific ordering options and time service and return to the seat during a comparable interval."
+    },
+    {
+      "dimension": "departure",
+      "question": "What determines the return courtesy-bus window?",
+      "scopeChange": "Related the Concert Hall schedule to the advertised performance duration.",
+      "rating": "partial",
+      "reason": "The estimated window cannot establish which bus an individual guest can reach.",
+      "sources": [
+        "S01",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The courtesy bus starts ten minutes after the actual finish and runs for 45 minutes. A 7 pm start and 140-minute duration imply a 9:20 pm finish if the show runs to time.",
+          "sources": [
+            "S01",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How long does a guest need to move from the auditorium to boarding?"
+      ],
+      "nextEvidence": "Record actual finish, any cloakroom or lift wait, arrival at pickup and boarding."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "What can the room design establish about the experience of an interpreted performance?",
+      "scopeChange": "Compared documented hall design with the event-specific seating provision.",
+      "rating": "partial",
+      "reason": "Design intent and seat provision leave the sightline during a particular scene unresolved.",
+      "sources": [
+        "S01",
+        "S06"
+      ],
+      "observations": [
+        {
+          "text": "The renewal account describes magenta acoustic reflectors and a lowered stage. The event separately advertises seats intended to give a view of both interpreter and actors.",
+          "sources": [
+            "S01",
+            "S06"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a patron follow the interpreter and stage action from the assigned position?"
+      ],
+      "nextEvidence": "Record a seat-specific observation with permission and invite a patron account of following a scene."
+    },
+    {
+      "dimension": "photography",
+      "question": "What photography instruction can a ticket holder find before arrival?",
+      "scopeChange": "Used the production's own visitor instructions.",
+      "rating": "partial",
+      "reason": "The event states the rule. Its communication along the physical entry route was unobserved.",
+      "sources": [
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "Photography and filming inside the venue require express authorization. The event lists phone-silencing instructions separately.",
+          "sources": [
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Where does a guest first encounter the rule, and which spaces does the sign identify?"
+      ],
+      "nextEvidence": "Record the wording and location of instructions on the approach to the Concert Hall."
+    },
+    {
+      "dimension": "story",
+      "question": "How does the visitor address connect to the history of Tubowgule?",
+      "scopeChange": "Traced the place named in event directions to the institution's historical account.",
+      "rating": "partial",
+      "reason": "The account is available online. Its presence in the ticket holder's ordinary journey is unverified.",
+      "sources": [
+        "S01",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "The event gives Bennelong Point as its address. The history identifies Woollarawarre Bennelong as a Wangal man and records colonial use of shell middens for building lime.",
+          "sources": [
+            "S01",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Where does a performance guest encounter this interpretation between booking and taking a seat?"
+      ],
+      "nextEvidence": "Trace event and confirmation links and record any credited interpretation along the physical route."
+    }
+  ]
+}

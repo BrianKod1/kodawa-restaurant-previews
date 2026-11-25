@@ -1,0 +1,27 @@
+{
+  "caseNumber": 50,
+  "institutionName": "Sydney Opera House",
+  "slug": "sydney-opera-house",
+  "institutionType": "Multi-venue performing arts centre and visitor destination",
+  "sector": "performing-arts-hospitality",
+  "canonicalPath": "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/",
+  "stagingPath": "khds/staging/case-50-sydney-opera-house",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-11-25T14:41:48.290Z",
+  "baseCommit": "debcfb1e3f00cc126069eb041bc90f10d78c8940"
+}

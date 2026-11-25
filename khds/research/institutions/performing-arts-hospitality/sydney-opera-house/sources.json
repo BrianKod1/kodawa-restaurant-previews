@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.sydneyoperahouse.com/theatre/christmas-carol-goes-wrong",
+      "accessDate": "2026-11-25",
+      "sourceDate": "Undated event listing for December 2026",
+      "method": "Read the event page, including accessibility and ticket pricing.",
+      "sections": "Accessibility, Auslan interpreted performance, audio description, ticket pricing, Filming and photography",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.sydneyoperahouse.com/events/book-now/285268/0?promoCode=ACCESS",
+      "accessDate": "2026-11-25",
+      "sourceDate": "Undated booking page",
+      "method": "Followed the Auslan booking link from S01 and inspected the destination URL and page text.",
+      "sections": "Date selection entry point. Seat inventory and checkout unverified.",
+      "access": "partial"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.sydneyoperahouse.com/visit/accessibility/mobility",
+      "accessDate": "2026-11-25",
+      "sourceDate": "Undated mobility guidance",
+      "method": "Read the official mobility page and inspected its Concert Hall lift instructions.",
+      "sections": "Accessible seating and the Level 1 Box Office foyer meeting point",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.sydneyoperahouse.com/visit/eat-drink/theatre-bars",
+      "accessDate": "2026-11-25",
+      "sourceDate": "Undated visitor information",
+      "method": "Read the official theatre-bars page covering service hours, admission and foyer consumption.",
+      "sections": "Concert Hall and Joan Sutherland Theatre Bars, Opening hours, Menus, Location and access",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.sydneyoperahouse.com/visit/getting-here/accessible-drop-off-courtesy-bus",
+      "accessDate": "2026-11-25",
+      "sourceDate": "Undated visitor transport guidance",
+      "method": "Read the official post-performance courtesy bus schedule for the Concert Hall.",
+      "sections": "Bus schedule, After performances, Joan Sutherland Theatre and Concert Hall",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://stories.sydneyoperahouse.com/renewing-an-icon/index.html",
+      "accessDate": "2026-11-25",
+      "sourceDate": "Retrospective on the Concert Hall renewal completed in July 2022",
+      "method": "Read the Opera House account of the acoustic reflectors, adjustable draping and lowered stage.",
+      "sections": "Enhanced acoustics provide better sound, Cutting-edge staging and theatre systems",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.sydneyoperahouse.com/our-story/tubowgule",
+      "accessDate": "2026-11-25",
+      "sourceDate": "Undated institutional history",
+      "method": "Read the Opera House account of the naming and physical transformation of Tubowgule.",
+      "sections": "Shell middens and lime production, Woollarawarre Bennelong and the naming of Bennelong Point",
+      "access": "inspected"
+    }
+  ]
+}

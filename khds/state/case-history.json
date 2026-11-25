@@ -323,6 +323,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-49-robben-island-museum/publication.json"
+    },
+    {
+      "caseNumber": 50,
+      "institutionName": "Sydney Opera House",
+      "slug": "sydney-opera-house",
+      "institutionType": "Multi-venue performing arts centre and visitor destination",
+      "sector": "performing-arts-hospitality",
+      "canonicalPath": "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-50-sydney-opera-house/publication.json"
     }
   ],
   "priorIdentities": [
