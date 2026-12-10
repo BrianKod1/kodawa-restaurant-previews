@@ -1,0 +1,12 @@
+<!-- KHDS {"caseNumber": 51, "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord", "slug": "eurostar-london-st-pancras-paris-gare-du-nord", "institutionType": "Cross-border high-speed passenger rail service", "sector": "international-rail-hospitality", "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/"} -->
+# Eurostar — London St Pancras International ↔ Paris Gare du Nord
+
+KHDS Case #51 examines a passenger who already arranged assistance and then changes to another direct train. The opening question is whether they can identify the help that applies to the replacement service, where to meet the team and how to establish who will meet them at destination.
+
+**Scope and method.** Public material inspected on 10 December 2026 includes Eurostar Help Centre guidance and Network Rail’s illustrated St Pancras station guide. Both route directions are considered. The station-environment and photographic observations cover London only. No ticket purchase, passenger interview, staff-system inspection or exchange was performed.
+
+**Findings.** Eurostar provides a ticket-change route and station-specific departure meeting points. Its guidance for wheelchair bookings and its general station meeting-point advice give different planning times. The articles reviewed do not show a passenger-specific acknowledgement that boarding and destination assistance transferred to a replacement service. Catering adds a separate question when the journey changes inside the published request window. See the [research synthesis](knowledge-extraction.md) for the proposed pilot and the evidence needed to test it.
+
+**Read the journey.** [Finding help](discovery.md) · [Exchanging the booking](reservation.md) · [Planning arrival time](pre-arrival.md) · [Meeting departure assistance](arrival.md) · [Onboard space](stay.md) · [Dining](dining.md) · [Destination assistance](departure.md).
+
+**Read the supporting analysis.** [Station communications](atmosphere.md) · [Photographic evidence](photography.md) · [Illustrative passenger story](story.md). All ten dimensions have partial coverage because each includes a passenger or operational question beyond the available public material. The [coverage register](coverage.json) gives the outstanding test for each question. Source IDs throughout resolve to the [source ledger](sources.json).

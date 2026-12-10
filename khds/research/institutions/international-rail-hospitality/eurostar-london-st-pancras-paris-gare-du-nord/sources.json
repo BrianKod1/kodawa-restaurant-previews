@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://help.eurostar.com/faq/uk-en/category/special-assistance",
+      "accessDate": "2026-12-10",
+      "sourceDate": "Undated help article",
+      "method": "Read the public Eurostar Help Centre page and checked the applicable route heading.",
+      "sections": "Assistance topic index and links to wheelchair booking and station meeting points",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://help.eurostar.com/faq/uk-en/question/I-m-making-a-wheelchair-booking-what-do-I-need-to-know",
+      "accessDate": "2026-12-10",
+      "sourceDate": "Undated help article",
+      "method": "Read the public Eurostar Help Centre page and checked the applicable route heading.",
+      "sections": "London-route section, passenger selector, boarding ramp, planning time and destination assistance",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://help.eurostar.com/faq/uk-en/question/Can-I-change-my-booking",
+      "accessDate": "2026-12-10",
+      "sourceDate": "Undated help article",
+      "method": "Read the public Eurostar Help Centre page and checked the applicable route heading.",
+      "sections": "General ticket exchange terms and Manage your booking entry point",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://help.eurostar.com/faq/uk-en/question/What-happens-if-Eurostar-cancels-my-train",
+      "accessDate": "2026-12-10",
+      "sourceDate": "Undated help article",
+      "method": "Read the public Eurostar Help Centre page and checked the applicable route heading.",
+      "sections": "Notification, refund and exchange choices",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://help.eurostar.com/faq/uk-en/question/Where-can-I-find-the-assistance-meeting-points-at-your-stations-and-what-time-do-I-need-to-arrive",
+      "accessDate": "2026-12-10",
+      "sourceDate": "Undated help article",
+      "method": "Read the public Eurostar Help Centre page and checked the applicable route heading.",
+      "sections": "London St Pancras and Paris Gare du Nord departure entries",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://help.eurostar.com/faq/us-en/question/Can-I-choose-my-seat",
+      "sourceDate": "Undated FAQ",
+      "accessDate": "2026-12-10",
+      "method": "Read the London-route section of the Help Centre article.",
+      "sections": "Seat selection and alternative assignments",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://help.eurostar.com/faq/us-en/question/Is-food-and-drink-available-on-board",
+      "sourceDate": "Undated FAQ",
+      "accessDate": "2026-12-10",
+      "method": "Read the London-route catering instructions.",
+      "sections": "At-seat service, train-specific cafe locations and dietary requests",
+      "access": "inspected"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.networkrail.co.uk/wp-content/uploads/2022/11/London-St-Pancras-accessible-station-guide.pdf",
+      "sourceDate": "PDF metadata dated 4 March 2026",
+      "accessDate": "2026-12-10",
+      "method": "Read the official station guide and visually inspected rendered page 30.",
+      "sections": "Pages 8 and 30–31: Eurostar platform access, customer information screens, announcements and help points",
+      "access": "inspected"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<!-- KHDS {"caseNumber": 51, "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord", "slug": "eurostar-london-st-pancras-paris-gare-du-nord", "institutionType": "Cross-border high-speed passenger rail service", "sector": "international-rail-hospitality", "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/"} -->
+# The question at the gate
+
+Imagine a passenger who has arranged help getting off in Paris. Eurostar cancels the London departure and the passenger accepts a later train. The cancellation FAQ explains the exchange option (S04). The meeting-point FAQ gives them a place to go at St Pancras (S05). At booth 5 they still have a practical question: “Will someone meet this train when I get to Paris?”
+
+This is an illustrative scenario. The reviewed guidance describes assistance through to destination for a traveller needing help through check-in (S02). It supplies no passenger-specific confirmation for this hypothetical exchange. A useful reconstruction would preserve the passenger’s exact question, the answer they received before boarding, and what happened at the carriage door. An unanswered email field and a missed handoff are different observations.

@@ -334,6 +334,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-50-sydney-opera-house/publication.json"
+    },
+    {
+      "caseNumber": 51,
+      "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord",
+      "slug": "eurostar-london-st-pancras-paris-gare-du-nord",
+      "institutionType": "Cross-border high-speed passenger rail service",
+      "sector": "international-rail-hospitality",
+      "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-51-eurostar-london-st-pancras-paris-gare-du-nord/publication.json"
     }
   ],
   "priorIdentities": [

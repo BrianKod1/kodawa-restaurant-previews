@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 50,
-    "institutionName": "Sydney Opera House",
-    "slug": "sydney-opera-house",
-    "institutionType": "Multi-venue performing arts centre and visitor destination",
-    "sector": "performing-arts-hospitality",
-    "canonicalPath": "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/",
+    "caseNumber": 51,
+    "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord",
+    "slug": "eurostar-london-st-pancras-paris-gare-du-nord",
+    "institutionType": "Cross-border high-speed passenger rail service",
+    "sector": "international-rail-hospitality",
+    "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 51,
+  "expectedNextCase": 52,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-50-sydney-opera-house/publication.json",
+    "journalPath": "khds/staging/case-51-eurostar-london-st-pancras-paris-gare-du-nord/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-11-25T15:03:14.992Z",
-    "contentDigest": "078e49da6aea2974d7528396d84c5c6f5b870264b1579e5f1c239cf5c6a54ca9",
+    "approvedAt": "2026-12-10T15:38:01.461Z",
+    "contentDigest": "ba85ddc51f07edf28ff418d51c228732513b29407acf97d3fa2d1a026b969047",
     "controlChanges": []
   },
   "historyReconciliation": {

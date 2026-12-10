@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can a passenger find help after exchanging a ticket?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The assistance index offers topics by need. The exchange FAQ leads to booking management.",
+          "sources": [
+            "S01",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a passenger locate the status of an existing assistance request from the exchange screen?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. Can a passenger locate the status of an existing assistance request from the exchange screen? This remains unresolved.",
+      "nextEvidence": "Trace a consented exchange from its confirmation to the assistance record."
+    },
+    {
+      "dimension": "reservation",
+      "question": "What survives a voluntary exchange or an operator cancellation?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "The wheelchair selector reserves a dedicated space. Ticket exchanges are available under fare conditions, and cancellation guidance offers exchange or refund.",
+          "sources": [
+            "S02",
+            "S03",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the replacement confirmation identify boarding and arrival assistance for the new service?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. Does the replacement confirmation identify boarding and arrival assistance for the new service? This remains unresolved.",
+      "nextEvidence": "Compare redacted ticket and assistance messages before and after each kind of change."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "Which arrival time applies to the revised departure?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S02",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The station FAQ gives 60 minutes in both directions; wheelchair booking guidance advises allowing 75 minutes on London routes.",
+          "sources": [
+            "S02",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which instruction reaches this passenger after an exchange?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. Which instruction reaches this passenger after an exchange? This remains unresolved.",
+      "nextEvidence": "Inspect a dated post-exchange message with its passenger context."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Where does the passenger meet departure assistance?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The departure locations differ: booth 5 at St Pancras and the waiting area opposite platform 3 at Gare du Nord.",
+          "sources": [
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can each team retrieve the amended request when the passenger arrives?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. Can each team retrieve the amended request when the passenger arrives? This remains unresolved.",
+      "nextEvidence": "Observe a consented check-in in each direction."
+    },
+    {
+      "dimension": "stay",
+      "question": "Does the replacement seating arrangement still work for the party?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S02",
+        "S06"
+      ],
+      "observations": [
+        {
+          "text": "Eurostar describes designated wheelchair spaces and companion fares. General London seat guidance allows alternative assignments.",
+          "sources": [
+            "S02",
+            "S06"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the amended assignment retain both the space and a suitable companion location?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. Does the amended assignment retain both the space and a suitable companion location? This remains unresolved.",
+      "nextEvidence": "Compare the replacement seating plan and the space actually used."
+    },
+    {
+      "dimension": "dining",
+      "question": "Does an existing dietary request follow a changed departure?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "London Plus and Premier include at-seat service. Additional dietary requirements are requested through booking management at least 48 hours ahead.",
+          "sources": [
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How is a previously requested meal handled following a same-day change?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. How is a previously requested meal handled following a same-day change? This remains unresolved.",
+      "nextEvidence": "Compare an original meal request and revised catering confirmation with staff fulfilment."
+    },
+    {
+      "dimension": "departure",
+      "question": "What indicates that arrival assistance on the new train has been arranged and delivered?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "London-route guidance describes arranging help through to getting off at destination for the specified passenger group.",
+          "sources": [
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What acknowledgement reaches the guest, and when does a team member meet the carriage?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. What acknowledgement reaches the guest, and when does a team member meet the carriage? This remains unresolved.",
+      "nextEvidence": "Pair a redacted acknowledgement with a consented observed handoff."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "What cues can a waiting passenger use when a service changes?",
+      "scopeChange": "London station communications only; Paris conditions and passenger perception remain open.",
+      "sources": [
+        "S08"
+      ],
+      "observations": [
+        {
+          "text": "The London guide describes display screens and audio announcements and locates help points beside information screens.",
+          "sources": [
+            "S08"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a passenger use those cues to find the next action during disruption?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. Can a passenger use those cues to find the next action during disruption? This remains unresolved.",
+      "nextEvidence": "Observe visibility, audibility and the route to help with passengers at two traffic levels."
+    },
+    {
+      "dimension": "photography",
+      "question": "What can a station guide image establish about the next action?",
+      "scopeChange": "London guide imagery only; Paris landmarks remain open.",
+      "sources": [
+        "S08"
+      ],
+      "observations": [
+        {
+          "text": "On page 30, one photograph shows a concourse kiosk and a second shows a Eurostar departures display with train and gate-status rows.",
+          "sources": [
+            "S08"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a first-time passenger use those landmarks to locate booth 5 or the right staff member?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. Can a first-time passenger use those landmarks to locate booth 5 or the right staff member? This remains unresolved.",
+      "nextEvidence": "Walk the London route with the guide, then collect equivalent Paris evidence."
+    },
+    {
+      "dimension": "story",
+      "question": "What would tell a passenger their revised journey is recoverable?",
+      "scopeChange": "Direct London–Paris service in either direction; public guidance only.",
+      "sources": [
+        "S02",
+        "S04",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The sources describe an exchange after cancellation, departure meeting points and the scope of assistance on London routes.",
+          "sources": [
+            "S02",
+            "S04",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What does a passenger learn about the destination team before boarding the replacement?"
+      ],
+      "rating": "partial",
+      "reason": "Published evidence supports the stated observation. What does a passenger learn about the destination team before boarding the replacement? This remains unresolved.",
+      "nextEvidence": "Reconstruct one consented journey from original request to destination handoff."
+    }
+  ]
+}

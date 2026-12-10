@@ -1,0 +1,6 @@
+<!-- KHDS {"caseNumber": 51, "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord", "slug": "eurostar-london-st-pancras-paris-gare-du-nord", "institutionType": "Cross-border high-speed passenger rail service", "sector": "international-rail-hospitality", "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/"} -->
+# A place on the replacement train
+
+A wheelchair space is a specific booking choice on London routes. Eurostar describes that choice and a companion fare in S02. Its general seat guide says passengers can change seats through booking management and that an alternative seat can be assigned, subject to availability (S06). A general seat-map entry does not tell us whether a dedicated space has been reserved for this particular departure.
+
+In a field test, start with the original coach, space and companion seat. After exchange, record which locations the passenger can identify, whether the companion can provide the intended help from their assigned seat, and what the boarding team can verify. A new coach number by itself would be an ordinary change; a seat that the passenger cannot use would materially change the journey. No replacement seating plan was available for inspection.

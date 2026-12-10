@@ -1,0 +1,6 @@
+<!-- KHDS {"caseNumber": 51, "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord", "slug": "eurostar-london-st-pancras-paris-gare-du-nord", "institutionType": "Cross-border high-speed passenger rail service", "sector": "international-rail-hospitality", "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/"} -->
+# A meal on a different train
+
+Under Eurostar’s London-route guidance, Plus and Premier passengers receive food and drink at their seats. Additional dietary requirements can be entered through booking management at least 48 hours before departure. Even the location of the café depends on which train is operating (S07).
+
+Consider a passenger who submitted a meal request on time and then accepted a same-day replacement. The original request met the stated lead time. The new departure leaves too soon for a fresh request on those terms. The FAQ establishes the initial request window but does not resolve how staff handle that exchange. Track the existing preference, the replacement-service acknowledgement and what the passenger is offered separately. A missing preference in an email is insufficient evidence that catering lost the request.

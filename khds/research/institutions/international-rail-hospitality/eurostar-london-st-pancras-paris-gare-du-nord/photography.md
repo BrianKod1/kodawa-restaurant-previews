@@ -1,0 +1,6 @@
+<!-- KHDS {"caseNumber": 51, "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord", "slug": "eurostar-london-st-pancras-paris-gare-du-nord", "institutionType": "Cross-border high-speed passenger rail service", "sector": "international-rail-hospitality", "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/"} -->
+# Reading the departure board before travelling
+
+Page 30 of the London station guide shows two photographs. In the upper image, a blue screen sits within a freestanding concourse kiosk beneath directional signs. The lower image is a close-up of a Eurostar board, with separate rows showing destinations and gate states (S08). Someone unfamiliar with the station can learn the difference between the physical kiosk and the information displayed on it.
+
+Neither picture identifies booth 5, depicts a destination assistance handoff, or gives a live departure status. Use the pictures as recognition prompts in a walk-through. Ask the participant to point out where to obtain personal help after locating the departures display. Record any extra landmark they need. Equivalent Paris imagery and a current on-site comparison remain outstanding.

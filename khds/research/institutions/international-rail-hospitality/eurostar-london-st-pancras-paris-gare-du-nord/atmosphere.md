@@ -1,0 +1,6 @@
+<!-- KHDS {"caseNumber": 51, "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord", "slug": "eurostar-london-st-pancras-paris-gare-du-nord", "institutionType": "Cross-border high-speed passenger rail service", "sector": "international-rail-hospitality", "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/"} -->
+# Waiting for a changed service at St Pancras
+
+The station guide describes both announcements and information screens. It locates help points beside customer information screens and describes step-free access from the Eurostar lounge to the platforms (S08, pp. 8, 30–31). These are ways a passenger might recover their bearings after hearing that a train has changed.
+
+The information to look for has two levels. A departure board can help someone decide whether to approach a gate. A passenger waiting for assistance also needs to know whether to stay with the team or move. No observation in this review establishes noise levels, sightlines from a seated position, or how staff resolve conflicting cues. Test those questions during quieter and busier periods at St Pancras. Gare du Nord requires its own observation.
