@@ -345,6 +345,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-51-eurostar-london-st-pancras-paris-gare-du-nord/publication.json"
+    },
+    {
+      "caseNumber": 52,
+      "institutionName": "CrossCountry Trains — Birmingham New Street ↔ Bristol Temple Meads",
+      "slug": "crosscountry-birmingham-new-street-bristol-temple-meads",
+      "institutionType": "Intercity passenger rail operator",
+      "sector": "domestic-rail-hospitality",
+      "canonicalPath": "khds/research/institutions/domestic-rail-hospitality/crosscountry-birmingham-new-street-bristol-temple-meads/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-52-crosscountry-birmingham-new-street-bristol-temple-meads/publication.json"
     }
   ],
   "priorIdentities": [

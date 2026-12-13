@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.crosscountrytrains.co.uk/sites/default/files/ATP%202026%20V1.1_Sam%20Mather_0.pdf",
+      "accessDate": "2026-12-13",
+      "sourceDate": "2026 version 1.1",
+      "sections": "pp. 6, 8, 19–21 and 24. Boarding communication, wheelchair and companion bookings, alternatives, rebooking and redress.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.crosscountrytrains.co.uk/travel-information/disruption/planned-engineering-work/birmingham-new-street",
+      "accessDate": "2026-12-13",
+      "sourceDate": "Undated notice for 24–28 December 2026",
+      "sections": "Closure dates, service exceptions, replacement bus table and luggage guidance.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.networkrail.co.uk/wp-content/uploads/2022/08/Bristol-Temple-Meads-Station-Guide.pdf",
+      "accessDate": "2026-12-13",
+      "sourceDate": "PDF metadata 4 March 2026",
+      "sections": "pp. 4, 12, 14, 17, 20 and 22. Station image, assistance, booking, reception, disruption and waiting area.",
+      "method": "Read station guide text and inspected rendered pages 4, 12, 14, 17 and 22, including the exterior photograph.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.networkrail.co.uk/rail-travel/our-stations/birmingham-new-street/",
+      "accessDate": "2026-12-13",
+      "sourceDate": "Undated",
+      "sections": "Passenger Assistance meeting points and waiting areas.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.crosscountrytrains.co.uk/about-us/passenger-charter/full-charter",
+      "accessDate": "2026-12-13",
+      "sourceDate": "Undated",
+      "sections": "On-board catering services.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.crosscountrytrains.co.uk/sites/default/files/accessible/Autism%20Friendly%20Travel%20Guide%20BHM%20to%20CNM.pdf",
+      "accessDate": "2026-12-13",
+      "sourceDate": "Undated",
+      "sections": "pp. 1–3. Sensory changes and tunnel sequence.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.crosscountrytrains.co.uk/sites/default/files/accessible/Autism%20Friendly%20Travel%20Guide%20CNM%20to%20BRI.pdf",
+      "accessDate": "2026-12-13",
+      "sourceDate": "Undated",
+      "sections": "pp. 1–3. Sensory changes and Wickwar Tunnel.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.crosscountrytrains.co.uk/help-support/accessibility/travel-assistance/accessible-travel-policy",
+      "accessDate": "2026-12-13",
+      "sourceDate": "Undated",
+      "sections": "Policy and leaflet links, travel guides for people with autism, route directions.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.crosscountrytrains.co.uk/sites/default/files/Making%20Rail%20Accessible%2026_Sam%20Mather.pdf",
+      "accessDate": "2026-12-13",
+      "sourceDate": "2026 edition",
+      "sections": "Booking confirmation, wheelchair reservations and getting off at the destination.",
+      "method": "Read the cited sections of the official document.",
+      "access": "inspected"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "caseNumber": 52,
+  "institutionName": "CrossCountry Trains — Birmingham New Street ↔ Bristol Temple Meads",
+  "slug": "crosscountry-birmingham-new-street-bristol-temple-meads",
+  "institutionType": "Intercity passenger rail operator",
+  "sector": "domestic-rail-hospitality",
+  "canonicalPath": "khds/research/institutions/domestic-rail-hospitality/crosscountry-birmingham-new-street-bristol-temple-meads/",
+  "stagingPath": "khds/staging/case-52-crosscountry-birmingham-new-street-bristol-temple-meads",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-13T13:08:10.576Z",
+  "baseCommit": "4271c59392ca2eb82f06e03dc59a1f853d622eb7"
+}

@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can someone looking at a closure notice find out what happens to booked assistance?",
+      "scopeChange": "Compared the works notice and the operator’s policy entry point.",
+      "sources": [
+        "S02",
+        "S08",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "The works notice describes replacement buses. CrossCountry links its policy and route-specific preparation guides from a separate accessibility page. The policy explains how Passenger Assist responds when disruption invalidates an arrangement.",
+          "sources": [
+            "S02",
+            "S08",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a traveller find the rebooking commitment from the disruption notice without knowing the name of the assistance service?"
+      ],
+      "rating": "partial",
+      "reason": "These pages expose separate parts of the answer.",
+      "nextEvidence": "Start a timed task on the notice. Record the route taken, where the participant stops and which sentence they use to justify their answer."
+    },
+    {
+      "dimension": "reservation",
+      "question": "What triggers a fresh assistance arrangement?",
+      "scopeChange": "Operator disruption affecting a Passenger Assist booking. Voluntary exchanges are outside this test.",
+      "sources": [
+        "S01",
+        "S09"
+      ],
+      "observations": [
+        {
+          "text": "CrossCountry says it will contact the traveller and rebook required assistance when disruption invalidates the original plan, including a connection. Changes should appear for bookings made through the app. Email may also be used. Its leaflet describes initial confirmation by email or post on request.",
+          "sources": [
+            "S01",
+            "S09"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a passenger identify precisely which revised legs are covered and who to ask when no contact arrives?"
+      ],
+      "rating": "partial",
+      "reason": "The public commitment gives a trigger and a communication route.",
+      "nextEvidence": "Collect consented, redacted original and amended messages for app and telephone bookings. Match service identifiers, transfer points and requested tasks before and after the change."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "What changes when the Birmingham departure involves a road leg?",
+      "scopeChange": "Planned December 2026 works used as a prospective example.",
+      "sources": [
+        "S02",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "The notice lists the 24–28 December closure and identifies 24, 27 and 28 December as booking dates. CrossCountry has no services on 25 or 26 December. Listed bus 902 links Birmingham New Street with Worcestershire Parkway twice an hour. The notice warns of extra walking and limited luggage space. The policy provides for discussion of alternatives when a vehicle cannot meet a need.",
+          "sources": [
+            "S02",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Was an existing arrangement invalidated, or did the passenger book the replacement itinerary from the outset?"
+      ],
+      "rating": "partial",
+      "reason": "A published frequency cannot establish a usable transfer for a specific departure.",
+      "nextEvidence": "Compare dated itinerary versions for a specific operating day. Verify the actual bus stop, walking route, vehicle suitability and available transfer time against the booked onward train."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Where does a passenger start when the usual departure point changes?",
+      "scopeChange": "Compared normal station facilities with the question of an altered pickup.",
+      "sources": [
+        "S04",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Birmingham lists assistance points including a mobile podium next to Ozzy the Bull. Bristol directs arriving travellers seeking assistance to station reception in the booking hall. Its disruption guidance asks passengers to approach colleagues at the assistance lounge or meeting point for help rearranging travel.",
+          "sources": [
+            "S04",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Where does a passenger meet staff if normal access to a listed landmark changes?"
+      ],
+      "rating": "partial",
+      "reason": "Normal help points provide a starting reference.",
+      "nextEvidence": "Obtain the works-day briefing and conduct a consented walk from each active entrance to the assigned pickup. Log any point where the passenger needs fresh directions."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can the revised journey accommodate the passenger and their companion together?",
+      "scopeChange": "Train seating and alternative road transport assessed separately.",
+      "sources": [
+        "S01",
+        "S09"
+      ],
+      "observations": [
+        {
+          "text": "For an advance wheelchair reservation, CrossCountry aims to place the companion adjacent, subject to availability. Without a prior reservation, staff try to seat companions nearby. The operator also describes alternative transport options for passengers and companions when a replacement vehicle is unsuitable.",
+          "sources": [
+            "S01",
+            "S09"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which space and companion position were agreed on each new leg?"
+      ],
+      "rating": "partial",
+      "reason": "The seating aim gives no individual allocation for a replacement service.",
+      "nextEvidence": "Compare the original plan, amended allocation and observed boarding. Ask whether the arrangement allows the companion to provide the agreed support."
+    },
+    {
+      "dimension": "dining",
+      "question": "Does a passenger learn of a catering change while they can still act?",
+      "scopeChange": "Focused on the timing of information about at-seat service.",
+      "sources": [
+        "S05",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "The charter describes at-seat refreshments on most long-distance Voyager services, subject to availability, and an effort to warn passengers before boarding when expected catering is missing. The works notice anticipates additional walking on some replacement journeys.",
+          "sources": [
+            "S05",
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a passenger obtain refreshments after the warning and still meet their escort?"
+      ],
+      "rating": "partial",
+      "reason": "No catering record was available for a specific train.",
+      "nextEvidence": "Compare the message time, accessible shop route and next booked handoff. Ask what alternative was actually available to the passenger."
+    },
+    {
+      "dimension": "departure",
+      "question": "How is help getting off the replacement train coordinated?",
+      "scopeChange": "Distinguishes a train terminating at the station from a passenger leaving a through service.",
+      "sources": [
+        "S01",
+        "S03",
+        "S09"
+      ],
+      "observations": [
+        {
+          "text": "CrossCountry describes communication after boarding between station staff, onboard staff and destination colleagues where appropriate. Its passenger leaflet qualifies the five-minute aim by reasonable practicability at the train’s final station. Bristol describes meeting people at the train and helping them reach an exit or connection.",
+          "sources": [
+            "S01",
+            "S03",
+            "S09"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Did the correct team receive the amended train and coach details before arrival?"
+      ],
+      "rating": "partial",
+      "reason": "The five-minute wording cannot be generalized to every intermediate call.",
+      "nextEvidence": "Record whether the train terminates there, actual arrival, staff contact, assistance off the train and completion at the agreed destination. Ask what the passenger knew before arrival."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "Which sensory cues remain useful after a diversion?",
+      "scopeChange": "Inspected southbound rail guides only. Road conditions and reverse-direction sensory cues remain open.",
+      "sources": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "observations": [
+        {
+          "text": "CrossCountry’s Birmingham–Cheltenham guide describes changes in sound and light around tunnels and lists several soon after departure. The Cheltenham–Bristol guide identifies Wickwar Tunnel. The accessibility index offers separate directional guides.",
+          "sources": [
+            "S06",
+            "S07",
+            "S08"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can someone tell which parts of the original preparation guide still apply?"
+      ],
+      "rating": "partial",
+      "reason": "These cues depend on the route actually travelled.",
+      "nextEvidence": "Give a participant the revised itinerary and the two guides. Ask them to identify retained and replaced segments and name any missing preparation information."
+    },
+    {
+      "dimension": "photography",
+      "question": "Can the guide help a passenger recognise the Bristol assistance point?",
+      "scopeChange": "Visual inspection limited to the Bristol guide.",
+      "sources": [
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Page 4 shows a frontal view of the clock tower, entrance canopies and vehicles in the foreground. Page 17 uses an illustration of a counter alongside the reception instructions. Page 22 locates the staffed assisted travel area in the booking hall.",
+          "sources": [
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a first-time passenger locate reception from the actual arrival point using these cues?"
+      ],
+      "rating": "partial",
+      "reason": "The exterior photograph gives a building landmark.",
+      "nextEvidence": "Compare current approach photographs with the guide during a consented navigation test. Record the first uncertain turn and whether a text direction resolves it."
+    },
+    {
+      "dimension": "story",
+      "question": "What can the passenger establish before accepting a replacement?",
+      "scopeChange": "Illustrative scenario only. No passenger testimony or confirmed itinerary.",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The engineering notice lists a road link to Worcestershire Parkway. The policy describes rebooking disrupted assistance and discussing unsuitable vehicles. Bristol’s guide describes help from the arriving train to an exit.",
+          "sources": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the passenger know where to wait, who will meet them and what to do if the connection changes again?"
+      ],
+      "rating": "partial",
+      "reason": "Imagine a passenger travelling with a companion who is offered a bus followed by another train.",
+      "nextEvidence": "Reconstruct one amended trip with consent. Ask the traveller to explain the plan before each transfer, then compare the answers with the help delivered."
+    }
+  ]
+}
