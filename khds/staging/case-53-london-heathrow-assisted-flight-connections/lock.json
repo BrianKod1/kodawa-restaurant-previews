@@ -1,0 +1,27 @@
+{
+  "caseNumber": 53,
+  "institutionName": "London Heathrow Airport — Assisted Flight Connections",
+  "slug": "london-heathrow-assisted-flight-connections",
+  "institutionType": "International aviation hub",
+  "sector": "airport-transfer-hospitality",
+  "canonicalPath": "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/",
+  "stagingPath": "khds/staging/case-53-london-heathrow-assisted-flight-connections",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-14T22:06:43.215Z",
+  "baseCommit": "e278e7b195a42f168ea3f152530d810b2c0206f1"
+}

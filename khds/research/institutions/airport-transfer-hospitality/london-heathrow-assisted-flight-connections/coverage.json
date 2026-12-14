@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Where does someone who needs help look after a missed flight?",
+      "scopeChange": "Compared three entry points for a passenger already at Heathrow.",
+      "sources": [
+        "S02",
+        "S01",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "Heathrow directs passengers who miss their onward flight after an inbound delay to their airline desk. Its assistance guide describes a meeting after leaving the aircraft and help points. BA directs customers booked through BA who need help on partner flights to its accessibility team.",
+          "sources": [
+            "S02",
+            "S01",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Could someone waiting at the aircraft identify whom to ask for an escort to the airline desk?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Could someone waiting at the aircraft identify whom to ask for an escort to the airline desk?",
+      "nextEvidence": "Give participants the missed-flight FAQ on a phone. Ask them to explain how they would reach the desk if they could not walk there. Record the first link used and any unresolved step."
+    },
+    {
+      "dimension": "reservation",
+      "question": "What does BA promise to replace?",
+      "scopeChange": "Restricted the comparison to connecting flights booked together. Independently bought tickets serve as a boundary case.",
+      "sources": [
+        "S03",
+        "S04",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "BA describes automatic rebooking on the next available BA or partner flight after a missed connection under the same reference. Its partner assistance FAQ gives a contact route. Heathrow describes collecting baggage and checking in again for independent tickets.",
+          "sources": [
+            "S03",
+            "S04",
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which individual arrangements appear in the revised booking and which require a separate message?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Which individual arrangements appear in the revised booking and which require a separate message?",
+      "nextEvidence": "Compare redacted original and revised booking messages for a BA replacement and a partner replacement. Keep separate tickets out of both samples. Match any assistance wording to the operating flight."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "What should survive a change made hours before travel continues?",
+      "scopeChange": "Treated preparation as the period before the inbound flight reaches Heathrow.",
+      "sources": [
+        "S05",
+        "S06",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "BA says a passenger who wants to use their own wheelchair at a connecting airport can ask at least 48 hours before departure for delivery from the hold to the aircraft door. Heathrow asks travellers to give their airline advance notice and equipment details so assistance can be arranged.",
+          "sources": [
+            "S05",
+            "S06",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can the passenger verify where the chair will be returned and who will arrange its loading for the revised leg?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Can the passenger verify where the chair will be returned and who will arrange its loading for the revised leg?",
+      "nextEvidence": "Trace the original request, inbound delivery instruction and onward acceptance separately with consent. Check whether staff can retrieve the original notice time after a change."
+    },
+    {
+      "dimension": "arrival",
+      "question": "How does a passenger get from the incoming aircraft to a revised plan?",
+      "scopeChange": "Focused on the interval between leaving the aircraft and choosing a route.",
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "Heathrow describes airline help getting off the aircraft and an airport assistance colleague meeting the passenger after disembarkation. Its guide identifies help points with a button or phone. Its missed-connection advice directs the traveller to the airline desk.",
+          "sources": [
+            "S01",
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How does the first colleague learn that the planned gate is no longer the destination?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. How does the first colleague learn that the planned gate is no longer the destination?",
+      "nextEvidence": "In a staff walkthrough, introduce a revised booking just before the handoff. Record the information available to each person, the agreed waiting place and who explains the next move."
+    },
+    {
+      "dimension": "stay",
+      "question": "Where can a passenger wait while the new route is settled?",
+      "scopeChange": "Used the transfer and waiting period as the stay. No hotel stay is assumed.",
+      "sources": [
+        "S01",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "Heathrow describes walking, buggy or wheelchair options within a terminal and an accessible bus between terminals. Its Terminal 5 list includes assistance areas opposite A4 and near B35 and C53. The summer performance report groups assistance waits for arrivals and departures by advance notice.",
+          "sources": [
+            "S01",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How long elapses between first contact and agreement on the next meeting point after a terminal change?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. How long elapses between first contact and agreement on the next meeting point after a terminal change?",
+      "nextEvidence": "Time both events separately in consented observations. Compare same-terminal and inter-terminal changes. Record whether the passenger had to move again after reaching the first agreed point."
+    },
+    {
+      "dimension": "dining",
+      "question": "Can someone use a long delay to get a meal and still find their escort?",
+      "scopeChange": "Examined reaching a restaurant and returning to the transfer route.",
+      "sources": [
+        "S01",
+        "S06"
+      ],
+      "observations": [
+        {
+          "text": "The connections guide invites travellers to ask their escort about visiting a restaurant on the way to the gate. Heathrow also describes help for passengers with booked assistance who ask at an assistance area while waiting, subject to availability.",
+          "sources": [
+            "S01",
+            "S06"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the traveller know whether the escort will stay, return or arrange another colleague?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Does the traveller know whether the escort will stay, return or arrange another colleague?",
+      "nextEvidence": "Role-play a meal stop followed by a gate change. Before the parties separate, ask each to identify the pickup location, contact method and action if assistance is unavailable. Compare their answers."
+    },
+    {
+      "dimension": "departure",
+      "question": "Which events would demonstrate that the revised connection worked?",
+      "scopeChange": "Compared boarding guidance, a conditional service objective and aggregate reporting.",
+      "sources": [
+        "S01",
+        "S08",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "Heathrow advises checking gate information for changes and describes assistance boarding followed by airline help to the seat. Its service standards document links timely pre-boarding for connections to minimum connection times and 48 hours of advance notice. The summer report uses 36 hours for its pre-booking categories.",
+          "sources": [
+            "S01",
+            "S08",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Did the passenger board the revised flight with the requested support, and was the onward wheelchair arrangement settled?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Did the passenger board the revised flight with the requested support, and was the onward wheelchair arrangement settled?",
+      "nextEvidence": "Match the revised flight to the escort handoff, boarding outcome and equipment record. Check the applicable service standard with the operator before scoring timeliness. Treat missing records as unknown."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "How much attention must a traveller devote to monitoring a changing gate?",
+      "scopeChange": "Examined information demands during the wait. No sound levels or passenger emotions were measured.",
+      "sources": [
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "Heathrow advises monitoring screens for gate changes. The guide identifies different Terminal 5 assistance areas and describes the transit train for the B and C gates.",
+          "sources": [
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a passenger using a preferred communication format explain the revised meeting plan without relying on a distant screen?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Can a passenger using a preferred communication format explain the revised meeting plan without relying on a distant screen?",
+      "nextEvidence": "With volunteers, simulate an A-to-C gate update using their chosen formats. Record when each person learns of the change, what they think they should do and how confident they feel about it."
+    },
+    {
+      "dimension": "photography",
+      "question": "Does a route photograph help an assisted passenger decide whether to move?",
+      "scopeChange": "Examined one official photograph in the context of the article and the separate assistance guide.",
+      "sources": [
+        "S09",
+        "S10",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "A purple sign on the left of a glazed corridor carries a white forward arrow and the words “Flight Connections”. Travellers with bags are moving away from the camera. The article directs connecting passengers to purple signs. The assistance guide describes meeting a colleague after disembarkation.",
+          "sources": [
+            "S09",
+            "S10",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Would someone expecting an escort interpret the arrow as an instruction to proceed alone?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Would someone expecting an escort interpret the arrow as an instruction to proceed alone?",
+      "nextEvidence": "Compare the image alone with a version accompanied by the agreed meeting instruction and equivalent accessible text. Ask participants to describe their next action. Obtain permission before reusing photography."
+    },
+    {
+      "dimension": "story",
+      "question": "What could a passenger truthfully say once a partner flight appears?",
+      "scopeChange": "Constructed a hypothetical sequence from published guidance. No traveller interview or incident is represented.",
+      "sources": [
+        "S03",
+        "S04",
+        "S01",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "BA describes partner rebooking for a qualifying missed connection, a contact for assistance on partner services and advance arrangements for returning a personal chair during a transfer. Heathrow describes an escort through the airport.",
+          "sources": [
+            "S03",
+            "S04",
+            "S01",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Could the passenger, escort and receiving carrier give consistent accounts of the plan at that moment?"
+      ],
+      "rating": "partial",
+      "reason": "The public evidence supports the description. The following question remains open. Could the passenger, escort and receiving carrier give consistent accounts of the plan at that moment?",
+      "nextEvidence": "Interview each party separately with consent. Compare what they knew at the time against timestamped messages and eventual delivery. Include successful transfers to avoid selecting only complaints."
+    }
+  ]
+}

@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 52,
-    "institutionName": "CrossCountry Trains — Birmingham New Street ↔ Bristol Temple Meads",
-    "slug": "crosscountry-birmingham-new-street-bristol-temple-meads",
-    "institutionType": "Intercity passenger rail operator",
-    "sector": "domestic-rail-hospitality",
-    "canonicalPath": "khds/research/institutions/domestic-rail-hospitality/crosscountry-birmingham-new-street-bristol-temple-meads/",
+    "caseNumber": 53,
+    "institutionName": "London Heathrow Airport — Assisted Flight Connections",
+    "slug": "london-heathrow-assisted-flight-connections",
+    "institutionType": "International aviation hub",
+    "sector": "airport-transfer-hospitality",
+    "canonicalPath": "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 53,
+  "expectedNextCase": 54,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-52-crosscountry-birmingham-new-street-bristol-temple-meads/publication.json",
+    "journalPath": "khds/staging/case-53-london-heathrow-assisted-flight-connections/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-12-13T13:10:10.789Z",
-    "contentDigest": "beb9401e292fd9df61baee800d7c7636f2b136cdd484dd66bd05a2842019d32e",
+    "approvedAt": "2026-12-14T22:08:24.584Z",
+    "contentDigest": "8cabe8580918af7d77e9574fcc7d0b1bb012fa9b668998955a5532203308797d",
     "controlChanges": []
   },
   "historyReconciliation": {

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.heathrow.com/at-the-airport/assistance-and-accessibility/assistance-connections-guide",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Undated",
+      "sections": "Heathrow assisted connections guide. Advance notice, meeting on arrival, terminal transfer, facilities, gate information and boarding.",
+      "method": "Read the relevant sections of the official passenger guidance.",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.heathrow.com/customer-support/faq/faq-connections",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Undated",
+      "sections": "Heathrow connections FAQ. Missed onward flight after inbound delay and independent bookings.",
+      "method": "Read the relevant sections of the official passenger guidance.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.britishairways.com/content/en/gb/information/delayed-or-cancelled-flights",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Undated",
+      "sections": "British Airways disruption guidance. Connecting flights under the same booking reference and automatic rebooking.",
+      "method": "Read the relevant sections of the official passenger guidance.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.britishairways.com/content/information/help/faq/partners/airline-partners/special-assistance-on-partner-airline",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Updated 8 October 2024",
+      "sections": "British Airways partner flight FAQ. Contact for assistance on a partner flight booked through BA.",
+      "method": "Read the relevant sections of the official passenger guidance.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.britishairways.com/content/en/ae/information/disability-assistance/assistance-available/mobility-and-wheelchairs",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Undated",
+      "sections": "British Airways mobility guidance. Use of a personal wheelchair during a connection and delivery from the hold.",
+      "method": "Read the relevant sections of the official passenger guidance.",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.heathrow.com/at-the-airport/assistance-and-accessibility/request-assistance-before-leaving-home",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Undated",
+      "sections": "Heathrow assistance requests. Notice, equipment information and availability of help visiting restaurants or shops.",
+      "method": "Read the relevant sections of the official passenger guidance.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.heathrow.com/content/dam/heathrow/web/common/documents/at-the-airport/accessibility-and-mobility/service-quality-performance/Summer-2026.pdf",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Summer 2026",
+      "sections": "Heathrow assistance performance. Arrival and departure waiting times by advance notice category and passenger volumes.",
+      "method": "Read pages 1–2 of the published PDF and checked the scope of the measures.",
+      "access": "inspected"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.heathrow.com/content/dam/heathrow/web/common/documents/at-the-airport/accessibility-and-mobility/request-assistance/passenger-assistance-agreements-SLA.pdf",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Undated legacy document",
+      "sections": "Heathrow assistance service standards. Conditions for pre-boarding on a connecting flight.",
+      "method": "Read the connections provision of the PDF as a statement of intended service. Current applicability unverified.",
+      "access": "inspected"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.heathrow.com/heathrow-blog/a-guide-to-connections",
+      "accessDate": "2026-12-14",
+      "sourceDate": "23 August 2024",
+      "sections": "Heathrow connections article by Maria Asaad. Purple signs and self-connections.",
+      "method": "Read the relevant sections of the official passenger guidance.",
+      "access": "inspected"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.heathrow.com/content/dam/heathrow/web/common/images/aspect-ratio-16-9/image/connecting-flights/Connections-signage.png/jcr%3Acontent/renditions/cq5dam.web.1680.945.jpeg",
+      "accessDate": "2026-12-14",
+      "sourceDate": "Undated image in August 2024 article",
+      "sections": "Heathrow photograph in S09. Corridor with directional sign and travellers.",
+      "method": "Opened and visually examined the linked image separately from the article text.",
+      "access": "inspected"
+    }
+  ]
+}

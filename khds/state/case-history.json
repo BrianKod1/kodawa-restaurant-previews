@@ -356,6 +356,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-52-crosscountry-birmingham-new-street-bristol-temple-meads/publication.json"
+    },
+    {
+      "caseNumber": 53,
+      "institutionName": "London Heathrow Airport — Assisted Flight Connections",
+      "slug": "london-heathrow-assisted-flight-connections",
+      "institutionType": "International aviation hub",
+      "sector": "airport-transfer-hospitality",
+      "canonicalPath": "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-53-london-heathrow-assisted-flight-connections/publication.json"
     }
   ],
   "priorIdentities": [
