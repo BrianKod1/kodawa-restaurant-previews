@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.aircanada.com/ca/en/aco/home/plan/accessibility/mobility-aids-and-assistance.html",
+      "sections": "Air Canada. Aircraft cargo door dimensions, powered mobility aid form, reassembly, delayed, damaged or lost aids.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Undated",
+      "method": "The initial text view exposed navigation only. Read the fully rendered Canadian page in a browser, including the damage contact link. No report submitted.",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.aircanada.com/content/dam/aircanada/portal/documents/PDF/en/AC-2025-Accessibility-PROGRESS-REPORT-EN.pdf",
+      "sections": "Air Canada. Gate return tag, cargo stowage and resolution of damaged or delayed aids.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "2025 reporting year",
+      "method": "Read PDF page 13, including the project status column. These are airline self-reports.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://otc-cta.gc.ca/eng/checklists-information-required-accessibility-complaints",
+      "sections": "Canadian Transportation Agency (CTA). Mobility aid damages, carrier response and documentation for an accessibility complaint.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Modified 29 October 2026",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.torontopearson.com/en/accessibility/transportation-accessibility",
+      "sections": "Pearson. Picking up a loved one, WheelTrans and accessible taxis for non-folding aids at Terminal 1.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.torontopearson.com/en/transportation-and-parking/taxis-and-limos",
+      "sections": "Pearson. Terminal 1 taxi locations and Mobility Aids subsection.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.torontopearson.com/en/accessibility/accessible-toilets-changing-rooms",
+      "sections": "Pearson. Changing Places locations, entry, availability, room equipment and assistance contact.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.torontopearson.com/en/shop-dine-relax/toronto-airport-restaurants/tim-hortons-t1-arrivals",
+      "sections": "Pearson. Tim Hortons directory entry, Terminal 1 arrivals level and image link.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S08",
+      "url": "https://cdn.torontopearson.com/-/media/project/pearson/content/travel/while-you-are-here/eat-and-drink/tim-hortons/tim-hortons-t1-before-security-level-1-arrivals-feature.jpg?hash=1E3DC5A92E4AAAE5AFECB97365A7DF9F&modified=20190301170946&rev=9711e759e7974c7d92989e45e2900340",
+      "sections": "Pearson. Feature photograph linked from the arrivals restaurant entry.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Undated",
+      "method": "Opened the linked photograph and inspected the framing, signs, counter and queue barriers. Capture date unknown.",
+      "access": "inspected"
+    },
+    {
+      "id": "S09",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-244/section-61.html",
+      "sections": "Intended reference for section 61. No text relied upon.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Date unverified",
+      "method": "Direct retrieval produced no document text in this session. Consult the current official consolidation before any legal analysis.",
+      "access": "blocked"
+    },
+    {
+      "id": "S10",
+      "url": "https://laws-lois.justice.gc.ca/PDF/SOR-2019-244.pdf",
+      "sections": "Intended reference for section 61. No text relied upon.",
+      "accessDate": "2026-12-15",
+      "sourceDate": "Date unverified",
+      "method": "Direct retrieval produced no document text in this session. Consult the current official consolidation before any legal analysis.",
+      "access": "blocked"
+    }
+  ]
+}

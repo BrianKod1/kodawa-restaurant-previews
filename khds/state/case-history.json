@@ -367,6 +367,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-53-london-heathrow-assisted-flight-connections/publication.json"
+    },
+    {
+      "caseNumber": 54,
+      "institutionName": "Air Canada — Mobility Aid Recovery at Toronto Pearson International Airport",
+      "slug": "air-canada-mobility-aid-recovery-toronto-pearson",
+      "institutionType": "International passenger airline",
+      "sector": "aviation-accessibility-and-recovery",
+      "canonicalPath": "khds/research/institutions/aviation-accessibility-and-recovery/air-canada-mobility-aid-recovery-toronto-pearson/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-54-air-canada-mobility-aid-recovery-toronto-pearson/publication.json"
     }
   ],
   "priorIdentities": [

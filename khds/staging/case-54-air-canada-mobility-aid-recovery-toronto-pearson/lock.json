@@ -1,0 +1,27 @@
+{
+  "caseNumber": 54,
+  "institutionName": "Air Canada — Mobility Aid Recovery at Toronto Pearson International Airport",
+  "slug": "air-canada-mobility-aid-recovery-toronto-pearson",
+  "institutionType": "International passenger airline",
+  "sector": "aviation-accessibility-and-recovery",
+  "canonicalPath": "khds/research/institutions/aviation-accessibility-and-recovery/air-canada-mobility-aid-recovery-toronto-pearson/",
+  "stagingPath": "khds/staging/case-54-air-canada-mobility-aid-recovery-toronto-pearson",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-15T18:37:53.603Z",
+  "baseCommit": "ca79989b9cfba39e5f4dc53766ea65cf14dfdb93"
+}

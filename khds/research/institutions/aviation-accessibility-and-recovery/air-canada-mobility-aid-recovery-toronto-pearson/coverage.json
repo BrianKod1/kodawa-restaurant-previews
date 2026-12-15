@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "If a chair comes back damaged, where should the traveller begin?",
+      "scopeChange": "Followed the public reporting instructions through the first contact link. No personal details were entered.",
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Air Canada directs passengers who notice damage at destination to report it at baggage claim on arrival. It offers a customer support link if immediate reporting is impractical. The CTA publishes a separate checklist for a later accessibility complaint.",
+          "sources": [
+            "S01",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can someone who has already left the hall find the airline contact and explain what happens after submitting a report?"
+      ],
+      "rating": "partial",
+      "reason": "Someone searching for help could encounter a detailed request for invoices before finding the airline contact. The CTA checklist serves a different purpose. It gives no reason to delay the initial report while gathering a repair estimate.",
+      "nextEvidence": "Give participants two scenarios, one at baggage claim and one at home. Record the first destination they select and whether they expect a temporary aid, an acknowledgement or a complaint decision. Stop before submission."
+    },
+    {
+      "dimension": "reservation",
+      "question": "Can the details gathered for a flight help staff identify a useful replacement?",
+      "scopeChange": "Examined published preparation fields. No reservation database or live booking was inspected.",
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Air Canada lists aircraft cargo door dimensions and asks about wheelchair dimensions. Its powered aid instructions request handling information. The CTA describes a temporary aid that meets the traveller’s needs.",
+          "sources": [
+            "S01",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which details can staff retrieve with permission, and what must they ask the passenger again?"
+      ],
+      "rating": "partial",
+      "reason": "Measurements can help determine whether equipment fits a cargo opening. Two chairs of similar size may serve different purposes for someone who propels their own chair or uses particular controls. Public fields do not show which details reach a recovery provider.",
+      "nextEvidence": "Compare a consented, redacted handling form with the recovery referral. Ask the passenger which tasks matter for the next few hours. Record useful fields, missing details and unnecessary requests for medical history."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "How can the passenger and the receiving team agree on the return point before landing?",
+      "scopeChange": "Used preparation and airline handling guidance to examine the period before arrival at Pearson.",
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "Air Canada asks travellers using its powered aid form to print two copies, attach one to the device and include a photograph if possible. Its 2025 report describes a blue tag indicating a request for return at the arrival gate.",
+          "sources": [
+            "S01",
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "If the chair misses the expected handoff, who informs the passenger and arranges help to reach baggage claim?"
+      ],
+      "rating": "partial",
+      "reason": "The form explains how to handle the device. The tag communicates a requested location. Neither document records that the passenger actually received an assembled chair there. The tag description is historical evidence of a process.",
+      "nextEvidence": "Observe a consented handoff or run a staff simulation. Compare the requested point, the location known to the arrival team and the actual return point. Record the first update given while the passenger waits."
+    },
+    {
+      "dimension": "arrival",
+      "question": "What happens when the returned aid cannot be used as expected?",
+      "scopeChange": "Separated an absent device from visible damage and from a problem first noticed after leaving.",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Air Canada describes reassembly when needed and a damage report at baggage claim. It offers a temporary aid for delay or damage. Its report describes reviewing coordination with a third-party vendor. CTA guidance identifies suitability as a requirement for temporary provision.",
+          "sources": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What evidence does the passenger receive that someone has accepted the report and will check the proposed replacement with them?"
+      ],
+      "rating": "partial",
+      "reason": "For a delayed chair, the question is where it is and when it will arrive. For a damaged chair, its location may be known while its usefulness is uncertain. A baggage scan cannot answer the passenger’s question about using it.",
+      "nextEvidence": "Compare a delayed return with damage discovered at handover. Record the report reference, time of staff response, first offer, passenger assessment and next contact. Include cases where the first offer works."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can the traveller meet personal needs without losing contact with the response team?",
+      "scopeChange": "Treated the stay as the wait at Terminal 1 domestic arrivals. Access from inside baggage claim remains unverified.",
+      "sources": [
+        "S06",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "Pearson lists an assisted changeroom in the domestic arrivals hall before security. Entry uses an intercom and availability depends on occupancy. The room includes a hoist and privacy screen. Pearson says visitors must supply their own sling.",
+          "sources": [
+            "S06",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can the passenger leave the agreed waiting point, receive updates privately and reconnect with the person bringing the chair?"
+      ],
+      "rating": "partial",
+      "reason": "Knowing a facility exists helps only if someone can reach it with the equipment they have. A passenger may also need a way to receive an update away from the reporting point. No source establishes a reserved waiting space or continuous escort.",
+      "nextEvidence": "With permission, map a route from a confirmed meeting point to the facility entrance. Test an occupied-room scenario without entering or recording users. Ask both parties to describe how they would reconnect."
+    },
+    {
+      "dimension": "dining",
+      "question": "Can a passenger pause for food without missing the replacement handoff?",
+      "scopeChange": "Examined one landside outlet as a possible stop after leaving the baggage area. No meal entitlement is assumed.",
+      "sources": [
+        "S07",
+        "S08",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "Pearson lists a Tim Hortons before security on Terminal 1’s arrivals level. Its image shows a counter and a queue area. Air Canada identifies baggage claim as a reporting point for damage noticed at arrival.",
+          "sources": [
+            "S07",
+            "S08",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can staff reach a traveller who has moved to the public hall, and can the traveller manage food collection with the temporary aid?"
+      ],
+      "rating": "partial",
+      "reason": "A listing on the same level cannot establish a route back to a controlled area. A passenger may need to agree on a public meeting point before collecting food. The photograph cannot establish whether someone can order, collect and carry an item independently.",
+      "nextEvidence": "Walk the permitted public route with a volunteer. Simulate a callback during ordering and ask where the handoff will occur. Record any required assistance and avoid assuming re-entry."
+    },
+    {
+      "dimension": "departure",
+      "question": "Can the passenger get home with the aid actually provided?",
+      "scopeChange": "Examined Terminal 1 ground transport after a domestic arrival. Kept private pickup, WheelTrans and taxi instructions separate.",
+      "sources": [
+        "S04",
+        "S05",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Pearson lists Door D for regular taxis and directs passengers needing an accessible vehicle for a non-folding aid to the pre-arranged desk inside Door A. Its WheelTrans pickup is at Door E between E1 and E3. Drivers collecting someone outside cannot leave vehicles unattended there.",
+          "sources": [
+            "S04",
+            "S05",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Who checks the new equipment against the onward plan and explains the difference between the request desk and the vehicle meeting point?"
+      ],
+      "rating": "partial",
+      "reason": "A replacement with different folding characteristics can change the vehicle needed. A traveller may be able to move through the hall and still need a revised ride. The location of a request desk alone gives no evidence of vehicle availability or boarding.",
+      "nextEvidence": "Compare an unchanged pickup with a hypothetical switch to a non-folding loaner. Ask the traveller to locate the request point, then verify actual boarding arrangements with transport staff. Record waiting time and any failed pickups."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "How much privacy and control can a traveller retain during a wait?",
+      "scopeChange": "Considered communication and privacy using documented facilities. There was no on-site sound or crowd assessment.",
+      "sources": [
+        "S06",
+        "S04",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "Pearson describes an intercom at its assisted changeroom and provides an airport help number. It gives distinct instructions for indoor meetings and outdoor collection. The airline offers an online route for reporting damage when an immediate report is impractical.",
+          "sources": [
+            "S06",
+            "S04",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a passenger choose how to be contacted and receive an update without repeating private information in public?"
+      ],
+      "rating": "partial",
+      "reason": "Each change of location can require another explanation. A person might prefer a written update to a public discussion of equipment needs. The material cannot tell us whether the hall feels reassuring, whether a call is audible or what format any traveller prefers.",
+      "nextEvidence": "Test a spoken update and a written alternative chosen by participants. Ask them to repeat the next action and rate privacy and effort in their own words. Do not record bystanders or infer emotion from appearance."
+    },
+    {
+      "dimension": "photography",
+      "question": "Which details help identify a device or place, and which require other evidence?",
+      "scopeChange": "Separated handling photographs, complaint evidence and public wayfinding. No personal claim photographs were collected.",
+      "sources": [
+        "S01",
+        "S03",
+        "S07",
+        "S08"
+      ],
+      "observations": [
+        {
+          "text": "Air Canada suggests an equipment image for the powered aid form. The CTA lists photographs as possible evidence of damage. In Pearson’s outlet photo, red Tim Hortons lettering sits above illuminated menu boards. A curved counter fronts the service area and belt barriers cross the foreground.",
+          "sources": [
+            "S01",
+            "S03",
+            "S07",
+            "S08"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can the passenger document a functional change without disclosing unrelated personal information or relying solely on a photograph?"
+      ],
+      "rating": "partial",
+      "reason": "The storefront can serve as a recognition cue. The frame excludes the route from baggage claim and provides no reliable scale for turning space. A device photo can identify a part but may miss a fault that appears only during use.",
+      "nextEvidence": "Use a mock device record and a description of an intermittent fault. Ask staff which facts remain uncertain and when qualified assessment is needed. For wayfinding, compare the image with current signage at seated height. Obtain consent before capturing any new images."
+    },
+    {
+      "dimension": "story",
+      "question": "When would the passenger consider the recovery complete?",
+      "scopeChange": "This is a fictional scenario assembled from public guidance. It describes no actual traveller, employee or incident.",
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "Air Canada describes temporary provision, repair and expense reimbursement. The CTA distinguishes needs during temporary use from the response to an irreparable aid. Pearson identifies a specific desk for passengers needing a vehicle for a non-folding aid.",
+          "sources": [
+            "S01",
+            "S03",
+            "S04",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Would the traveller describe the problem as settled after leaving Pearson if repairs, expenses or daily mobility remained unresolved?"
+      ],
+      "rating": "partial",
+      "reason": "Imagine a traveller expecting a folding chair and a family car. Their chair comes back damaged. A temporary chair lets them move through arrivals, but it does not fold. Their driver is already outside. The traveller asks who can arrange another ride and who will call tomorrow about repairs. Pause here. The sources cannot supply the answers for this individual.",
+      "nextEvidence": "Ask separately about the moment of arrival, the first trip home and the return of the repaired device. Compare a successful first offer with one requiring a different chair. Let participants define which activities matter and when they resumed."
+    }
+  ]
+}
