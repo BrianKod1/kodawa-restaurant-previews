@@ -1,0 +1,27 @@
+{
+  "caseNumber": 55,
+  "institutionName": "Lufthansa Express Rail — Frankfurt Airport",
+  "slug": "lufthansa-express-rail-frankfurt-airport",
+  "institutionType": "Integrated rail and aviation service",
+  "sector": "intermodal-transport-hospitality",
+  "canonicalPath": "khds/research/institutions/intermodal-transport-hospitality/lufthansa-express-rail-frankfurt-airport/",
+  "stagingPath": "khds/staging/case-55-lufthansa-express-rail-frankfurt-airport",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-16T22:04:19.005Z",
+  "baseCommit": "1dffdc8fa59fb70a6c162f6a9680420ca93f3d3c"
+}

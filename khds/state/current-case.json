@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 54,
-    "institutionName": "Air Canada — Mobility Aid Recovery at Toronto Pearson International Airport",
-    "slug": "air-canada-mobility-aid-recovery-toronto-pearson",
-    "institutionType": "International passenger airline",
-    "sector": "aviation-accessibility-and-recovery",
-    "canonicalPath": "khds/research/institutions/aviation-accessibility-and-recovery/air-canada-mobility-aid-recovery-toronto-pearson/",
+    "caseNumber": 55,
+    "institutionName": "Lufthansa Express Rail — Frankfurt Airport",
+    "slug": "lufthansa-express-rail-frankfurt-airport",
+    "institutionType": "Integrated rail and aviation service",
+    "sector": "intermodal-transport-hospitality",
+    "canonicalPath": "khds/research/institutions/intermodal-transport-hospitality/lufthansa-express-rail-frankfurt-airport/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 55,
+  "expectedNextCase": 56,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-54-air-canada-mobility-aid-recovery-toronto-pearson/publication.json",
+    "journalPath": "khds/staging/case-55-lufthansa-express-rail-frankfurt-airport/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-12-15T18:40:13.074Z",
-    "contentDigest": "dccc4d6f2dec7c93984fc713b4e63ae2cd4cf95a57affb459a6baa4ad71a2bfd",
+    "approvedAt": "2026-12-16T22:05:55.892Z",
+    "contentDigest": "e07e27773efcea618a45f5f7d363649c742b8fd16e2c2cfa406eb49f895754e1",
     "controlChanges": []
   },
   "historyReconciliation": {

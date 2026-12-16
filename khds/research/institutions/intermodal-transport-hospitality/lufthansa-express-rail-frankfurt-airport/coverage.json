@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can someone reading the guarantee discover what to do about booked help if the train changes?",
+      "scopeChange": "Compared Lufthansa’s English product description with DB’s German product and assistance pages.",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Both operators describe automatic rebooking following disruption. Lufthansa also describes a wheelchair escort at departure and help reaching the gate. DB separately instructs passengers switching connections to update registered assistance through its Mobility Service Centre.",
+          "sources": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the first message after cancellation identify any passenger action for someone with a DB assistance registration?"
+      ],
+      "rating": "partial",
+      "reason": "A passenger who reads the product page has a reason to expect a revised itinerary. The action concerning a DB assistance registration appears in a different context. The pages do not establish whether the actual rebooking notice brings those instructions together.",
+      "nextEvidence": "Show a consented, redacted change notice to readers using their preferred language. Ask what has changed, what still needs checking and who can help. Record which answer requires leaving the message."
+    },
+    {
+      "dimension": "reservation",
+      "question": "What can a passenger establish about a reserved seat, wheelchair space and help boarding?",
+      "scopeChange": "Examined an Express Rail booking alongside general DB guidance. No live reservation was created.",
+      "sources": [
+        "S01",
+        "S04",
+        "S08"
+      ],
+      "observations": [
+        {
+          "text": "Lufthansa includes a rail seat reservation and invites passengers to describe assistance needs when booking. DB describes a wheelchair space with a nearby seat and an option to reserve an adjacent companion seat. Its general guidance distinguishes assistance registration from buying through DB channels.",
+          "sources": [
+            "S01",
+            "S04",
+            "S08"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which requested items are visible in the original and replacement confirmations for a booking made through Lufthansa?"
+      ],
+      "rating": "partial",
+      "reason": "A seat number provides limited evidence for someone who needs to remain in a wheelchair. The DB online booking rules do not establish what Lufthansa transmits to DB. Each passenger may require a different combination of space, seating and help.",
+      "nextEvidence": "With permission, compare a passenger who transfers to a seat with one who remains in their chair. Inspect confirmations for the correct train, chair space, companion seating if requested, and help at each end."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "How should a passenger prepare when the rail departure and flight have different deadlines?",
+      "scopeChange": "Compared preparation for the original trip with a same-day change after timely advance notice.",
+      "sources": [
+        "S01",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "FraCareServices asks for airport assistance requests through the airline or agency at least 48 hours before departure and does not accept direct bookings. Lufthansa describes a DB escort to the train seat 30 minutes before train departure. Its check-in window closes 15 minutes before train departure.",
+          "sources": [
+            "S01",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "If an alternative leaves in 20 minutes, what meeting arrangement can staff actually offer?"
+      ],
+      "rating": "partial",
+      "reason": "A traveller using the final check-in minute as a station arrival target would already be 15 minutes past the described escort time. The advance notice serves a separate purpose. It does not resolve how a timely request gets updated during disruption.",
+      "nextEvidence": "Use a fictional 10:00 train. Ask the traveller to distinguish the 09:30 escort time from the 09:45 check-in cutoff. Then change the service at 09:40 and ask staff to supply a feasible next action. Do not calculate a new appointment automatically."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Where does rail assistance end and airport assistance begin at Frankfurt?",
+      "scopeChange": "Examined the long-distance station and Terminal 1. The airport also has a regional station, outside this case.",
+      "sources": [
+        "S01",
+        "S06",
+        "S07",
+        "S12"
+      ],
+      "observations": [
+        {
+          "text": "DB lists help with leaving the train and places its information desk on the service level under The Squaire. FraCareServices lists a pickup point on the link between the long-distance station and terminal. Lufthansa describes onward help to the gate. FraCareServices also lists help through security.",
+          "sources": [
+            "S01",
+            "S06",
+            "S07",
+            "S12"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Who meets the revised train, who covers the distance to the pickup point and how does the passenger recognise the handoff?"
+      ],
+      "rating": "partial",
+      "reason": "A traveller may first need assistance to exit the carriage before reaching the advertised pickup point. The location list alone cannot identify where staff will meet a particular traveller. The two descriptions could be parts of one coordinated service.",
+      "nextEvidence": "Walk the route with permission and record the train door, first staff contact, any unescorted segment, agreed meeting point and receiving staff confirmation. Compare these with the original plan and a platform change."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can a passenger identify a reachable place to wait and a person who will update them?",
+      "scopeChange": "Used the period on the train and at Frankfurt’s station as the stay. No lounge access assumed.",
+      "sources": [
+        "S03",
+        "S04",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "DB recommends arranging boarding or alighting help in advance. The Frankfurt long-distance station page lists mobile staff availability separately from information desk hours. DB directs travellers with questions during a journey to station or onboard staff.",
+          "sources": [
+            "S03",
+            "S04",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can the traveller get an update from where they are, including when the information desk is closed?"
+      ],
+      "rating": "partial",
+      "reason": "An information desk can be on another level from someone waiting for help off a train. A staffing timetable cannot tell the passenger whether a named colleague has received the revised request.",
+      "nextEvidence": "Simulate a late arrival. Ask onboard staff and the traveller independently where the next contact should occur. Record who takes responsibility for the update and how long the passenger remains without an agreed plan."
+    },
+    {
+      "dimension": "dining",
+      "question": "What happens to a passenger’s ability to order food if a replacement train or seat changes?",
+      "scopeChange": "Restricted the question to an ICE offering catering. No included meal or guaranteed stock is assumed.",
+      "sources": [
+        "S01",
+        "S08",
+        "S09"
+      ],
+      "observations": [
+        {
+          "text": "Lufthansa assigns rail class according to the flight cabin. DB describes digital ordering to a first-class seat when available and menu viewing with in-person ordering for second class. It also describes a staff call button at ICE wheelchair tables.",
+          "sources": [
+            "S01",
+            "S08",
+            "S09"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which ordering and collection options can staff offer from a wheelchair space on the actual service?"
+      ],
+      "rating": "partial",
+      "reason": "A call button gives a way to ask for help. The cited material does not establish an entitlement to delivery in second class. A changed seat or train may warrant checking how someone who cannot reach the bistro can order.",
+      "nextEvidence": "Check the menu and order functions on a consented journey in each class. Ask staff about alternatives before placing any order. Record whether food could be obtained while remaining in the wheelchair space."
+    },
+    {
+      "dimension": "departure",
+      "question": "Which transfer steps still matter after the flight is protected?",
+      "scopeChange": "Followed the outbound route with one bag to check and no advance baggage collection.",
+      "sources": [
+        "S01",
+        "S02",
+        "S10",
+        "S12"
+      ],
+      "observations": [
+        {
+          "text": "DB describes passenger responsibility for baggage on the rail leg until terminal drop-off. Lufthansa directs travellers to the departure halls for bag drop and describes faster security access. FraCareServices lists support at security.",
+          "sources": [
+            "S01",
+            "S02",
+            "S10",
+            "S12"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can the passenger and bag reach the correct flight, and who checks that after a train or gate change?"
+      ],
+      "rating": "partial",
+      "reason": "The advertised walk covers only part of the transfer. Leaving the train, waiting for help, taking a lift, handling luggage, dropping the bag and reaching the revised gate all affect the result. Published passenger responsibility alone cannot tell us what lifting or carrying help is available.",
+      "nextEvidence": "With consent, record actual times for assistance, bag acceptance, security exit and gate arrival. Compare against staff-confirmed deadlines for that flight. Record boarding separately and identify any step that required another person."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "Can the traveller tell which instruction is current when several messages arrive?",
+      "scopeChange": "Considered uncertainty and communication. No on-site observations of noise, crowds or emotional state were made.",
+      "sources": [
+        "S01",
+        "S03",
+        "S06",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "Lufthansa describes notification of a new connection. DB links registered assistance to the chosen connection. The station lists an information desk and FraCareServices lists an airport pickup point.",
+          "sources": [
+            "S01",
+            "S03",
+            "S06",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the passenger know whether to wait, ask someone nearby or move with an escort?"
+      ],
+      "rating": "partial",
+      "reason": "Several places can sound like the next destination. Someone holding an earlier meeting instruction may need a clear statement about whether it still applies. The published directions cannot establish how reassuring the actual exchange feels.",
+      "nextEvidence": "Present a simulated old appointment and a later itinerary update in accessible formats. Ask participants to explain their next move and rate confidence. Repeat with a staff-confirmed location and compare errors without inferring distress."
+    },
+    {
+      "dimension": "photography",
+      "question": "Can a visual guide help someone recognise the handoff from rail to airport staff?",
+      "scopeChange": "Inspected Lufthansa’s transfer illustration. No route photograph or verified sightline was available for comparison.",
+      "sources": [
+        "S01",
+        "S06",
+        "S11"
+      ],
+      "observations": [
+        {
+          "text": "The graphic runs from a red train at left past a standing figure with a suitcase and a checkpoint to a plane rising at right. Two small check marks appear along the route. It shows no lift, staff meeting or named assistance point. FraCareServices lists a station pickup point in text.",
+          "sources": [
+            "S01",
+            "S06",
+            "S11"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Would a current photograph of the agreed meeting place, with equivalent text and directions, reduce wrong turns?"
+      ],
+      "rating": "partial",
+      "reason": "The sequence helps explain the order of travel. A traveller looking for a physical landmark would need additional information. The absence of a symbol in one illustration says nothing about installed signs.",
+      "nextEvidence": "Obtain permission for seated and standing views without identifiable bystanders. Test the diagram alone and with a landmark description. Count correct identifications and check comprehension with nonvisual users."
+    },
+    {
+      "dimension": "story",
+      "question": "What would make the next departure a usable choice for this passenger?",
+      "scopeChange": "Fictional Mannheim scenario. No real incident, ticket or staff quotation is represented.",
+      "sources": [
+        "S01",
+        "S03",
+        "S05",
+        "S06"
+      ],
+      "observations": [
+        {
+          "text": "Lufthansa permits another DB train on the booked route following cancellation. DB says help is registered against a connection. Airport assistance requests go through the airline or agency. A pickup point is listed between the airport station and terminal.",
+          "sources": [
+            "S01",
+            "S03",
+            "S05",
+            "S06"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What would staff and the passenger each need to know before choosing the earlier alternative or waiting for a later one?"
+      ],
+      "rating": "partial",
+      "reason": "Imagine a traveller who has arranged help and has one suitcase. The Mannheim train is cancelled. Another leaves in twenty minutes. The passenger can see the departure board but needs help to board and leave the train. A companion asks whether anyone in Frankfurt knows which carriage to meet. The ticket rule answers only part of that question. Stop before deciding which service they take.",
+      "nextEvidence": "Run the same scenario twice. First give the traveller an itinerary only. Then add acknowledgements from the departure and receiving teams. Compare choices and explanations. Include the possibility that the original system already provides sufficient detail."
+    }
+  ]
+}

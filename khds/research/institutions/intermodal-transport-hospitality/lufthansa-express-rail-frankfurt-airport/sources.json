@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.lufthansa.com/de/en/lufthansa-express-rail",
+      "sections": "Lufthansa Express Rail. Transfer guarantee, station list, check-in, advance seats, gate escort, baggage and train-specific validity exceptions.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.bahn.de/angebot/weiterreise/bahn-flug/lufthansa-express-rail",
+      "sections": "DB Express Rail. Transfer guarantee and passenger baggage responsibility.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the indicated German operator text directly and paraphrased it in English.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.bahn.de/faq/aenderung-reiseverbindung",
+      "sections": "DB. What a change of connection means for registered assistance. Single answer on changing the registration.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the indicated German operator text directly and paraphrased it in English.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.bahn.de/faq/pk/service/individuelle-reise",
+      "sections": "DB individual travel FAQ. Assistance registration and cancellation, station or train contacts during travel and wheelchair space booking.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the indicated German operator text directly and paraphrased it in English.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.fracareservices.com/english/your-journey/how-to-apply-for-assistance/",
+      "sections": "FraCareServices. Advance notification recipients, timing and booking channel.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.fracareservices.com/english/your-journey/services-at-the-airport/",
+      "sections": "FraCareServices. Terminal 1 pickup points, including the route from the long-distance station.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://db.info/en/frankfurt-am-main-flughafen-fernbahnhof",
+      "sections": "DB Frankfurt Airport long-distance station. Lifts, mobile service, information desk and service hours.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.bahn.de/bahnbusiness/faq/service-einrichtungen-in-zuegen",
+      "sections": "DB train facilities. Wheelchair space, adjacent seating, companion seating and ICE call button.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the indicated German operator text directly and paraphrased it in English.",
+      "access": "inspected"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.bahn.de/service/zug/bordgastronomie/digitale-bordgastronomie",
+      "sections": "DB digital catering. First and second class ordering and availability of the ordering function.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the indicated German operator text directly and paraphrased it in English.",
+      "access": "inspected"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.lufthansa.com/in/en/prepare-for-your-trip/getting-to-and-from-the-airport/lufthansa-express-rail-briefing",
+      "sections": "Lufthansa passenger briefing in English. Carrying bags, terminal check-in and fast lane on the outbound journey.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.lufthansa.com/content/dam/lh/images/pixels_variations/LH_Express_rail_Teaser_Fernbahnhof_1440x461.jpg.transform/lh-dcep-transform-width-1440/img.jpg",
+      "sections": "Lufthansa. Transfer illustration beside the Terminal 1 walking guidance in S01.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Opened the linked image in a browser and inspected the rendered artwork. It is a diagram, not a station photograph.",
+      "access": "inspected"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.fracareservices.com/english/your-journey/our-services/",
+      "sections": "FraCareServices. Assistance on departure and during security checks.",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S13",
+      "url": "https://www.fracareservices.com/app/download/13127179626/2026%2BCatalogue%2Bof%2BPRM%2Bservices.pdf?t=1790137544",
+      "sections": "2026 assistance service catalogue",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Unverified",
+      "method": "Document unavailable through the retrieval tool. Excluded from findings. Obtain a current copy for the route walkthrough.",
+      "access": "blocked"
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bahnhof.de/downloads/station-plans/7982.pdf",
+      "sections": "DB station plan",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Unverified",
+      "method": "Document unavailable through the retrieval tool. Excluded from findings. Obtain a current copy for the route walkthrough.",
+      "access": "blocked"
+    },
+    {
+      "id": "S15",
+      "url": "https://www.frankfurt-airport.com/en/transport-and-parking/to-from-the-airport/travel-by-train.html",
+      "sections": "Frankfurt Airport train access page",
+      "accessDate": "2026-12-16",
+      "sourceDate": "Unverified",
+      "method": "Document unavailable through the retrieval tool. Excluded from findings. Obtain a current copy for the route walkthrough.",
+      "access": "blocked"
+    }
+  ]
+}
