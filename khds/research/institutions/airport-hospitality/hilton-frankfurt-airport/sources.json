@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.hilton.com/en/hotels/frahahi-hilton-frankfurt-airport/",
+      "sections": "Hilton Frankfurt Airport. Property overview, accessible rooms FAQ, public facilities and check-in times.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.hilton.com/en/hotels/frahahi-hilton-frankfurt-airport/rooms/",
+      "sections": "Hilton Frankfurt Airport. All and Accessible tabs, Accessible King Room and Accessible King Executive descriptions. One guest, one room, 17–18 December 2026.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "The text view lacked room cards. Opened the rendered room selector in a browser, checked the dates and occupancy, selected Accessible and expanded both sold-out room descriptions. No booking made.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.hilton.com/en/hotels/frahahi-hilton-frankfurt-airport/hotel-location/",
+      "sections": "Hilton location and transportation. The Squaire, Terminal 1 pedestrian bridge and long-distance station.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.hilton.com/en/hotels/frahahi-hilton-frankfurt-airport/hotel-info/",
+      "sections": "Hilton property information. Airport shuttle, check-in and cancellation conditions.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.hilton.com/en/hotels/frahahi-hilton-frankfurt-airport/dining/",
+      "sections": "Hilton dining. Rise breakfast and dinner, The FIFTH opening times and location, room service listing.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.hilton.com/en-gb/help-center/hotel-information/accessible-features-and-rooms/",
+      "sections": "Hilton Help Centre. Room-level variation, shower and bath categories. General brand guidance.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.lufthansa.com/de/en/flight-disruptions",
+      "sections": "Lufthansa. Meal voucher, overnight hotel arrangements, independent bookings and supporting receipts.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.lufthansa.com/de/en/accessible-travel",
+      "sections": "Lufthansa. Timing of assistance notification and response to short notice.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.fracareservices.com/english/your-journey/how-to-apply-for-assistance/",
+      "sections": "FraCareServices. Request channels and advance notice.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S10",
+      "url": "https://www.fracareservices.com/english/your-journey/services-at-the-airport/",
+      "sections": "FraCareServices. Terminal 1 mobility pickup points and distinction between long-distance and regional stations.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S11",
+      "url": "https://www.fracareservices.com/english/your-journey/our-services/",
+      "sections": "FraCareServices. Arrival, departure, transit, security support and public transport escort.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S12",
+      "url": "https://www.hilton.com/im/en/FRAHAHI/4671841/hilton-frankfurt-airport.jpg?ch=1983&cw=3543&gravity=NorthWest&impolicy=crop&rh=430&rw=768&xposition=0&yposition=189",
+      "sections": "Hilton property gallery. Exterior image linked from S01.",
+      "accessDate": "2026-12-17",
+      "sourceDate": "Undated",
+      "method": "Opened the image directly in the browser. Examined the illuminated signs, facade and street perspective. No capture date or indoor route inferred.",
+      "access": "inspected"
+    }
+  ]
+}

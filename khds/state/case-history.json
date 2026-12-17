@@ -389,6 +389,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-55-lufthansa-express-rail-frankfurt-airport/publication.json"
+    },
+    {
+      "caseNumber": 56,
+      "institutionName": "Hilton Frankfurt Airport",
+      "slug": "hilton-frankfurt-airport",
+      "institutionType": "International airport hotel",
+      "sector": "airport-hospitality",
+      "canonicalPath": "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-56-hilton-frankfurt-airport/publication.json"
     }
   ],
   "priorIdentities": [

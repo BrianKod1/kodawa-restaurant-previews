@@ -1,0 +1,27 @@
+{
+  "caseNumber": 56,
+  "institutionName": "Hilton Frankfurt Airport",
+  "slug": "hilton-frankfurt-airport",
+  "institutionType": "International airport hotel",
+  "sector": "airport-hospitality",
+  "canonicalPath": "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/",
+  "stagingPath": "khds/staging/case-56-hilton-frankfurt-airport",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-17T20:47:37.932Z",
+  "baseCommit": "6ce969eaa3f02c4dfa21a6b25d06edf17fd5cd28"
+}

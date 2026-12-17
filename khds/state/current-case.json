@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 55,
-    "institutionName": "Lufthansa Express Rail — Frankfurt Airport",
-    "slug": "lufthansa-express-rail-frankfurt-airport",
-    "institutionType": "Integrated rail and aviation service",
-    "sector": "intermodal-transport-hospitality",
-    "canonicalPath": "khds/research/institutions/intermodal-transport-hospitality/lufthansa-express-rail-frankfurt-airport/",
+    "caseNumber": 56,
+    "institutionName": "Hilton Frankfurt Airport",
+    "slug": "hilton-frankfurt-airport",
+    "institutionType": "International airport hotel",
+    "sector": "airport-hospitality",
+    "canonicalPath": "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 56,
+  "expectedNextCase": 57,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-55-lufthansa-express-rail-frankfurt-airport/publication.json",
+    "journalPath": "khds/staging/case-56-hilton-frankfurt-airport/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-12-16T22:05:55.892Z",
-    "contentDigest": "e07e27773efcea618a45f5f7d363649c742b8fd16e2c2cfa406eb49f895754e1",
+    "approvedAt": "2026-12-17T20:50:18.066Z",
+    "contentDigest": "29425d295b5f8285112ef3219c0d210fbbfa21a108a7a357828b2796370015a1",
     "controlChanges": []
   },
   "historyReconciliation": {

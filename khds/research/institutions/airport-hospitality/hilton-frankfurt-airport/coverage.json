@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "What could a traveller verify before accepting an overnight option?",
+      "scopeChange": "Considered a cancelled Lufthansa flight from Frankfurt with next-day departure. Hilton is a candidate property in this scenario.",
+      "sources": [
+        "S07",
+        "S01",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Lufthansa describes arranging a hotel when departure moves to the next day and suggests checking messages. Hilton describes a hotel above the long-distance station with accessible guestrooms and a covered connection to Terminal 1.",
+          "sources": [
+            "S07",
+            "S01",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the passenger receive the precise property, arrival instructions and a contact who can check room requirements before they leave the terminal?"
+      ],
+      "rating": "partial",
+      "reason": "The airline can explain how accommodation is arranged. The property can describe its building. Neither page identifies a room allocated to an individual. The sources establish no contract between these parties.",
+      "nextEvidence": "Compare a redacted airline message with a property confirmation. Ask travellers to name the hotel, identify the route and explain how they would verify one essential room feature."
+    },
+    {
+      "dimension": "reservation",
+      "question": "Can a guest distinguish general hotel availability from a room they can use tonight?",
+      "scopeChange": "Observed one public search on 17 December 2026 for one guest, one room and checkout on 18 December. No dates were varied.",
+      "sources": [
+        "S02",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "The All tab reported five room types found and twelve sold out. The Accessible tab showed no availability for those dates. Both Accessible King Room and Accessible King Executive carried sold-out labels. Lufthansa describes airline arrangements and a separate route for reasonable self-booked costs.",
+          "sources": [
+            "S02",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "If public categories are sold out, can the allocating team obtain a room with the actual required features or identify a suitable alternative before the guest moves?"
+      ],
+      "rating": "partial",
+      "reason": "This snapshot documents the result a public user saw. It does not disclose held rooms, cancellations, inventory available by telephone or airline allocations. It also cannot establish a recurring shortage. The available general categories require separate assessment.",
+      "nextEvidence": "Repeat the paired search at recorded times while keeping dates and party size constant. With permission, compare the display against contemporaneous hotel and airline responses. Distinguish an unconfirmed request from an accepted allocation."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "How does the traveller know who will meet them tonight and tomorrow?",
+      "scopeChange": "Assumed an original timely request followed by a same-day rebooking. The guest can access the public side of the airport.",
+      "sources": [
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "observations": [
+        {
+          "text": "Lufthansa advises early notice of support needs and says it will try to help at short notice without guaranteeing service. FraCareServices asks for notice through the airline or agency at least 48 hours before departure and does not take direct bookings. Lufthansa separately describes overnight arrangements.",
+          "sources": [
+            "S07",
+            "S08",
+            "S09"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Who updates the assistance record when departure moves overnight, and is the late arrival acknowledged by the property?"
+      ],
+      "rating": "partial",
+      "reason": "The guidance for a first request leaves an important question about updating an earlier request. A person who notified the airline weeks ago needs to know which revised services staff can already see. Starting another request without checking could duplicate work.",
+      "nextEvidence": "Compare timestamps on the original request, reassigned flight, hotel acceptance and morning assistance acknowledgement. Ask each team to identify its next action. Record any requirement the passenger has to repeat."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Can the guest reach reception with a mobility device and luggage after a late disruption?",
+      "scopeChange": "Examined the public Terminal 1 connection. No travel time, lift status or escort to the hotel was verified.",
+      "sources": [
+        "S01",
+        "S03",
+        "S04",
+        "S10",
+        "S11"
+      ],
+      "observations": [
+        {
+          "text": "Hilton describes a pedestrian bridge to The Squaire and accessible lifts and registration desk. The hotel lists no Frankfurt Airport shuttle. FraCareServices lists a pickup point on the route between the long-distance station and terminal, and describes assistance with public transport.",
+          "sources": [
+            "S01",
+            "S03",
+            "S04",
+            "S10",
+            "S11"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Where exactly does each escort finish, and what happens if the traveller cannot continue independently with their luggage?"
+      ],
+      "rating": "partial",
+      "reason": "The station link is a useful landmark. It does not establish that anyone meets a passenger at the hotel door. A traveller may need someone to cover the distance between the airport team’s last agreed point and the desk.",
+      "nextEvidence": "Walk both directions with consenting participants and authorised staff. Record route choices, lift access, help with luggage and any interval without requested assistance. Test a lift outage in a tabletop exercise."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can a guest confirm the features they rely on before accepting the key?",
+      "scopeChange": "Reviewed both accessible king categories. No physical dimensions were measured and no room was entered.",
+      "sources": [
+        "S01",
+        "S02",
+        "S06"
+      ],
+      "observations": [
+        {
+          "text": "Both room descriptions specify an accessible shower, toilet grab rails, a higher toilet and an emergency pull cord. Hilton’s property FAQ mentions 32 inches of clear width at entry or passage doors. Hilton’s wider guidance distinguishes roll-in showers from other accessible bathing arrangements.",
+          "sources": [
+            "S01",
+            "S02",
+            "S06"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can staff verify each feature the guest identifies as essential for the actual room, particularly after a last-minute substitution?"
+      ],
+      "rating": "partial",
+      "reason": "The room descriptions give a guest specific features to discuss. They do not resolve shower threshold height, transfer side, bed clearance or the location of a usable charging outlet. A generic width cannot establish the narrowest point on the full route.",
+      "nextEvidence": "Ask the property for a measured description linked to an agreed room category. Compare the room offered with the room assigned and invite the guest to assess suitability. Record the reason for any change without collecting a diagnosis."
+    },
+    {
+      "dimension": "dining",
+      "question": "What can a guest eat if they arrive at 23:15 and leave at 05:30?",
+      "scopeChange": "Used fictional local times and the published operating hours. No meal was ordered or voucher tested.",
+      "sources": [
+        "S05",
+        "S07",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "Rise lists dinner until 22:30 and breakfast from 06:00. The FIFTH lists closing at midnight and describes bar food. Hilton lists room service. The accessible executive category includes buffet breakfast at Rise. Lufthansa links its meal voucher to the affected flight’s boarding pass for use at participating airport restaurants.",
+          "sources": [
+            "S05",
+            "S07",
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can staff identify an available meal that meets the guest’s stated needs, tell them how to pay and arrange collection before departure?"
+      ],
+      "rating": "partial",
+      "reason": "At 23:15 the bar has 45 minutes of advertised opening left. Kitchen availability, dietary suitability and voucher acceptance at the hotel remain unknown. A 05:30 exit precedes breakfast by 30 minutes even when the rate includes it.",
+      "nextEvidence": "Verify last food orders, room service hours, dietary information and voucher participation separately. Compare a meal obtained in the terminal with an approved hotel alternative. Record any expense awaiting a decision."
+    },
+    {
+      "dimension": "departure",
+      "question": "How can someone reach the assistance team before a rescheduled flight?",
+      "scopeChange": "Followed the return from the hotel to a possible Terminal 1 pickup point. The example does not assign an appointment.",
+      "sources": [
+        "S03",
+        "S08",
+        "S09",
+        "S10",
+        "S11"
+      ],
+      "observations": [
+        {
+          "text": "FraCareServices lists a pickup point on the long-distance station link and distinguishes it from the regional station. It describes help at departure and security. Requests go through the airline or travel agency. Hilton places the hotel above the long-distance station.",
+          "sources": [
+            "S03",
+            "S08",
+            "S09",
+            "S10",
+            "S11"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can the guest and receiving team independently identify the same location, time, flight and action if nobody arrives?"
+      ],
+      "rating": "partial",
+      "reason": "A published pickup point can help explain a route. It cannot establish the passenger’s agreed time or how to reach that point from the room. An early wake-up call would leave both questions open.",
+      "nextEvidence": "Compare a written morning plan against the airline’s latest flight information and staff acknowledgement. Record when the guest leaves the room, meets assistance, reaches security and boards. Ask who would resolve a missed meeting."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "How much of a short stay is spent resolving travel arrangements?",
+      "scopeChange": "Considered information and time demands. No sleep quality, sound levels or guest sentiment were measured.",
+      "sources": [
+        "S02",
+        "S05",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "Hilton describes soundproof windows in both accessible king categories. The hotel lists its lounge and bar near the lobby. Lufthansa directs passengers to messages about the overnight arrangement.",
+          "sources": [
+            "S02",
+            "S05",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What still needs the guest’s attention once they close the room door, and which updates would they want overnight?"
+      ],
+      "rating": "partial",
+      "reason": "In the example, 23:15 to 05:30 gives at most six hours and fifteen minutes on site. Checking in, finding food and arranging the return can reduce that time. Window descriptions give no measure of corridor noise, overnight calls or quality of rest.",
+      "nextEvidence": "Invite guests to record time of room access, last necessary contact, first morning action and perceived control over messages. Measure uninterrupted opportunity for rest separately from self-reported sleep. Keep essential flight updates available."
+    },
+    {
+      "dimension": "photography",
+      "question": "Can a traveller identify the correct destination from the exterior photograph?",
+      "scopeChange": "Inspected the property image and the photo caveat in both accessible room descriptions. No route or bathroom photographs were independently verified.",
+      "sources": [
+        "S12",
+        "S02",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The exterior image shows a curved facade against blue sky, long bands of windows, a white Hilton sign and red Hilton Garden Inn lettering below. The view is from road level. Both accessible room descriptions caution that photographs may differ from the exact room or features offered.",
+          "sources": [
+            "S12",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which indoor sign or entrance would help a guest distinguish the correct reception without relying on colour or an exterior view?"
+      ],
+      "rating": "partial",
+      "reason": "The building is distinctive, but a traveller arriving by the indoor bridge sees a different approach. Matching the facade alone leaves two hotel names to distinguish. The room image caveat also limits what can be inferred about a shower.",
+      "nextEvidence": "Obtain permission to photograph the bridge approach and last decision point from seated and standing heights. Test recognition with equivalent text directions and the exact property name. Record wrong turns, including visits to the other desk."
+    },
+    {
+      "dimension": "story",
+      "question": "At what moment can the traveller stop arranging tomorrow and start resting?",
+      "scopeChange": "Composite scenario for testing. This is fiction, with no claim of a customer incident or actual assignment by Lufthansa.",
+      "sources": [
+        "S02",
+        "S05",
+        "S07",
+        "S10"
+      ],
+      "observations": [
+        {
+          "text": "Lufthansa describes next-day hotel arrangements. The public Hilton search showed two unavailable accessible categories. Rise lists breakfast from 06:00. FraCareServices lists a station-link meeting point.",
+          "sources": [
+            "S02",
+            "S05",
+            "S07",
+            "S10"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which answer makes the guest comfortable accepting an offer, and which unanswered question would make them ask for another option?"
+      ],
+      "rating": "partial",
+      "reason": "Imagine the traveller at the terminal with a new boarding pass. The hotel website has general rooms, but both accessible options are marked sold out. The traveller asks whether anyone has checked the shower and who can help them get back at 05:30. A companion points out that breakfast starts later. Pause here. The team might have a suitable room held elsewhere or a different plan entirely.",
+      "nextEvidence": "Test two fictional outcomes. In one, staff confirm a held room with the needed features. In the other, staff offer another property and a revised transfer. Ask the traveller to explain the full plan before leaving and record which details affected their decision."
+    }
+  ]
+}
