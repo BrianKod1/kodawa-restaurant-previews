@@ -55,7 +55,8 @@
       "owner": "unassigned",
       "reviewer": "Brian Kodawa",
       "validation": [
-        "Static before/after: 13 missing root links → 0; no new findings. New-build visual/keyboard verification pending."
+        "Static before/after: 13 missing root links → 0; no new findings. New-build visual/keyboard verification pending.",
+        "Review branch rendered at 390 and 1440 in run 50732181834; root and Trunk first viewports inspected without measured overflow or failed local references. Focused below-fold and interactive keyboard checks remain pending."
       ]
     },
     {
@@ -162,7 +163,8 @@
       "owner": "unassigned",
       "reviewer": "Brian Kodawa",
       "validation": [
-        "Showcase portion implemented in branch, JS syntax and static regression pass. Gallery/form/ops fixes and browser/keyboard tests still pending."
+        "Showcase portion implemented in branch, JS syntax and static regression pass. Gallery/form/ops fixes and browser/keyboard tests still pending.",
+        "Review branch rendered at 390 and 1440 in run 50732181834; root and Trunk first viewports inspected without measured overflow or failed local references. Focused below-fold and interactive keyboard checks remain pending."
       ]
     },
     {
@@ -312,7 +314,7 @@
     {
       "id": "IMP-009",
       "title": "Brand-specific visual craft and responsive performance",
-      "priority": "P2",
+      "priority": "P1",
       "status": "proposed",
       "targets": [
         "index.html",
@@ -346,9 +348,10 @@
         "khds/research/restaurants/ankole/knowledge-extraction.md",
         "khds/research/restaurants/trunk-tandoor/knowledge-extraction.md",
         "khds/research/restaurants/cultiva/knowledge-extraction.md",
-        "khds/implementation/audit-2026-12-21.md"
+        "khds/implementation/audit-2026-12-21.md",
+        "khds/implementation/render-audit-2026-12-21.json"
       ],
-      "finding": "Several soft hero images and similar editorial layouts; Top Rise overflow, tiny text and image contrast need review.",
+      "finding": "Several soft hero images and similar editorial layouts; Top Rise overflow, tiny text and image contrast need review. Isolated CI reported 9 mobile overflow observations (270 Rooftop 48px, Carnivore 115px, Kilimanjaro/Mama Oliech/Oliveira/Summer Lounge/Trattoria 8px each, Tamarind 35px, Top Rise 6px) and Top Rise desktop 22px. Reproduce actual visible impact.",
       "transferHypothesis": "Intent-specific imagery and composition improve clarity without making concepts look identical.",
       "acceptanceCriteria": [
         "Respect distinct brand and venue identity; use authorized assets.",
@@ -363,7 +366,9 @@
       "effort": "large",
       "owner": "unassigned",
       "reviewer": "Brian Kodawa",
-      "validation": []
+      "validation": [
+        "52 preview branch viewports rendered in run 50732181834; no page/load errors; overflow observations are unremediated."
+      ]
     },
     {
       "id": "IMP-010",
@@ -460,7 +465,8 @@
       "owner": "unassigned",
       "reviewer": "Brian Kodawa",
       "validation": [
-        "Static baseline: 1 missing target and 1 missing fragment → 0; browser verification pending."
+        "Static baseline: 1 missing target and 1 missing fragment → 0; browser verification pending.",
+        "Review branch rendered at 390 and 1440 in run 50732181834; root and Trunk first viewports inspected without measured overflow or failed local references. Focused below-fold and interactive keyboard checks remain pending."
       ]
     },
     {

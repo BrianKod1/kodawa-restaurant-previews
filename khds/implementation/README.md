@@ -2,7 +2,7 @@
 
 This track applies published research to Kodawa Labs' existing website concepts and synthesis builds. It is **concept validation**, not independent hospitality research. A convincing prototype, a passing test or an improved conversion proxy does not promote any KHDS pattern or establish an operator's real results.
 
-Start here: [initial showcase audit](audit-2026-12-21.md), [machine baseline](initial-audit.json), [current accepted source debt](baseline.json), [prioritized implementation backlog](backlog.json), [research intake](intake.json).
+Start here: [initial showcase audit](audit-2026-12-21.md), [machine baseline](initial-audit.json), [current accepted source debt](baseline.json), [review-branch browser measurements](render-audit-2026-12-21.json), [prioritized implementation backlog](backlog.json), [research intake](intake.json).
 
 ## Keep the tracks separate
 
@@ -59,4 +59,4 @@ One item needs stable ID, title, priority, status, target routes, evidence refs,
 
 ## Pilot
 
-The initial branch proposes adding the hidden 12 restaurant concepts and Avenlo guest/ops entry to the showcase, fixing the Trunk stylesheet filename and top anchor, and improving the showcase audit selector's state and reduced-motion behavior. It does not deploy changes or replace individual restaurant designs. Static evidence is in the original and updated baselines; candidate mobile/desktop screenshots and human review remain required before merge.
+The initial branch proposes adding the hidden 12 restaurant concepts and Avenlo guest/ops entry to the showcase, fixing the Trunk stylesheet filename and top anchor, and improving the showcase audit selector's state and reduced-motion behavior. It does not deploy changes or replace individual restaurant designs. Static evidence is in the original and updated baselines. GitHub Actions rendered the candidate at 390px and 1440px; focused below-fold visual and keyboard interaction checks and explicit human review remain required before merge.
