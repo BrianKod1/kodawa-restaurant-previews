@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 1,
+  "scope": "source and isolated-render QA; not operator or accessibility certification",
+  "routes": [
+    {
+      "page": "index.html",
+      "title": "Kodawa Labs — Restaurant Futures",
+      "h1": [
+        "Restaurant websites designed to make people want to go."
+      ],
+      "images": 13,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "index.html",
+        "khds-builds/avenlo-house/index.html",
+        "khds-builds/avenlo-house/ops/index.html",
+        "khds-builds/third-rain/index.html",
+        "previews/ca-gomoku-whole-mood/index.html",
+        "previews/ke-270-rooftop/index.html",
+        "previews/ke-about-thyme/index.html",
+        "previews/ke-akira-modern-asian/index.html",
+        "previews/ke-ankole-fire-sunset/index.html",
+        "previews/ke-carnivore/index.html",
+        "previews/ke-cjs/index.html",
+        "previews/ke-cultiva-living-restaurant/index.html",
+        "previews/ke-hero-restaurant/index.html",
+        "previews/ke-inti-nikkei/index.html",
+        "previews/ke-kilimanjaro-jamia/index.html",
+        "previews/ke-mama-oliech/index.html",
+        "previews/ke-mawimbi-one-evening/index.html",
+        "previews/ke-oliveira-restaurant/index.html",
+        "previews/ke-sikia-fine-dining/index.html",
+        "previews/ke-summer-lounge/index.html",
+        "previews/ke-talisman-stay-awhile/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ke-the-branch-restaurant/index.html",
+        "previews/ke-top-rise-restaurant/index.html",
+        "previews/ke-trattoria-nairobi/index.html",
+        "previews/ke-trunk-tandoor-elevated/index.html"
+      ]
+    },
+    {
+      "page": "khds-builds/avenlo-house/index.html",
+      "title": "Avenlo House | Stay. Dine. Gather. Belong.",
+      "h1": [
+        "Stay somewhere worth returning to."
+      ],
+      "images": 0,
+      "forms": 1,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "index.html",
+        "khds-builds/avenlo-house/index.html",
+        "khds-builds/avenlo-house/ops/index.html"
+      ]
+    },
+    {
+      "page": "khds-builds/avenlo-house/ops/index.html",
+      "title": "Avenlo Ops | Kodawa Labs",
+      "h1": [
+        "Today"
+      ],
+      "images": 0,
+      "forms": 1,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "khds-builds/avenlo-house/index.html"
+      ]
+    },
+    {
+      "page": "khds-builds/third-rain/index.html",
+      "title": "Third Rain — The KHDS Backstory",
+      "h1": [
+        "Third Rain"
+      ],
+      "images": 0,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "index.html",
+        "khds-builds/third-rain/index.html"
+      ]
+    },
+    {
+      "page": "previews/ca-gomoku-whole-mood/index.html",
+      "title": "Gomoku — The Whole Mood",
+      "h1": [
+        "Not just a vibe. The whole mood."
+      ],
+      "images": 21,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ca-gomoku-whole-mood/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-270-rooftop/index.html",
+      "title": "270° Rooftop — Dinner Above Nairobi",
+      "h1": [
+        "Nairobi from a different perspective."
+      ],
+      "images": 13,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-270-rooftop/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-about-thyme/index.html",
+      "title": "About Thyme — Where Great Food Meets Nature",
+      "h1": [
+        "Where great food meets nature."
+      ],
+      "images": 7,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-about-thyme/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-akira-modern-asian/index.html",
+      "title": "Akira Modern Asian",
+      "h1": [
+        "Crafted with fire. Served with soul."
+      ],
+      "images": 17,
+      "forms": 1,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-akira-modern-asian/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-ankole-fire-sunset/index.html",
+      "title": "Ankole Grill — Mobile Native",
+      "h1": [
+        "Fire. Flavour. Africa."
+      ],
+      "images": 9,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-ankole-fire-sunset/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-carnivore/index.html",
+      "title": "Carnivore Nairobi — The Theatre of Fire",
+      "h1": [
+        "The theatre of fire."
+      ],
+      "images": 9,
+      "forms": 1,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-carnivore/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "title": "CJ's — Good Food. Good Company.",
+      "h1": [
+        "Good food. Good company. Every day."
+      ],
+      "images": 14,
+      "forms": 1,
+      "placeholderLinks": 16,
+      "localPageLinks": [
+        "previews/ke-cjs/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-cultiva-living-restaurant/index.html",
+      "title": "Cultiva — The Farm Writes the Menu",
+      "h1": [
+        "The farm writes the menu."
+      ],
+      "images": 9,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-cultiva-living-restaurant/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-hero-restaurant/index.html",
+      "title": "HERO — Ordinary Dinners Are Forgotten",
+      "h1": [
+        "Ordinary dinners are forgotten."
+      ],
+      "images": 15,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-hero-restaurant/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-inti-nikkei/index.html",
+      "title": "INTI — A Nikkei Experience",
+      "h1": [
+        "Japan met Peru. Nairobi became home."
+      ],
+      "images": 9,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-inti-nikkei/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-kilimanjaro-jamia/index.html",
+      "title": "Kilimanjaro Jamia — Authentic Flavours, Generous Portions",
+      "h1": [
+        "Generous portions. Made to bring people together."
+      ],
+      "images": 13,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-kilimanjaro-jamia/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-mama-oliech/index.html",
+      "title": "Mama Oliech — Nairobi's Home of Legendary Fish",
+      "h1": [
+        "Where Nairobi comes for fish."
+      ],
+      "images": 12,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-mama-oliech/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-mawimbi-one-evening/index.html",
+      "title": "Mawimbi — One Evening",
+      "h1": [
+        "Some evenings deserve more than dinner."
+      ],
+      "images": 5,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-mawimbi-one-evening/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-oliveira-restaurant/index.html",
+      "title": "Oliveira Restaurant — A Taste of Home",
+      "h1": [
+        "Serving Nairobi with warmth."
+      ],
+      "images": 15,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-oliveira-restaurant/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-sikia-fine-dining/index.html",
+      "title": "Sikia Fine Dining Restaurant — Crowne Plaza, Upper Hill",
+      "h1": [
+        "Fine dining, without pretence."
+      ],
+      "images": 0,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-sikia-fine-dining/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-summer-lounge/index.html",
+      "title": "The Summer Lounge — Westlands, Nairobi",
+      "h1": [
+        "Love the taste. Taste the moment."
+      ],
+      "images": 12,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-summer-lounge/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-talisman-stay-awhile/index.html",
+      "title": "The Talisman — Stay Awhile",
+      "h1": [
+        "Escape the city. Find The Talisman."
+      ],
+      "images": 10,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-talisman-stay-awhile/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "title": "Tamarind Group — Kenyan Hospitality, Since 1972",
+      "h1": [
+        "A legacy served with theatre."
+      ],
+      "images": 13,
+      "forms": 1,
+      "placeholderLinks": 18,
+      "localPageLinks": [
+        "previews/ke-tamarind-group/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-the-branch-restaurant/index.html",
+      "title": "The Branch Restaurant | Nairobi",
+      "h1": [
+        "The taste of home, served with pride."
+      ],
+      "images": 13,
+      "forms": 1,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-the-branch-restaurant/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-top-rise-restaurant/index.html",
+      "title": "Top Rise Restaurant | Nairobi",
+      "h1": [
+        "Good food. Great nights."
+      ],
+      "images": 25,
+      "forms": 1,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-top-rise-restaurant/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-trattoria-nairobi/index.html",
+      "title": "Trattoria Nairobi — Italian Dining in the Heart of the City",
+      "h1": [
+        "Italian tradition. Nairobi character."
+      ],
+      "images": 12,
+      "forms": 0,
+      "placeholderLinks": 0,
+      "localPageLinks": [
+        "previews/ke-trattoria-nairobi/index.html"
+      ]
+    },
+    {
+      "page": "previews/ke-trunk-tandoor-elevated/index.html",
+      "title": "Trunk & Tandoor — Above Nairobi",
+      "h1": [
+        "Some evenings deserve a better view."
+      ],
+      "images": 6,
+      "forms": 1,
+      "placeholderLinks": 1,
+      "localPageLinks": [
+        "previews/ke-trunk-tandoor-elevated/index.html"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "page": "previews/ke-270-rooftop/index.html",
+      "kind": "missing-description",
+      "detail": "description meta"
+    },
+    {
+      "page": "previews/ke-ankole-fire-sunset/index.html",
+      "kind": "missing-description",
+      "detail": "description meta"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "All locations Explore View all ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Buy a gift card [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Careers [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Explore healthy choices ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Instagram [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Kampala Uganda Directions ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Kilimani Nairobi Directions ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Mombasa Coast Directions ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "View drinks ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "View menu ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "View menu ↗ [2]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "View menu ↗ [3]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "View menu ↗ [4]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "View menu ↗ [5]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Village Market Nairobi Directions ↗ [1]"
+    },
+    {
+      "page": "previews/ke-cjs/index.html",
+      "kind": "placeholder-link",
+      "detail": "Westlands Nairobi Directions ↗ [1]"
+    },
+    {
+      "page": "previews/ke-mawimbi-one-evening/index.html",
+      "kind": "missing-description",
+      "detail": "description meta"
+    },
+    {
+      "page": "previews/ke-sikia-fine-dining/index.html",
+      "kind": "missing-description",
+      "detail": "description meta"
+    },
+    {
+      "page": "previews/ke-talisman-stay-awhile/index.html",
+      "kind": "missing-description",
+      "detail": "description meta"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "01 Events & entertainment Gather beautifully. Private dinners, celebrations and nights worth remembering ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "02 Hotels & stays Stay in the story. Nairobi energy and coastal calm ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "03 Simba Saloon Family afternoons. Electric nights. ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "03 Tamarind Treats More reasons to return. Rewards, recognition and preferred experiences ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "04 Roast Modern comfort, bold flavour. ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "05 Kengele’s A Nairobi classic, always welcoming. ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "06 Tamambo Relaxed dining with a cosmopolitan spirit. ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Contact [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Discover Carnivore ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Discover Mombasa ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Discover the legacy ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Enter Carnivore ↗ [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Facebook [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Find a destination [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Instagram [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Plan an event [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Reserve a table [1]"
+    },
+    {
+      "page": "previews/ke-tamarind-group/index.html",
+      "kind": "placeholder-link",
+      "detail": "Reserve a table [2]"
+    },
+    {
+      "page": "previews/ke-trunk-tandoor-elevated/index.html",
+      "kind": "placeholder-link",
+      "detail": "Open email to send request [1]"
+    }
+  ]
+}
