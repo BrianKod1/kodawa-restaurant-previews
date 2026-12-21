@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-heathrow-airport-terminal-4.html",
+      "sections": "Our rooms → Accessible, Standard Accessible and Premier Plus Accessible. Assistance contact details.",
+      "accessDate": "2026-12-21",
+      "sourceDate": "Undated",
+      "method": "Selected Accessible in the rendered browser after one reload. Read both descriptions. A generic error recurred before a dated search could be verified. No result, checkout, email or mobile test.",
+      "access": "partial"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.premierinn.com/gb/en/hotels/england/greater-london/london/london-heathrow-airport-terminal-4.html",
+      "sections": "Hotel facilities, See all photos, Double gallery control, breakfast, location description, hotel contact information.",
+      "accessDate": "2026-12-21",
+      "sourceDate": "Undated",
+      "method": "Read official property page text separately. Gallery links were visible. No bathroom photograph could be verified visually. Guest reviews excluded.",
+      "access": "partial"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.premierinn.com/gb/en/terms/disabled-access.html",
+      "sections": "Before booking, main entrance and reception, bars and restaurants, accessible bedrooms, bathrooms and future plans. UK chain guidance.",
+      "accessDate": "2026-12-21",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.premierinn.com/gb/en/terms/booking-terms-and-conditions.html",
+      "sections": "UK and Ireland digital reservations, sections on accessibility, special requests, Standard rate cancellation, Good Night Guarantee and arrival and departure. Individual bookings only.",
+      "accessDate": "2026-12-21",
+      "sourceDate": "Undated",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.premierinn.com/gb/en/business-blog/here-to-make-sure-everyone-can-rest-easy.html",
+      "sections": "Accessible bathrooms and restaurants. Historical description of service intentions across the brand.",
+      "accessDate": "2026-12-21",
+      "sourceDate": "June 2024",
+      "method": "Read the identified sections on the official website.",
+      "access": "inspected"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can a traveller who needs a level-access shower identify a suitable option from the property page?",
+      "scopeChange": "None. The journey starts with a direct individual booking for a planned overnight stay.",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The T4 page describes a covered connection and gives a six-minute walking estimate. The Accessible tab groups two possible bathroom layouts under each of two room categories. Premier Inn defines a wet room as having a level-access shower and recommends checking with the hotel when it matters.",
+          "sources": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a visitor distinguish a possible layout from one available on their night, without leaving the room comparison?"
+      ],
+      "rating": "partial",
+      "reason": "Proximity answers one question quickly. A traveller who cannot step into a bath still needs a way to check the bathroom for their dates. Put that action beside the room choice, where guests compare options.",
+      "nextEvidence": "Recruit travellers who use level-access showers. Ask them to identify the hotel, possible bathrooms and verification route without prompting. Record the first point where they believe the layout is certain."
+    },
+    {
+      "dimension": "reservation",
+      "question": "Can the guest select a wet room and establish its status before payment?",
+      "scopeChange": "The live test reached the room descriptions. Dated inventory, payment and the confirmation email remain open.",
+      "sources": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "Standard Accessible and Premier Plus Accessible each allow for a lowered bath or wet room. The higher tier lists extras including a mini-fridge. The access guidance recommends checking essential facilities directly before booking. The UK terms describe acceptance by email, availability limits on special requests and a non-refundable Standard rate after booking.",
+          "sources": [
+            "S01",
+            "S03",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does the dated flow sell a specific layout, take a preference or direct the guest to staff? What exact wording survives into the email?"
+      ],
+      "rating": "partial",
+      "reason": "The word Standard appears in two different decisions. A room description explains facilities. A rate governs payment conditions. A room upgrade alone gives no evidence of a different shower. The terms do not settle whether a selected wet room would be a booked feature or a special request.",
+      "nextEvidence": "Use an operator-approved test booking with one adult and one night. Capture the dated result, rate terms, final summary and redacted confirmation. Repeat with a wet room unavailable and compare the choices offered before a non-refundable commitment."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "How can a guest obtain a usable answer before travelling, including outside office hours?",
+      "scopeChange": "None. No team was contacted.",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The room tab offers a weekday 09:00–17:00 contact number and an email on the whitbread.com domain. The property contact section lists 0333 234 6600. The access statement recommends direct hotel checks for essential facilities, describes 24-hour reception and gives a premierinn.com email for bed adjustments.",
+          "sources": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Who can confirm a wet room, how long does the answer remain valid and what written route is available after hours?"
+      ],
+      "rating": "partial",
+      "reason": "The contact routes serve different purposes. A round-the-clock desk does not establish that a particular employee can reserve a layout. Preserve the dates, functional requirement and reply together so the guest can tell what staff checked.",
+      "nextEvidence": "With permission, trace one daytime and one evening enquiry. Ask which team can check, hold and confirm a layout. Compare response time with the applicable cancellation deadline and record whether a non-voice route works."
+    },
+    {
+      "dimension": "arrival",
+      "question": "How can reception resolve an unsuitable assignment before the guest moves upstairs?",
+      "scopeChange": "None. The route and check-in were assessed through published descriptions.",
+      "sources": [
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "The hotel advertises a covered walk from Terminal 4 and a mobile room key. The chain describes reception assistance with kiosks where installed. UK terms give a normal check-in start of 15:00 and warn that queues are possible.",
+          "sources": [
+            "S02",
+            "S03",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Is the covered route continuously step-free, and can a guest check a changed room before accepting a key?"
+      ],
+      "rating": "partial",
+      "reason": "A mobile key could take a guest straight to the room. If a layout check is still pending, offer an accessible route to staff before luggage and companions have been moved. The key alone says little about bathroom configuration.",
+      "nextEvidence": "Walk the route with consenting participants, recording lift dependencies and detours. In a test environment change the assignment just before key issue. Compare the staff and guest views and observe who can resolve the discrepancy."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can the guest use the bathroom and transfer to the bed in the assigned room?",
+      "scopeChange": "None. Published design guidance cannot establish individual fit.",
+      "sources": [
+        "S01",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The tab describes beds between 480 and 520 mm. Chain guidance identifies transfer space on one side, advance requests for raising a 480 mm bed and a fixed 520 mm option. It distinguishes shallow baths from level-entry showers and describes alarm cords in accessible bathrooms.",
+          "sources": [
+            "S01",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which side is clear in the actual room? What are the measured approach, shower seat arrangement, controls and reachable alarm positions?"
+      ],
+      "rating": "partial",
+      "reason": "A guest could find the shower suitable but need space on the opposite side of the bed. Record each essential feature individually. A request to adjust the bed needs its own completion check.",
+      "nextEvidence": "With hotel consent measure representative rooms, record orientation from a named viewpoint and compare with booking descriptions. Ask guests to assess suitability from the measurements and then in person. Keep room identifiers private."
+    },
+    {
+      "dimension": "dining",
+      "question": "Can the guest reach a suitable table and eat before leaving?",
+      "scopeChange": "None. No meal service or meal purchase was tested.",
+      "sources": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The property lists Thyme, Costa and breakfast choices including vegetarian and vegan options. The access statement describes large-print menus and assistance. A June 2024 chain article discusses wheelchair seating, guidance to a table and meal delivery on request.",
+          "sources": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "When can a guest actually receive food on the selected morning? How do they request an appropriate table or an alternative if the buffet is difficult to use?"
+      ],
+      "rating": "partial",
+      "reason": "An early flight makes opening time, route and service time part of the purchase decision. The older article supplies questions for this property. It gives no date-specific promise of room delivery.",
+      "nextEvidence": "Verify the first service time, accessible route and alternatives with the local restaurant. Time an agreed trial from room departure through food collection and compare it with the guest’s own departure plan."
+    },
+    {
+      "dimension": "departure",
+      "question": "Will an early departure still work after a room change?",
+      "scopeChange": "None. The scenario ends at a passenger-selected meeting point in Terminal 4.",
+      "sources": [
+        "S02",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "The hotel quotes six minutes on foot via the covered walkway and mentions flight displays in the lounge. The general departure terms give noon as the usual room vacation deadline.",
+          "sources": [
+            "S02",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How long do lift waits, luggage collection, key return and the final approach take for this guest at the intended hour?"
+      ],
+      "rating": "partial",
+      "reason": "Neither time describes the journey from a particular bed to an agreed airport meeting point. A move that solves the shower problem can change the distance to the lift. Recheck the route before offering an alternative.",
+      "nextEvidence": "Trace both room locations to the same terminal landmark. Record segment times and interruptions separately. Ask the traveller to choose a buffer and verify any assistance meeting independently with the relevant provider."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "What can a guest establish about light, sound and rest before an early departure?",
+      "scopeChange": "No direct overnight observation or acoustic measurement was available.",
+      "sources": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The property advertises air conditioning and describes blackout curtains in its Double section. The chain discusses vibrating alert pads. Its 2024 restaurant article describes adjusting music on request.",
+          "sources": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can the guest independently operate blinds, temperature and lighting from the available position? How does noise vary between suitable rooms?"
+      ],
+      "rating": "partial",
+      "reason": "Each detail has a location and purpose. The Double description does not establish light control in an assigned accessible room. A restaurant adjustment says little about overnight corridor or aircraft noise.",
+      "nextEvidence": "Check reach and usability in a sample of wet rooms with permission. Collect voluntary evening and early morning comfort reports alongside time-specific sound readings. Avoid recording conversations or treating a single stay as typical."
+    },
+    {
+      "dimension": "photography",
+      "question": "Can photographs help a guest verify entry, seating and transfer space for the offered room?",
+      "scopeChange": "Only gallery navigation and descriptive text could be assessed. No bathroom image was visually verified.",
+      "sources": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "The hotel page offers a photo collection and a gallery control under Double. The Accessible text presents two possible bathroom types. The access statement explains how the shower entry differs between them.",
+          "sources": [
+            "S01",
+            "S02",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does each bookable layout have current property-specific images with equivalent written descriptions, and can guests connect them to the selected option?"
+      ],
+      "rating": "partial",
+      "reason": "The presence of a gallery establishes a place to look. It cannot establish that a particular image matches a dated room. No judgement about the contents or completeness of the photographs follows from this inspection.",
+      "nextEvidence": "Inspect both galleries on desktop and mobile. Match each photo to a staff-verified layout. Request doorway, shower threshold, seat, controls, alarm and bedside views with measurements. Test whether a guest using text alone can make the same distinction."
+    },
+    {
+      "dimension": "story",
+      "question": "Where could a guest reasonably think the essential arrangement has been settled?",
+      "scopeChange": "The following is a constructed decision exercise. No guest testimony or service failure is alleged.",
+      "sources": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "The two room tiers share the bathroom alternatives. The chain asks guests to check wet room availability and describes a reservation acceptance email in its terms.",
+          "sources": [
+            "S01",
+            "S03",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "When shown a reservation email, can the traveller identify what remains open and who should resolve it?"
+      ],
+      "rating": "partial",
+      "reason": "Imagine a guest booking for an early flight. They would happily pay for a mini-fridge, but only if they can shower. They pause when the second room repeats the same two options. The most useful next sentence would identify who can check the shower for that night. Later, if a room changes, the same question returns even if the price stays the same.",
+      "nextEvidence": "Compare two fictional messages with guests. One confirms only the stay. The other explicitly states the checked bathroom and dates. Then change the room and ask what evidence they need before accepting it."
+    }
+  ]
+}
