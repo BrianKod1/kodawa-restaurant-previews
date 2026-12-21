@@ -1,0 +1,98 @@
+name: KHDS showcase implementation
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'styles.css'
+      - 'script.js'
+      - 'assets/**'
+      - 'previews/**'
+      - 'khds-builds/**'
+      - 'khds/components/**'
+      - 'khds/tokens/**'
+      - 'khds/experiences/**'
+      - 'khds/utilities/**'
+      - 'khds/khds.css'
+      - 'khds/implementation/**'
+      - 'scripts/khds-showcase-audit.mjs'
+      - 'scripts/khds-implementation.mjs'
+      - 'scripts/tests/khds-showcase-audit.test.mjs'
+      - 'scripts/tests/khds-implementation.test.mjs'
+      - '.github/workflows/khds-showcase.yml'
+      - 'package*.json'
+  push:
+    branches: [main]
+    paths:
+      - 'khds/state/case-history.json'
+      - 'khds/state/current-case.json'
+      - 'khds/implementation/**'
+      - 'index.html'
+      - 'styles.css'
+      - 'script.js'
+      - 'previews/**'
+      - 'khds-builds/**'
+
+permissions:
+  contents: read
+
+jobs:
+  source-and-intake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test scripts/tests/khds-showcase-audit.test.mjs scripts/tests/khds-implementation.test.mjs
+      - name: Published cases requiring website implementation intake
+        run: |
+          node scripts/khds-implementation.mjs check > intake-status.json
+          echo '### KHDS implementation intake (not research authorization)' >> "$GITHUB_STEP_SUMMARY"
+          echo '```json' >> "$GITHUB_STEP_SUMMARY"
+          cat intake-status.json >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      - name: Source regression check
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          baseline=khds/implementation/baseline.json
+          if [ -n "$BASE_SHA" ] && git cat-file -e "$BASE_SHA:khds/implementation/baseline.json" 2>/dev/null; then
+            git show "$BASE_SHA:khds/implementation/baseline.json" > /tmp/khds-review-baseline.json
+            baseline=/tmp/khds-review-baseline.json
+          fi
+          node scripts/khds-showcase-audit.mjs --compare "$baseline" --out showcase-audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: khds-source-and-intake
+          path: |
+            intake-status.json
+            showcase-audit.json
+          if-no-files-found: warn
+          retention-days: 14
+  render:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Isolated mobile and desktop render report (human review required)
+        run: node scripts/khds-showcase-audit.mjs --browser --compare khds/implementation/baseline.json --out showcase-browser-audit.json --screenshots showcase-screens
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: khds-browser-review
+          path: |
+            showcase-browser-audit.json
+            showcase-screens/
+          if-no-files-found: warn
+          retention-days: 14

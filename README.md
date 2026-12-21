@@ -23,3 +23,7 @@ Copy these items into the root `kodawa-restaurant-previews` folder:
 - assets/showcase/
 
 Keep the existing `previews/` folder untouched.
+
+## KHDS research-to-implementation
+
+For continuous improvements to the showcase and its concepts, see the [implementation workflow](khds/implementation/README.md), [initial route-by-route audit](khds/implementation/audit-2026-12-21.md), and [prioritized backlog](khds/implementation/backlog.json). This track is separate from the controlled research case publication workflow.

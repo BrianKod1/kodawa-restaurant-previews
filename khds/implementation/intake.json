@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "baselineLatestCase": 56,
+  "records": [
+    {
+      "key": "case:48",
+      "source": "khds/research/institutions/mountain-resort-hospitality/whistler-blackcomb/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-002",
+        "IMP-013"
+      ],
+      "rationale": "Commercial entitlement and readiness are distinct; use restaurant analogy only. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:49",
+      "source": "khds/research/institutions/heritage-museums/robben-island-museum/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-001",
+        "IMP-003",
+        "IMP-007",
+        "IMP-013"
+      ],
+      "rationale": "Ticket choice and next action must be recognizable; retain intent. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:50",
+      "source": "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-004",
+        "IMP-008",
+        "IMP-013"
+      ],
+      "rationale": "Requested access choice and handoff are distinct; test control and state perception. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:51",
+      "source": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-002",
+        "IMP-005",
+        "IMP-013"
+      ],
+      "rationale": "Service-specific acknowledgement does not automatically transfer after change. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:52",
+      "source": "khds/research/institutions/domestic-rail-hospitality/crosscountry-birmingham-new-street-bristol-temple-meads/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-013"
+      ],
+      "rationale": "Substitute journey needs separate usable handoffs and fallback. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:53",
+      "source": "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-007",
+        "IMP-011",
+        "IMP-013"
+      ],
+      "rationale": "Next contact, custody and handoff evidence distinguish actions. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:54",
+      "source": "khds/research/institutions/aviation-accessibility-and-recovery/air-canada-mobility-aid-recovery-toronto-pearson/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-011",
+        "IMP-013"
+      ],
+      "rationale": "Ability to continue and outstanding repair/recovery remain separate. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:55",
+      "source": "khds/research/institutions/intermodal-transport-hospitality/lufthansa-express-rail-frankfurt-airport/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-013"
+      ],
+      "rationale": "New service requires matching acknowledgements and agreed handoff. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:56",
+      "source": "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-002",
+        "IMP-007",
+        "IMP-011",
+        "IMP-013",
+        "IMP-014"
+      ],
+      "rationale": "General availability is not a suitable offer; separate room and onward arrangements. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "legacy:ankole",
+      "source": "khds/research/restaurants/ankole/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-003",
+        "IMP-005",
+        "IMP-008",
+        "IMP-009"
+      ],
+      "rationale": "Published restaurant extraction informs design hypotheses; independent observations are not measured outcomes on Kodawa previews."
+    },
+    {
+      "key": "legacy:cultiva",
+      "source": "khds/research/restaurants/cultiva/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-006",
+        "IMP-008",
+        "IMP-009"
+      ],
+      "rationale": "Published restaurant extraction informs design hypotheses; independent observations are not measured outcomes on Kodawa previews."
+    },
+    {
+      "key": "legacy:mawimbi",
+      "source": "khds/research/restaurants/mawimbi/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-005"
+      ],
+      "rationale": "Published restaurant extraction informs design hypotheses; independent observations are not measured outcomes on Kodawa previews."
+    },
+    {
+      "key": "legacy:talisman",
+      "source": "khds/research/restaurants/talisman/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-005",
+        "IMP-010"
+      ],
+      "rationale": "Published restaurant extraction informs design hypotheses; independent observations are not measured outcomes on Kodawa previews."
+    },
+    {
+      "key": "legacy:trunk-tandoor",
+      "source": "khds/research/restaurants/trunk-tandoor/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-006",
+        "IMP-009",
+        "IMP-012"
+      ],
+      "rationale": "Published restaurant extraction informs design hypotheses; independent observations are not measured outcomes on Kodawa previews."
+    }
+  ]
+}

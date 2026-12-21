@@ -150,3 +150,36 @@ footer span,footer p{font-size:.47rem;text-transform:uppercase;letter-spacing:.1
   .mobile-dock .dock-primary{border-radius:999px}
   footer{padding:50px 6vw 110px;flex-direction:row;justify-content:space-between;align-items:center}
 }
+
+/* KHDS implementation pilot: discovery and usable navigation. */
+.collection-directory{padding:44px 16px 0}
+.collection-directory h3{font-size:clamp(2rem,6vw,3.5rem);margin-bottom:18px}
+.collection-list{list-style:none;margin:0;padding:0;display:grid;border-top:1px solid rgba(23,21,18,.18)}
+.collection-list li{border-bottom:1px solid rgba(23,21,18,.18);min-width:0}
+.collection-list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 16px;min-height:68px;padding:16px 10px;align-items:center}
+.collection-list strong{font-size:1rem;font-weight:600}
+.collection-list a>span:not(.directory-arrow){grid-column:1;color:var(--muted);font-size:.85rem}
+.collection-list .directory-arrow{grid-column:2;grid-row:1/3;color:#8f4c34;font-size:1.25rem}
+.collection-list a:hover{background:var(--cream)}
+.collection-list a:focus-visible,.audit-option:focus-visible,.khds-links a:focus-visible{outline:3px solid #c46a44;outline-offset:3px}
+.khds-case-additional{margin-top:18px}
+.audit-results{min-height:0}
+.audit-result{position:relative;min-height:280px;opacity:1;pointer-events:auto;transform:none}
+.audit-result[hidden]{display:none}
+.reveal{opacity:1;transform:none}
+.has-js .reveal:not(.visible){opacity:0;transform:translateY(20px)}
+.has-js .reveal:focus-within{opacity:1;transform:none}
+.mobile-dock a,.header-cta,.hero-btn,.khds-links a{font-size:.75rem;letter-spacing:.06em}
+.header-cta{min-height:40px;display:grid;place-items:center}
+@media(min-width:820px){
+  .collection-directory{padding:54px 6vw 0}
+  .collection-list{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+  .khds-case-additional{margin-top:24px}
+  .audit-result{min-height:360px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero>img{animation:none}
+  .has-js .reveal:not(.visible){opacity:1;transform:none}
+  .reveal,.audit-result{transition:none}
+}

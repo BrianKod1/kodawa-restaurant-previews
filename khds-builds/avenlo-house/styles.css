@@ -2305,3 +2305,21 @@ $patch = @'
   }
 
 }
+/* Public research backstory and on-page evidence navigation. */
+.research-disclosure-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.research-disclosure-links a {
+  white-space: normal;
+  max-width: 100%;
+  line-height: 1.5;
+  font-size: 0.75rem;
+}
+.research-disclosure-links a:focus-visible {
+  outline: 2px solid var(--white);
+  outline-offset: 4px;
+}

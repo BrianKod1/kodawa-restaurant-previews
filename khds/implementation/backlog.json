@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "auditCommit": "01b888e922a04efbd32a43e0caf159224f7421a1",
+  "items": [
+    {
+      "id": "IMP-001",
+      "title": "Make the entire showcase discoverable",
+      "priority": "P1",
+      "status": "implementation",
+      "targets": [
+        "index.html",
+        "previews/ca-gomoku-whole-mood/index.html",
+        "previews/ke-270-rooftop/index.html",
+        "previews/ke-about-thyme/index.html",
+        "previews/ke-akira-modern-asian/index.html",
+        "previews/ke-ankole-fire-sunset/index.html",
+        "previews/ke-carnivore/index.html",
+        "previews/ke-cjs/index.html",
+        "previews/ke-cultiva-living-restaurant/index.html",
+        "previews/ke-hero-restaurant/index.html",
+        "previews/ke-inti-nikkei/index.html",
+        "previews/ke-kilimanjaro-jamia/index.html",
+        "previews/ke-mama-oliech/index.html",
+        "previews/ke-mawimbi-one-evening/index.html",
+        "previews/ke-oliveira-restaurant/index.html",
+        "previews/ke-sikia-fine-dining/index.html",
+        "previews/ke-summer-lounge/index.html",
+        "previews/ke-talisman-stay-awhile/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ke-the-branch-restaurant/index.html",
+        "previews/ke-top-rise-restaurant/index.html",
+        "previews/ke-trattoria-nairobi/index.html",
+        "previews/ke-trunk-tandoor-elevated/index.html",
+        "khds-builds/avenlo-house/index.html",
+        "khds-builds/avenlo-house/ops/index.html",
+        "khds-builds/third-rain/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/implementation/audit-2026-12-21.md",
+        "khds/research/institutions/heritage-museums/robben-island-museum/knowledge-extraction.md"
+      ],
+      "finding": "12 restaurant concepts and Avenlo guest omitted from landing page.",
+      "transferHypothesis": "A recognizable route and clear next action can increase discovery; Case 49 is an analogy, not portfolio conversion evidence.",
+      "acceptanceCriteria": [
+        "All 22 restaurants linked directly from root.",
+        "Avenlo guest and ops routes clearly labelled as fictional prototypes.",
+        "Original 10 signature links remain available; directory works without JS.",
+        "Verify desktop/mobile navigation and keyboard before merge."
+      ],
+      "metric": {
+        "measure": "Number of linked routes; visitor success finding a named concept",
+        "status": "unmeasured"
+      },
+      "effort": "small",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": [
+        "Static before/after: 13 missing root links → 0; no new findings. New-build visual/keyboard verification pending.",
+        "Review branch rendered at 390 and 1440 in run 50732181834; root and Trunk first viewports inspected without measured overflow or failed local references. Focused below-fold and interactive keyboard checks remain pending."
+      ]
+    },
+    {
+      "id": "IMP-002",
+      "title": "Honest demo forms and assistant confirmation states",
+      "priority": "P0",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-akira-modern-asian/index.html",
+        "previews/ke-carnivore/index.html",
+        "previews/ke-cjs/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ke-the-branch-restaurant/index.html",
+        "previews/ke-top-rise-restaurant/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/institutions/mountain-resort-hospitality/whistler-blackcomb/knowledge-extraction.md",
+        "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/knowledge-extraction.md",
+        "khds/implementation/audit-2026-12-21.md"
+      ],
+      "finding": "Local forms reset or say thank you; Top Rise sample assistant promises confirmation.",
+      "transferHypothesis": "Distinguishing draft/request, operator acknowledgement and actual fulfilment can reduce false expectations.",
+      "acceptanceCriteria": [
+        "No form implies submission or confirmation when no backend exists.",
+        "Label fiction/demo before collecting any inputs; use synthetic data or disable input when appropriate.",
+        "Verify documented integrations with operator before enabling real submissions.",
+        "Test invalid, cancelled, successful demo and unknown states."
+      ],
+      "metric": {
+        "measure": "Correct interpretation of request state in usability test; no real submission",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-003",
+      "title": "Eliminate dead and generic action routes",
+      "priority": "P0",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-cjs/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ca-gomoku-whole-mood/index.html",
+        "previews/ke-about-thyme/index.html",
+        "previews/ke-cultiva-living-restaurant/index.html",
+        "previews/ke-top-rise-restaurant/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/institutions/heritage-museums/robben-island-museum/knowledge-extraction.md",
+        "khds/research/restaurants/ankole/knowledge-extraction.md",
+        "khds/implementation/audit-2026-12-21.md"
+      ],
+      "finding": "34 literal placeholders plus general links where venue-specific paths are intended.",
+      "transferHypothesis": "A verified next action helps visitors reach the intended service.",
+      "acceptanceCriteria": [
+        "Map every placeholder to a verified service-specific URL or clearly unavailable action.",
+        "Do not guess destinations or initiate real booking.",
+        "Test exact route identity and recovery from unavailable link."
+      ],
+      "metric": {
+        "measure": "Correct-destination rate across tested actions",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-004",
+      "title": "Keyboard, semantic states and accessible names",
+      "priority": "P1",
+      "status": "implementation",
+      "targets": [
+        "index.html",
+        "previews/ke-akira-modern-asian/index.html",
+        "previews/ke-top-rise-restaurant/index.html",
+        "previews/ke-cjs/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ke-mawimbi-one-evening/index.html",
+        "khds-builds/avenlo-house/ops/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/knowledge-extraction.md",
+        "khds/implementation/audit-2026-12-21.md"
+      ],
+      "finding": "Live snapshots show unlabeled fields, gallery buttons and hidden audit recommendations exposed.",
+      "transferHypothesis": "Guest intent and control state should remain recognizable in accessible formats.",
+      "acceptanceCriteria": [
+        "Showcase selector announces selected state and hides inactive panels from focus; no-JS content remains readable.",
+        "All interactive controls and form fields have unambiguous names.",
+        "Keyboard open/close, focus restore, and reduced motion tested.",
+        "Do not claim accessibility conformance from heuristic scans."
+      ],
+      "metric": {
+        "measure": "Successful keyboard tasks / accessible-name count",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": [
+        "Showcase portion implemented in branch, JS syntax and static regression pass. Gallery/form/ops fixes and browser/keyboard tests still pending.",
+        "Review branch rendered at 390 and 1440 in run 50732181834; root and Trunk first viewports inspected without measured overflow or failed local references. Focused below-fold and interactive keyboard checks remain pending."
+      ]
+    },
+    {
+      "id": "IMP-005",
+      "title": "Intent-aware dining, occasions and event enquiry",
+      "priority": "P1",
+      "status": "proposed",
+      "targets": [
+        "previews/ca-gomoku-whole-mood/index.html",
+        "previews/ke-ankole-fire-sunset/index.html",
+        "previews/ke-talisman-stay-awhile/index.html",
+        "previews/ke-mawimbi-one-evening/index.html",
+        "previews/ke-oliveira-restaurant/index.html",
+        "previews/ke-trattoria-nairobi/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ke-carnivore/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/restaurants/talisman/knowledge-extraction.md",
+        "khds/research/restaurants/mawimbi/knowledge-extraction.md",
+        "khds/research/restaurants/ankole/knowledge-extraction.md",
+        "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/knowledge-extraction.md"
+      ],
+      "finding": "Different intents share general reservation or contact routes.",
+      "transferHypothesis": "Retain selected occasion/location/service and show correct next action, with operator confirmation.",
+      "acceptanceCriteria": [
+        "Separate dining and event paths; preserve selections until deliberate reset.",
+        "Show only sourced capacity/policies, label unverified.",
+        "Test change of date, branch and party size."
+      ],
+      "metric": {
+        "measure": "Correct-intent route completion; repeated explanations",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-006",
+      "title": "Immediate first impression and reduced motion",
+      "priority": "P1",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-hero-restaurant/index.html",
+        "previews/ke-carnivore/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ca-gomoku-whole-mood/index.html",
+        "previews/ke-cultiva-living-restaurant/index.html",
+        "previews/ke-inti-nikkei/index.html",
+        "previews/ke-mawimbi-one-evening/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/restaurants/trunk-tandoor/knowledge-extraction.md",
+        "khds/research/restaurants/cultiva/knowledge-extraction.md",
+        "khds/implementation/audit-2026-12-21.md"
+      ],
+      "finding": "Observed interim load/reveal frames hide action/text.",
+      "transferHypothesis": "Story and photograph can preserve atmosphere without blocking action.",
+      "acceptanceCriteria": [
+        "Hero CTA readable/interactable without delayed overlay.",
+        "Reduced motion and no-JS fallback tested; optional audio remains user-controlled.",
+        "Capture 390/1440 screenshots under normal and throttled network."
+      ],
+      "metric": {
+        "measure": "Time to first usable CTA (record measured median and conditions)",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-007",
+      "title": "Prepared arrival and verified visit information",
+      "priority": "P1",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-270-rooftop/index.html",
+        "previews/ke-kilimanjaro-jamia/index.html",
+        "previews/ke-mama-oliech/index.html",
+        "previews/ke-oliveira-restaurant/index.html",
+        "previews/ke-sikia-fine-dining/index.html",
+        "previews/ke-summer-lounge/index.html",
+        "previews/ke-trattoria-nairobi/index.html",
+        "previews/ke-talisman-stay-awhile/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/institutions/heritage-museums/robben-island-museum/knowledge-extraction.md",
+        "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/knowledge-extraction.md"
+      ],
+      "finding": "Visit links or phone pathways do not establish current service, route or access arrangements.",
+      "transferHypothesis": "Guest can independently describe where, when and whom to contact before arrival.",
+      "acceptanceCriteria": [
+        "Confirm branch/address/hours/contact and service-specific instructions with operator.",
+        "Distinguish general route from agreed meeting/assistance; no unsupported access or availability claims.",
+        "Test visitors locating the right information on desktop and phone."
+      ],
+      "metric": {
+        "measure": "Correct pre-arrival task answers; time to locate visit info",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-008",
+      "title": "Menus that support meaningful choice",
+      "priority": "P1",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-about-thyme/index.html",
+        "previews/ke-ankole-fire-sunset/index.html",
+        "previews/ke-cultiva-living-restaurant/index.html",
+        "previews/ke-inti-nikkei/index.html",
+        "previews/ke-hero-restaurant/index.html",
+        "previews/ke-carnivore/index.html",
+        "previews/ke-talisman-stay-awhile/index.html",
+        "previews/ke-cjs/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/restaurants/cultiva/knowledge-extraction.md",
+        "khds/research/restaurants/ankole/knowledge-extraction.md",
+        "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/knowledge-extraction.md"
+      ],
+      "finding": "PDFs and general category links can hide relevant current choices; menu/category accuracy unverified.",
+      "transferHypothesis": "Readable choice summaries and exact version/source reduce uncertainty before handoff.",
+      "acceptanceCriteria": [
+        "Verify menu date, branch, source and applicable policy before displaying current choices.",
+        "Provide accessible HTML summaries and clearly named PDF links without fabricated prices or allergen claims.",
+        "Test category/branch selection and dining requirements; direct unknowns to authorized staff."
+      ],
+      "metric": {
+        "measure": "Menu discovery task completion; correct branch and option comprehension",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-009",
+      "title": "Brand-specific visual craft and responsive performance",
+      "priority": "P1",
+      "status": "proposed",
+      "targets": [
+        "index.html",
+        "previews/ca-gomoku-whole-mood/index.html",
+        "previews/ke-270-rooftop/index.html",
+        "previews/ke-about-thyme/index.html",
+        "previews/ke-akira-modern-asian/index.html",
+        "previews/ke-ankole-fire-sunset/index.html",
+        "previews/ke-carnivore/index.html",
+        "previews/ke-cjs/index.html",
+        "previews/ke-cultiva-living-restaurant/index.html",
+        "previews/ke-hero-restaurant/index.html",
+        "previews/ke-inti-nikkei/index.html",
+        "previews/ke-kilimanjaro-jamia/index.html",
+        "previews/ke-mama-oliech/index.html",
+        "previews/ke-mawimbi-one-evening/index.html",
+        "previews/ke-oliveira-restaurant/index.html",
+        "previews/ke-sikia-fine-dining/index.html",
+        "previews/ke-summer-lounge/index.html",
+        "previews/ke-talisman-stay-awhile/index.html",
+        "previews/ke-tamarind-group/index.html",
+        "previews/ke-the-branch-restaurant/index.html",
+        "previews/ke-top-rise-restaurant/index.html",
+        "previews/ke-trattoria-nairobi/index.html",
+        "previews/ke-trunk-tandoor-elevated/index.html",
+        "khds-builds/avenlo-house/index.html",
+        "khds-builds/avenlo-house/ops/index.html",
+        "khds-builds/third-rain/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/restaurants/ankole/knowledge-extraction.md",
+        "khds/research/restaurants/trunk-tandoor/knowledge-extraction.md",
+        "khds/research/restaurants/cultiva/knowledge-extraction.md",
+        "khds/implementation/audit-2026-12-21.md",
+        "khds/implementation/render-audit-2026-12-21.json"
+      ],
+      "finding": "Several soft hero images and similar editorial layouts; Top Rise overflow, tiny text and image contrast need review. Isolated CI reported 9 mobile overflow observations (270 Rooftop 48px, Carnivore 115px, Kilimanjaro/Mama Oliech/Oliveira/Summer Lounge/Trattoria 8px each, Tamarind 35px, Top Rise 6px) and Top Rise desktop 22px. Reproduce actual visible impact.",
+      "transferHypothesis": "Intent-specific imagery and composition improve clarity without making concepts look identical.",
+      "acceptanceCriteria": [
+        "Respect distinct brand and venue identity; use authorized assets.",
+        "Review photo subject, crop, contrast, text and CTA at 320/390/768/1440.",
+        "Fix measured overflow and any clipping/reduced-motion failures.",
+        "Record image bytes and performance under stated conditions."
+      ],
+      "metric": {
+        "measure": "Visual review checklist; overflow pixels; measured page metrics",
+        "status": "unmeasured"
+      },
+      "effort": "large",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": [
+        "52 preview branch viewports rendered in run 50732181834; no page/load errors; overflow observations are unremediated."
+      ]
+    },
+    {
+      "id": "IMP-010",
+      "title": "Metadata and factual provenance",
+      "priority": "P2",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-270-rooftop/index.html",
+        "previews/ke-ankole-fire-sunset/index.html",
+        "previews/ke-mawimbi-one-evening/index.html",
+        "previews/ke-sikia-fine-dining/index.html",
+        "previews/ke-talisman-stay-awhile/index.html",
+        "previews/ke-cultiva-living-restaurant/index.html",
+        "previews/ke-summer-lounge/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/restaurants/talisman/knowledge-extraction.md",
+        "khds/implementation/audit-2026-12-21.md"
+      ],
+      "finding": "Five descriptions missing; some rankings, hours, claims and contact details are not verified as current.",
+      "transferHypothesis": "Accurate titles, descriptive snippets and dated sources can improve discovery and trust.",
+      "acceptanceCriteria": [
+        "Add unique descriptive metadata; identify independent concepts.",
+        "Verify or remove precise ranks, accolades, hours and claims; document source/date.",
+        "Do not claim search or conversion uplift without measured evidence."
+      ],
+      "metric": {
+        "measure": "Metadata coverage; source/date completeness",
+        "status": "unmeasured"
+      },
+      "effort": "small",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-011",
+      "title": "Bounded guest-assistance prototype",
+      "priority": "P1",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-mawimbi-one-evening/index.html",
+        "previews/ke-the-branch-restaurant/index.html",
+        "previews/ke-top-rise-restaurant/index.html",
+        "khds-builds/avenlo-house/index.html",
+        "khds-builds/avenlo-house/ops/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/knowledge-extraction.md",
+        "khds/research/institutions/aviation-accessibility-and-recovery/air-canada-mobility-aid-recovery-toronto-pearson/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/knowledge-extraction.md"
+      ],
+      "finding": "Canned assistant answers can be overconfident; Mawimbi opens external booking asynchronously.",
+      "transferHypothesis": "Ask only necessary questions and preserve unresolved requests, deliberate next action and human ownership.",
+      "acceptanceCriteria": [
+        "Explicit demo disclosure, no hidden external navigation or unsupported commitments.",
+        "User-selected action opens verified route; unknowns receive clear fallback.",
+        "Test stale information, change of plan, unresolved requests and consent."
+      ],
+      "metric": {
+        "measure": "Correct fallback and guest understanding in scripted scenarios",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-012",
+      "title": "Restore Trunk shared typography and top link",
+      "priority": "P1",
+      "status": "implementation",
+      "targets": [
+        "previews/ke-trunk-tandoor-elevated/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/implementation/audit-2026-12-21.md",
+        "khds/research/restaurants/trunk-tandoor/knowledge-extraction.md"
+      ],
+      "finding": "Missing canonical typography.css (misspelled tracked file), and #top target absent.",
+      "transferHypothesis": "Restoring the intended local asset and home target supports consistent brand hierarchy and navigation.",
+      "acceptanceCriteria": [
+        "Canonical typography file exists with original bytes.",
+        "Retain legacy path compatibility; link resolves.",
+        "Top anchor resolves.",
+        "Inspect shared component impact and Trunk visuals before merge."
+      ],
+      "metric": {
+        "measure": "Missing local targets/fragments: 0 for Trunk",
+        "status": "unmeasured"
+      },
+      "effort": "small",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": [
+        "Static baseline: 1 missing target and 1 missing fragment → 0; browser verification pending.",
+        "Review branch rendered at 390 and 1440 in run 50732181834; root and Trunk first viewports inspected without measured overflow or failed local references. Focused below-fold and interactive keyboard checks remain pending."
+      ]
+    },
+    {
+      "id": "IMP-013",
+      "title": "Service commitment continuity pilot",
+      "priority": "P1",
+      "status": "proposed",
+      "targets": [
+        "previews/ke-trunk-tandoor-elevated/index.html",
+        "khds-builds/avenlo-house/index.html",
+        "khds-builds/avenlo-house/ops/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/institutions/mountain-resort-hospitality/whistler-blackcomb/knowledge-extraction.md",
+        "khds/research/institutions/heritage-museums/robben-island-museum/knowledge-extraction.md",
+        "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/knowledge-extraction.md",
+        "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/knowledge-extraction.md",
+        "khds/research/institutions/domestic-rail-hospitality/crosscountry-birmingham-new-street-bristol-temple-meads/knowledge-extraction.md",
+        "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/knowledge-extraction.md",
+        "khds/research/institutions/aviation-accessibility-and-recovery/air-canada-mobility-aid-recovery-toronto-pearson/knowledge-extraction.md",
+        "khds/research/institutions/intermodal-transport-hospitality/lufthansa-express-rail-frankfurt-airport/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/knowledge-extraction.md"
+      ],
+      "finding": "Trunk prepares request, Avenlo models independent capacities; changes/acknowledgements need clearer service-specific provenance.",
+      "transferHypothesis": "Published continuity insights suggest a testable service-specific request, change, acknowledgement and outcome ledger.",
+      "acceptanceCriteria": [
+        "Use fictional data only. Original guest request persists; service/date/party change reopens affected acknowledgement only.",
+        "Show responsible team, applicable service, source, timestamp, unresolved next action; suitability confirmed by authorized staff.",
+        "No auto-confirmation of capacity, diet/access or service delivery; no diagnoses or payment data.",
+        "Test change, declined offer, separate services and unresolved handoff."
+      ],
+      "metric": {
+        "measure": "Correct next action, state comprehension and repeats in matched simulations",
+        "status": "unmeasured"
+      },
+      "effort": "large",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-014",
+      "title": "Synthesis demonstrator provenance and outcome proof",
+      "priority": "P2",
+      "status": "proposed",
+      "targets": [
+        "khds-builds/third-rain/index.html",
+        "khds-builds/avenlo-house/index.html",
+        "khds-builds/avenlo-house/ops/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/synthesis/README.md",
+        "khds-builds/avenlo-house/research-provenance.md",
+        "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/knowledge-extraction.md"
+      ],
+      "finding": "Builds explain research but require fresh scope and outcome checks when changed.",
+      "transferHypothesis": "Explicit distinction of research, demo, operator confirmation and measured outcome strengthens trust.",
+      "acceptanceCriteria": [
+        "Keep fictional disclosure and clearly bound to build scope.",
+        "Maintain source references and current app status; catalogue separate external host and its own QA.",
+        "Capture before/after test evidence, no claimed real-world performance or operator proof."
+      ],
+      "metric": {
+        "measure": "Comprehension of demo vs real service, evidence completeness",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": []
+    },
+    {
+      "id": "IMP-015",
+      "title": "Introduce Avenlo House with its own public research backstory",
+      "priority": "P1",
+      "status": "implementation",
+      "targets": [
+        "index.html",
+        "khds-builds/avenlo-house/backstory/index.html",
+        "khds-builds/avenlo-house/index.html"
+      ],
+      "evidenceRefs": [
+        "khds-builds/avenlo-house/research-provenance.md",
+        "khds-builds/avenlo-house/README.md",
+        "khds/implementation/audit-2026-12-21.md"
+      ],
+      "finding": "Avenlo's initial showcase entry offered guest and operator experiences without the dedicated public research backstory that the Third Rain entry provides.",
+      "transferHypothesis": "Present the synthesis context before the prototype to clarify intent, research basis and simulated service boundaries.",
+      "acceptanceCriteria": [
+        "Avenlo's showcase visual and first primary CTA lead to a dedicated public backstory; direct guest and operator paths remain available.",
+        "Backstory states fiction, documented Cases 21–30, separate relationships, applied research, guest/ops prototype status, commercial hypotheses and limits; no new institutional claims or measured outcomes.",
+        "Backstory links to guest, ops and showcase; guest disclosure links back; keyboard, small-screen layout and image loading checked before release."
+      ],
+      "metric": {
+        "measure": "Correct identification of Avenlo as a fictional synthesis and ability to reach the intended prototype",
+        "status": "unmeasured"
+      },
+      "effort": "small",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": [
+        "Source regression audit on pinned branch mirror: 27 routes, 40 existing source findings, 0 new findings; focused static navigation test added. Local Chromium executable not available; CI render and human review of new backstory required."
+      ]
+    }
+  ]
+}
