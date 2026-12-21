@@ -537,6 +537,39 @@
       "owner": "unassigned",
       "reviewer": "Brian Kodawa",
       "validation": []
+    },
+    {
+      "id": "IMP-015",
+      "title": "Introduce Avenlo House with its own public research backstory",
+      "priority": "P1",
+      "status": "implementation",
+      "targets": [
+        "index.html",
+        "khds-builds/avenlo-house/backstory/index.html",
+        "khds-builds/avenlo-house/index.html"
+      ],
+      "evidenceRefs": [
+        "khds-builds/avenlo-house/research-provenance.md",
+        "khds-builds/avenlo-house/README.md",
+        "khds/implementation/audit-2026-12-21.md"
+      ],
+      "finding": "Avenlo's initial showcase entry offered guest and operator experiences without the dedicated public research backstory that the Third Rain entry provides.",
+      "transferHypothesis": "Present the synthesis context before the prototype to clarify intent, research basis and simulated service boundaries.",
+      "acceptanceCriteria": [
+        "Avenlo's showcase visual and first primary CTA lead to a dedicated public backstory; direct guest and operator paths remain available.",
+        "Backstory states fiction, documented Cases 21–30, separate relationships, applied research, guest/ops prototype status, commercial hypotheses and limits; no new institutional claims or measured outcomes.",
+        "Backstory links to guest, ops and showcase; guest disclosure links back; keyboard, small-screen layout and image loading checked before release."
+      ],
+      "metric": {
+        "measure": "Correct identification of Avenlo as a fictional synthesis and ability to reach the intended prototype",
+        "status": "unmeasured"
+      },
+      "effort": "small",
+      "owner": "unassigned",
+      "reviewer": "Brian Kodawa",
+      "validation": [
+        "Source regression audit on pinned branch mirror: 27 routes, 40 existing source findings, 0 new findings; focused static navigation test added. Local Chromium executable not available; CI render and human review of new backstory required."
+      ]
     }
   ]
 }

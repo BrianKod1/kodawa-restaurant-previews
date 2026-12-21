@@ -34,3 +34,22 @@ test('existing source findings do not fail regression; route removal does',t=>{
  fs.rmSync(path.join(root,'previews/test'),{recursive:true});
  assert(regressions(a,staticAudit(root)).some(x=>x.kind==='removed-route'));
 });
+
+test('Avenlo showcase introduces its backstory before offering the two prototype routes',()=>{
+ const read=rel=>fs.readFileSync(new URL('../../'+rel,import.meta.url),'utf8');
+ const html=read('index.html');
+ const card=html.match(/<article class="khds-case khds-case-additional">([^]*?)<\/article>/)?.[1];
+ assert.ok(card,'Avenlo showcase card');
+ assert.match(card,/<a class="khds-visual" href="\.\/khds-builds\/avenlo-house\/backstory\//);
+ const links=card.match(/<div class="khds-links">([^]*?)<\/div>/)?.[1];
+ assert.ok(links);
+ assert.match(links.trim(),/^<a class="khds-primary" href="\.\/khds-builds\/avenlo-house\/backstory\/">Read the full backstory/);
+ assert.match(links,/href="\.\/khds-builds\/avenlo-house\/"/);
+ assert.match(links,/href="\.\/khds-builds\/avenlo-house\/ops\/"/);
+ const story=read('khds-builds/avenlo-house/backstory/index.html');
+ assert.match(story,/<h1[^>]*>Avenlo <em>House\.<\/em><\/h1>/);
+ assert.match(story,/href="\.\.\/"/);
+ assert.match(story,/href="\.\.\/ops\/"/);
+ assert.match(story,/href="\.\.\/\.\.\/\.\.\/#khds-builds"/);
+ assert.match(read('khds-builds/avenlo-house/index.html'),/href="backstory\/">Read the full backstory/);
+});
