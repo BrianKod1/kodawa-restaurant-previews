@@ -411,6 +411,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-57-premier-inn-london-heathrow-airport-terminal-4/publication.json"
+    },
+    {
+      "caseNumber": 58,
+      "institutionName": "Grand Hyatt DFW",
+      "slug": "grand-hyatt-dfw",
+      "institutionType": "Luxury airport hotel",
+      "sector": "airport-hospitality",
+      "canonicalPath": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-58-grand-hyatt-dfw/publication.json"
     }
   ],
   "priorIdentities": [

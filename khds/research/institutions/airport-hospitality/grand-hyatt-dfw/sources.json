@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.hyatt.com/grand-hyatt/en-US/dfwgh-grand-hyatt-dfw/rooms",
+      "sections": "Rooms and Suites, Accessible Room filter, four room cards and amenities, two queen galleries, check-in and checkout, View Rates and date dialog.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Rendered desktop interaction and direct page text. Gallery second slides displayed fallback text. See S10–11 for unsuccessful image retrieval.",
+      "access": "partial"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.hyatt.com/shop/rooms/dfwgh?checkinDate=2026-12-26&checkoutDate=2026-12-27&rooms=1&adults=1&kids=0&rate=Standard&accessibilityCheck=true&roomTypeCode=ADQS&brands[]=grand",
+      "sections": "Stay summary, accessibility checkbox, active room filter, no-match message and eight alternative cards.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Desktop browser from the two-queen shower card. Manually checked Accessible Room in date dialog. Read results before changing dates. URLs capture inputs only. Inventory changes.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.hyatt.com/shop/rooms/dfwgh?checkinDate=2027-01-11&checkoutDate=2027-01-12&rooms=1&adults=1&kids=0&rate=Standard&accessibilityCheck=true",
+      "sections": "Stay summary, accessibility, room count, tub description and rate choices.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Desktop browser via Edit Stay Details from S02. Changed dates only in the interface. Stopped at results. No account, checkout or purchase.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.hyatt.com/grand-hyatt/en-US/dfwgh-grand-hyatt-dfw/faqs",
+      "sections": "Accessibility, shuttle, service animals, hotel location and room service.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.hyatt.com/grand-hyatt/en-US/dfwgh-grand-hyatt-dfw/dining",
+      "sections": "Grand Met breakfast hours and in-room dining ordering and hours.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.dfwairport.com/explore/plan/connect/",
+      "sections": "Connect/Transfer, security boundary, Skylink FAQs, flight information and Terminal C notice.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.dfwairport.com/shuttles/terminal-link/",
+      "sections": "Terminal Link tracker FAQ, stop levels, frequency, after-hours contact and ride time.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S08",
+      "url": "https://www.hyatt.com/res/en-US/find",
+      "sections": "Reservation lookup fields and missing confirmation number option. Form read only.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S09",
+      "url": "https://www.hyatt.com/grand-hyatt/en-US/dfwgh-grand-hyatt-dfw",
+      "sections": "Terminal D introduction, airport proximity, digital check-in and hotel services.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S10",
+      "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2025/12/02/1713/DFWGH-P0519-Accessible-Shower.jpg/DFWGH-P0519-Accessible-Shower.16x9.jpg?imwidth=2560",
+      "sections": "Second gallery image linked from room catalogue.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Asset unavailable through direct web reader. No visual conclusions. Reinspect the published asset and compare with a property-verified layout.",
+      "access": "blocked"
+    },
+    {
+      "id": "S11",
+      "url": "https://assets.hyatt.com/content/dam/hyatt/hyattdam/images/2025/12/02/1713/DFWGH-P0520-Accessible-Tub.jpg/DFWGH-P0520-Accessible-Tub.16x9.jpg?imwidth=2560",
+      "sections": "Second gallery image linked from room catalogue.",
+      "accessDate": "2026-12-26",
+      "sourceDate": "Undated",
+      "method": "Asset unavailable through direct web reader. No visual conclusions. Reinspect the published asset and compare with a property-verified layout.",
+      "access": "blocked"
+    }
+  ]
+}

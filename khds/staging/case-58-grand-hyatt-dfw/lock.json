@@ -1,0 +1,27 @@
+{
+  "caseNumber": 58,
+  "institutionName": "Grand Hyatt DFW",
+  "slug": "grand-hyatt-dfw",
+  "institutionType": "Luxury airport hotel",
+  "sector": "airport-hospitality",
+  "canonicalPath": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/",
+  "stagingPath": "khds/staging/case-58-grand-hyatt-dfw",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-26T14:58:32.602Z",
+  "baseCommit": "0fdecd2978e91e2552ed3515bf364bfc82d05466"
+}

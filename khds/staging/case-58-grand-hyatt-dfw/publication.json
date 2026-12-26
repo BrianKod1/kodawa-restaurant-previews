@@ -1,0 +1,751 @@
+{
+  "status": "promoted",
+  "approvedReport": "0ab441edd40a1d343339b16bd0eefa96ccb2607869ea056edfca1c6b848b55be",
+  "approvedAt": "2026-12-26T15:01:24.507Z",
+  "case": {
+    "caseNumber": 58,
+    "institutionName": "Grand Hyatt DFW",
+    "slug": "grand-hyatt-dfw",
+    "institutionType": "Luxury airport hotel",
+    "sector": "airport-hospitality",
+    "canonicalPath": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/",
+    "stagingPath": "khds/staging/case-58-grand-hyatt-dfw",
+    "trackingChanges": [],
+    "requiredFiles": [
+      "README.md",
+      "discovery.md",
+      "reservation.md",
+      "pre-arrival.md",
+      "arrival.md",
+      "stay.md",
+      "dining.md",
+      "departure.md",
+      "atmosphere.md",
+      "photography.md",
+      "story.md",
+      "knowledge-extraction.md"
+    ],
+    "evidenceCoverageVersion": 1,
+    "lockedAt": "2026-12-26T14:58:32.602Z",
+    "baseCommit": "0fdecd2978e91e2552ed3515bf364bfc82d05466"
+  },
+  "promoted": [
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/README.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/README.md",
+      "sha256": "34e4019d54a5abb1f2013925187b329788bf31540bf6ab8eea7e13dbc62ce73a"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/arrival.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/arrival.md",
+      "sha256": "d79ace0f3b2bec55d8f1a6502e97907743affc16e43894f82e8d3877e4e572e7"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/atmosphere.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/atmosphere.md",
+      "sha256": "da08ac316383d8dfb9987ff056e1201998fcbe17a01ac03c2f59b077fe335d65"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/coverage.json",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/coverage.json",
+      "sha256": "c90fd712582f89a7bb09bc0d5fb94c68d4155908629119564706a4d135776c16"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/departure.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/departure.md",
+      "sha256": "cbe92d492df6c9fab4b2043ab7077115a89a69029dfe771f47e83ef6ae57e31a"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/dining.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/dining.md",
+      "sha256": "aae674c5ad6ed75798822b43a1f0cdad86f83ed1b67adbd992d24e07a2f157a9"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/discovery.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/discovery.md",
+      "sha256": "47c344b09fce715ccba4493dc81d43d8a15336418c340a919aa653350c8359b6"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/knowledge-extraction.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/knowledge-extraction.md",
+      "sha256": "e9a74b024d5eb01bc07222b5f8f18e745e414009365569fea253e9f26d350aec"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/photography.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/photography.md",
+      "sha256": "2d91abeefecd6fe9f17bd235f39342343004a333b9fa19669c78bbda1a0ece03"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/pre-arrival.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/pre-arrival.md",
+      "sha256": "96d5cdf7211dd8f5cadfdcf630bc1668a62834d267d800f94697e60c6cb384f9"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/reservation.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/reservation.md",
+      "sha256": "62a1078099e8da0e8ce5b44e0092e2ef7de982425c3e2435fe1da783e0c5c9c8"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/sources.json",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/sources.json",
+      "sha256": "acd5e3eb5e770944543ea9a615dfb1887fd7499bd245d75998dc3177c9ce73d7"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/stay.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/stay.md",
+      "sha256": "35a01dce61820c44de82b4f0953ee1e2a8d2b563f627d768a1db9fb6c781b1ee"
+    },
+    {
+      "from": "khds/staging/case-58-grand-hyatt-dfw/dossier/story.md",
+      "to": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/story.md",
+      "sha256": "f16102a90a10f93ea33e1df7ba48ee5710c2bae32dcbf1f71d0a4d74af7abc09"
+    }
+  ],
+  "tracking": [],
+  "previousState": {
+    "schemaVersion": 1,
+    "expectedBranch": "main",
+    "workflowStatus": "publishable",
+    "latestCompletedCase": {
+      "caseNumber": 57,
+      "institutionName": "Premier Inn London Heathrow Airport Terminal 4",
+      "slug": "premier-inn-london-heathrow-airport-terminal-4",
+      "institutionType": "Airport hotel",
+      "sector": "airport-hospitality",
+      "canonicalPath": "khds/research/institutions/airport-hospitality/premier-inn-london-heathrow-airport-terminal-4/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true
+    },
+    "expectedNextCase": 58,
+    "researchAuthorized": true,
+    "authorization": {
+      "approvedBy": "Brian Kodawa",
+      "approvedAt": "2026-12-26T14:58:32.600Z",
+      "identity": {
+        "caseNumber": 58,
+        "institutionName": "Grand Hyatt DFW",
+        "slug": "grand-hyatt-dfw",
+        "institutionType": "Luxury airport hotel",
+        "sector": "airport-hospitality",
+        "canonicalPath": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/"
+      }
+    },
+    "activeCase": {
+      "caseNumber": 58,
+      "institutionName": "Grand Hyatt DFW",
+      "slug": "grand-hyatt-dfw",
+      "institutionType": "Luxury airport hotel",
+      "sector": "airport-hospitality",
+      "canonicalPath": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/",
+      "stagingPath": "khds/staging/case-58-grand-hyatt-dfw",
+      "trackingChanges": [],
+      "requiredFiles": [
+        "README.md",
+        "discovery.md",
+        "reservation.md",
+        "pre-arrival.md",
+        "arrival.md",
+        "stay.md",
+        "dining.md",
+        "departure.md",
+        "atmosphere.md",
+        "photography.md",
+        "story.md",
+        "knowledge-extraction.md"
+      ],
+      "evidenceCoverageVersion": 1,
+      "lockedAt": "2026-12-26T14:58:32.602Z",
+      "baseCommit": "0fdecd2978e91e2552ed3515bf364bfc82d05466"
+    },
+    "disagreements": [],
+    "publication": {
+      "journalPath": "khds/staging/case-57-premier-inn-london-heathrow-airport-terminal-4/publication.json",
+      "status": "promoted"
+    },
+    "reconciliationRecord": {
+      "scope": "Case #21 administratively closed at public-evidence scope; local changes uncommitted for review",
+      "controlCheckpoint": "5259bf1",
+      "correctedIssues": [
+        {
+          "path": "khds/research/institutions/hotels/fogo-island-inn-newfoundland/knowledge-extraction.md",
+          "reason": "Lines 14-15 and 3761-3763 say comparison and reconciliation pending; comparison and governance records say complete."
+        },
+        {
+          "path": "khds/research/institutions/README.md",
+          "reason": "Line 145 still defers selection of Case #21 institution."
+        },
+        {
+          "path": "khds/research/validation/README.md",
+          "reason": "Line 14703 says next Case #21; line 16803 says next Case #22."
+        },
+        {
+          "path": "khds/research/README.md",
+          "reason": "Validation README mirror remains Next at line 15284 despite its completion claim."
+        },
+        {
+          "path": "khds/research/institutions/hotels/fogo-island-inn-newfoundland/",
+          "reason": "22 dossier path references omit hotels/; legacy comparison/ references also survive the directory rename."
+        }
+      ],
+      "verifiedStages": [
+        "12-file public-evidence dossier",
+        "Institution comparison units, sector adapters and Case #21 seed",
+        "Canonical no-promotion decision and unchanged 26/8/1/0/0 maturity totals",
+        "Local canonical path and active-status corrections",
+        "Original completion checklist and F01-F12 dispositions recorded without claiming resolved operational outcomes",
+        "Current primary road/ferry sources compared; exact road duration remains uncertain"
+      ],
+      "unverified": [
+        "F01-F12 empirical outcomes and detailed operational tests remain unresolved; no positive promotion or validation",
+        "Exact Gander-to-Farewell road duration; current primary estimates conflict",
+        "Cross-institution recurrence; no second institution researched"
+      ]
+    },
+    "administrativeReview": {
+      "date": "2026-09-08",
+      "dispositionPath": "khds/research/institutions/hotels/fogo-island-inn-newfoundland/knowledge-extraction.md",
+      "travelReviewPath": "khds/research/institutions/hotels/fogo-island-inn-newfoundland/arrival.md",
+      "basis": "README public-evidence scope and non-inference rules; complete research dispositions, not operational proof",
+      "durationStatus": "uncertain",
+      "patternDecision": "no-promotion",
+      "patternValidated": false,
+      "confidenceChanges": 0
+    },
+    "reconciliationReview": {
+      "approvedBy": "Brian Kodawa",
+      "approvedAt": "2026-12-26T15:00:00.148Z",
+      "contentDigest": "d45c1cd424a1be50021359482ce4916147f970a875439d9c41f40f5949d43ae6",
+      "controlChanges": []
+    },
+    "historyReconciliation": {
+      "approvedBy": "Brian Kodawa",
+      "approvedAt": "2026-09-22T20:13:40.949Z",
+      "scope": "Administrative machine-readable history reconciliation for completed KHDS Cases #23 and #24 only; no research content altered and Case #25 not started.",
+      "mode": "retrospective-canonical-registration",
+      "cases": [
+        {
+          "caseNumber": 23,
+          "slug": "reffen-copenhagen",
+          "evidenceCommit": "cc5d586",
+          "scriptedPublicationJournal": null
+        },
+        {
+          "caseNumber": 24,
+          "slug": "time-out-market-lisboa",
+          "evidenceCommit": "fdebc1c",
+          "scriptedPublicationJournal": null
+        }
+      ]
+    },
+    "case25Registration": {
+      "approvedBy": "Brian Kodawa",
+      "approvedAt": "2026-09-22T20:50:09.232Z",
+      "scope": "Administrative machine-readable registration of completed KHDS Case #25 Generator Copenhagen only; canonical research remains unchanged and Case #26 is unselected and unstarted.",
+      "mode": "retrospective-canonical-registration",
+      "evidenceCommit": "e8c3f72",
+      "scriptedPublicationJournal": null
+    }
+  },
+  "previousHistory": {
+    "schemaVersion": 1,
+    "cases": [
+      {
+        "caseNumber": 21,
+        "institutionName": "Fogo Island Inn",
+        "slug": "fogo-island-inn-newfoundland",
+        "institutionType": "Boutique-scale luxury hotel / inn",
+        "sector": "hotels",
+        "canonicalPath": "khds/research/institutions/hotels/fogo-island-inn-newfoundland/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "evidenceCommit": "3e027f8",
+        "completionScope": "Public-evidence dossier administratively reconciled on 2026-09-08; F01-F12 outcomes, operational validation and exact road duration remain unresolved. No pattern promotion or confidence change."
+      },
+      {
+        "caseNumber": 22,
+        "institutionName": "Sky Lagoon",
+        "slug": "sky-lagoon-kopavogur",
+        "institutionType": "Geothermal bathing and wellness venue",
+        "sector": "wellness",
+        "canonicalPath": "khds/research/institutions/wellness/sky-lagoon-kopavogur/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-22-sky-lagoon-kopavogur/publication.json"
+      },
+      {
+        "caseNumber": 23,
+        "institutionName": "Reffen",
+        "slug": "reffen-copenhagen",
+        "institutionType": "Open-air street-food market and cultural hospitality venue",
+        "sector": "venues",
+        "canonicalPath": "khds/research/institutions/venues/reffen-copenhagen/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "evidenceCommit": "cc5d586",
+        "completionScope": "Canonical public-evidence dossier and governance reconciliation committed in cc5d586. Retrospectively registered in KHDS machine-readable history because Cases #23-24 were completed outside the scripted staging/publication state transition."
+      },
+      {
+        "caseNumber": 24,
+        "institutionName": "Time Out Market Lisboa",
+        "slug": "time-out-market-lisboa",
+        "institutionType": "Indoor food-and-cultural market with multiple eateries and event spaces",
+        "sector": "venues",
+        "canonicalPath": "khds/research/institutions/venues/time-out-market-lisboa/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "evidenceCommit": "fdebc1c",
+        "completionScope": "Canonical public-evidence dossier and governance closure committed in fdebc1c. Retrospectively registered in KHDS machine-readable history because Cases #23-24 were completed outside the scripted staging/publication state transition. Legacy filename depature.md retained unchanged."
+      },
+      {
+        "caseNumber": 25,
+        "institutionName": "Generator Copenhagen",
+        "slug": "generator-copenhagen",
+        "institutionType": "Hostel / Social Stay",
+        "sector": "hostels",
+        "canonicalPath": "khds/research/institutions/hostels/generator-copenhagen/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "evidenceCommit": "e8c3f72",
+        "completionScope": "Canonical public-evidence research, case-level review, administrative closure and governance reconciliation committed in e8c3f72. Retrospectively registered in KHDS machine-readable history after the Cases #23-24 control-lineage repair. No scripted staging/publication journal exists for Case #25."
+      },
+      {
+        "caseNumber": 26,
+        "institutionName": "Scarlet Lady",
+        "slug": "scarlet-lady",
+        "institutionType": "Adults-only cruise ship / integrated hospitality vessel",
+        "sector": "cruises",
+        "canonicalPath": "khds/research/institutions/cruises/scarlet-lady/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-26-scarlet-lady/publication.json"
+      },
+      {
+        "caseNumber": 27,
+        "institutionName": "Soho House Toronto",
+        "slug": "soho-house-toronto",
+        "institutionType": "Private members' club / membership-based hospitality institution",
+        "sector": "members-clubs",
+        "canonicalPath": "khds/research/institutions/members-clubs/soho-house-toronto/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-27-soho-house-toronto/publication.json"
+      },
+      {
+        "caseNumber": 28,
+        "institutionName": "The Arts Club London",
+        "slug": "the-arts-club-london",
+        "institutionType": "Private members' club with integrated hotel, dining, cultural programming and wellness access",
+        "sector": "members-clubs",
+        "canonicalPath": "khds/research/institutions/members-clubs/the-arts-club-london/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-28-the-arts-club-london/publication.json"
+      },
+      {
+        "caseNumber": 29,
+        "institutionName": "Casa Cipriani New York",
+        "slug": "casa-cipriani-new-york",
+        "institutionType": "Private members' club with hotel accommodation, dining, events and wellness",
+        "sector": "members-clubs",
+        "canonicalPath": "khds/research/institutions/members-clubs/casa-cipriani-new-york/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-29-casa-cipriani-new-york/publication.json"
+      },
+      {
+        "caseNumber": 30,
+        "institutionName": "The Social Hub Amsterdam City",
+        "slug": "the-social-hub-amsterdam-city",
+        "institutionType": "Mixed-use hospitality hub with hotel accommodation, student and extended stays, coworking, meetings/events, food & beverage, community programming and membership",
+        "sector": "mixed-use-hospitality",
+        "canonicalPath": "khds/research/institutions/mixed-use-hospitality/the-social-hub-amsterdam-city/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-30-the-social-hub-amsterdam-city/publication.json"
+      },
+      {
+        "caseNumber": 31,
+        "institutionName": "Moxy NYC Times Square",
+        "slug": "moxy-nyc-times-square",
+        "institutionType": "Lifestyle hotel with public social, dining, coworking and event spaces",
+        "sector": "hotels",
+        "canonicalPath": "khds/research/institutions/hotels/moxy-nyc-times-square/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-31-moxy-nyc-times-square/publication.json"
+      },
+      {
+        "caseNumber": 32,
+        "institutionName": "Plaza Premium Lounge Toronto Pearson Terminal 1 Domestic",
+        "slug": "plaza-premium-lounge-toronto-pearson-t1-domestic",
+        "institutionType": "Airport lounge with paid, pass-based, walk-in, group and optional-service access pathways",
+        "sector": "airport-lounges",
+        "canonicalPath": "khds/research/institutions/airport-lounges/plaza-premium-lounge-toronto-pearson-t1-domestic/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-32-plaza-premium-lounge-toronto-pearson-t1-domestic/publication.json"
+      },
+      {
+        "caseNumber": 33,
+        "institutionName": "YOTELAIR Istanbul Airport (Airside)",
+        "slug": "yotelair-istanbul-airport-airside",
+        "institutionType": "Airside transit hotel with short-stay and overnight cabin accommodation, shared lounge and airport-dependent access conditions",
+        "sector": "transit-hotels",
+        "canonicalPath": "khds/research/institutions/transit-hotels/yotelair-istanbul-airport-airside/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-33-yotelair-istanbul-airport-airside/publication.json"
+      },
+      {
+        "caseNumber": 34,
+        "institutionName": "The Venetian Resort Las Vegas",
+        "slug": "the-venetian-resort-las-vegas",
+        "institutionType": "Integrated resort with hotel accommodation, gaming, dining, entertainment, spa, loyalty tiers and guest-restricted amenities",
+        "sector": "integrated-resorts",
+        "canonicalPath": "khds/research/institutions/integrated-resorts/the-venetian-resort-las-vegas/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-34-the-venetian-resort-las-vegas/publication.json"
+      },
+      {
+        "caseNumber": 35,
+        "institutionName": "Great Wolf Lodge Niagara Falls",
+        "slug": "great-wolf-lodge-niagara-falls",
+        "institutionType": "Family waterpark resort with overnight lodging, registered-guest-only waterpark access, attraction passes, dining packages and reservable cabanas",
+        "sector": "waterpark-resorts",
+        "canonicalPath": "khds/research/institutions/waterpark-resorts/great-wolf-lodge-niagara-falls/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-35-great-wolf-lodge-niagara-falls/publication.json"
+      },
+      {
+        "caseNumber": 36,
+        "institutionName": "Disney's Grand Floridian Resort & Spa",
+        "slug": "disneys-grand-floridian-resort-and-spa",
+        "institutionType": "Deluxe theme-park resort hotel with lodging, resort-guest benefits, separate theme-park admission, dining reservations, transportation and tiered access privileges",
+        "sector": "theme-park-resorts",
+        "canonicalPath": "khds/research/institutions/theme-park-resorts/disneys-grand-floridian-resort-and-spa/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-36-disneys-grand-floridian-resort-and-spa/publication.json"
+      },
+      {
+        "caseNumber": 37,
+        "institutionName": "Esalen Institute",
+        "slug": "esalen-institute-big-sur",
+        "institutionType": "Residential retreat and workshop institution with overnight lodging, included meals, hot springs, open classes and program-based participation",
+        "sector": "retreats",
+        "canonicalPath": "khds/research/institutions/retreats/esalen-institute-big-sur/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-37-esalen-institute-big-sur/publication.json"
+      },
+      {
+        "caseNumber": 38,
+        "institutionName": "Venice Simplon-Orient-Express",
+        "slug": "venice-simplon-orient-express",
+        "institutionType": "Luxury overnight rail-hospitality institution with private cabin accommodation, inclusive dining, steward service, scheduled multi-city journeys and journey-specific transfers or excursions",
+        "sector": "luxury-trains",
+        "canonicalPath": "khds/research/institutions/luxury-trains/venice-simplon-orient-express/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-38-venice-simplon-orient-express/publication.json"
+      },
+      {
+        "caseNumber": 39,
+        "institutionName": "Tottenham Hotspur Stadium",
+        "slug": "tottenham-hotspur-stadium",
+        "institutionType": "Multi-event stadium hospitality institution with ticketed event access, premium seating, lounges and private suites, recurring memberships, food-and-beverage service, digital ticketing, security-controlled entry and event-specific operating rules",
+        "sector": "stadium-hospitality",
+        "canonicalPath": "khds/research/institutions/stadium-hospitality/tottenham-hotspur-stadium/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-39-tottenham-hotspur-stadium/publication.json"
+      },
+      {
+        "caseNumber": 40,
+        "institutionName": "Singapore Changi Airport",
+        "slug": "singapore-changi-airport",
+        "institutionType": "Multi-terminal airport hospitality ecosystem combining passenger processing, airside and landside access states, transfer flows, lounges, transit hotels, dining, retail, attractions, baggage services and third-party airline/operator relationships",
+        "sector": "airport-hospitality",
+        "canonicalPath": "khds/research/institutions/airport-hospitality/singapore-changi-airport/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-40-singapore-changi-airport/publication.json"
+      },
+      {
+        "caseNumber": 41,
+        "institutionName": "Singita Lebombo Lodge",
+        "slug": "singita-lebombo-lodge",
+        "institutionType": "luxury-safari-lodge",
+        "sector": "safari-lodges",
+        "canonicalPath": "khds/research/institutions/safari-lodges/singita-lebombo-lodge/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-41-singita-lebombo-lodge/publication.json"
+      },
+      {
+        "caseNumber": 42,
+        "institutionName": "Tomorrowland Belgium + DreamVille",
+        "slug": "tomorrowland-belgium",
+        "institutionType": "multi-day festival hospitality ecosystem",
+        "sector": "festival-hospitality",
+        "canonicalPath": "khds/research/institutions/festival-hospitality/tomorrowland-belgium/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-42-tomorrowland-belgium/publication.json"
+      },
+      {
+        "caseNumber": 43,
+        "institutionName": "Yas Island Abu Dhabi",
+        "slug": "yas-island-abu-dhabi",
+        "institutionType": "multi-attraction destination hospitality ecosystem",
+        "sector": "destination-hospitality",
+        "canonicalPath": "khds/research/institutions/destination-hospitality/yas-island-abu-dhabi/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-43-yas-island-abu-dhabi/publication.json"
+      },
+      {
+        "caseNumber": 44,
+        "institutionName": "Ronald McDonald House Charities Toronto",
+        "slug": "rmhc-toronto",
+        "institutionType": "family-centred medical accommodation and respite hospitality system",
+        "sector": "institutional-hospitality",
+        "canonicalPath": "khds/research/institutions/institutional-hospitality/rmhc-toronto/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-44-rmhc-toronto/publication.json"
+      },
+      {
+        "caseNumber": 45,
+        "institutionName": "Metro Toronto Convention Centre",
+        "slug": "metro-toronto-convention-centre",
+        "institutionType": "large-scale convention and exhibition hospitality venue",
+        "sector": "convention-hospitality",
+        "canonicalPath": "khds/research/institutions/convention-hospitality/metro-toronto-convention-centre/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-45-metro-toronto-convention-centre/publication.json"
+      },
+      {
+        "caseNumber": 46,
+        "institutionName": "BC Ferries - Tsawwassen-Swartz Bay",
+        "slug": "bc-ferries-tsawwassen-swartz-bay",
+        "institutionType": "passenger ferry and terminal hospitality system",
+        "sector": "ferry-hospitality",
+        "canonicalPath": "khds/research/institutions/ferry-hospitality/bc-ferries-tsawwassen-swartz-bay/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-46-bc-ferries-tsawwassen-swartz-bay/publication.json"
+      },
+      {
+        "caseNumber": 47,
+        "institutionName": "ONE°15 Marina Sentosa Cove",
+        "slug": "one15-marina-sentosa-cove",
+        "institutionType": "integrated yacht marina and waterfront hospitality destination",
+        "sector": "marina-hospitality",
+        "canonicalPath": "khds/research/institutions/marina-hospitality/one15-marina-sentosa-cove/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-47-one15-marina-sentosa-cove/publication.json"
+      },
+      {
+        "caseNumber": 48,
+        "institutionName": "Whistler Blackcomb",
+        "slug": "whistler-blackcomb",
+        "institutionType": "integrated alpine ski resort and mountain-access hospitality system",
+        "sector": "mountain-resort-hospitality",
+        "canonicalPath": "khds/research/institutions/mountain-resort-hospitality/whistler-blackcomb/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-48-whistler-blackcomb/publication.json"
+      },
+      {
+        "caseNumber": 49,
+        "institutionName": "Robben Island Museum",
+        "slug": "robben-island-museum",
+        "institutionType": "Island heritage museum and guided former-prison visitor destination",
+        "sector": "heritage-museums",
+        "canonicalPath": "khds/research/institutions/heritage-museums/robben-island-museum/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-49-robben-island-museum/publication.json"
+      },
+      {
+        "caseNumber": 50,
+        "institutionName": "Sydney Opera House",
+        "slug": "sydney-opera-house",
+        "institutionType": "Multi-venue performing arts centre and visitor destination",
+        "sector": "performing-arts-hospitality",
+        "canonicalPath": "khds/research/institutions/performing-arts-hospitality/sydney-opera-house/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-50-sydney-opera-house/publication.json"
+      },
+      {
+        "caseNumber": 51,
+        "institutionName": "Eurostar — London St Pancras International ↔ Paris Gare du Nord",
+        "slug": "eurostar-london-st-pancras-paris-gare-du-nord",
+        "institutionType": "Cross-border high-speed passenger rail service",
+        "sector": "international-rail-hospitality",
+        "canonicalPath": "khds/research/institutions/international-rail-hospitality/eurostar-london-st-pancras-paris-gare-du-nord/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-51-eurostar-london-st-pancras-paris-gare-du-nord/publication.json"
+      },
+      {
+        "caseNumber": 52,
+        "institutionName": "CrossCountry Trains — Birmingham New Street ↔ Bristol Temple Meads",
+        "slug": "crosscountry-birmingham-new-street-bristol-temple-meads",
+        "institutionType": "Intercity passenger rail operator",
+        "sector": "domestic-rail-hospitality",
+        "canonicalPath": "khds/research/institutions/domestic-rail-hospitality/crosscountry-birmingham-new-street-bristol-temple-meads/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-52-crosscountry-birmingham-new-street-bristol-temple-meads/publication.json"
+      },
+      {
+        "caseNumber": 53,
+        "institutionName": "London Heathrow Airport — Assisted Flight Connections",
+        "slug": "london-heathrow-assisted-flight-connections",
+        "institutionType": "International aviation hub",
+        "sector": "airport-transfer-hospitality",
+        "canonicalPath": "khds/research/institutions/airport-transfer-hospitality/london-heathrow-assisted-flight-connections/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-53-london-heathrow-assisted-flight-connections/publication.json"
+      },
+      {
+        "caseNumber": 54,
+        "institutionName": "Air Canada — Mobility Aid Recovery at Toronto Pearson International Airport",
+        "slug": "air-canada-mobility-aid-recovery-toronto-pearson",
+        "institutionType": "International passenger airline",
+        "sector": "aviation-accessibility-and-recovery",
+        "canonicalPath": "khds/research/institutions/aviation-accessibility-and-recovery/air-canada-mobility-aid-recovery-toronto-pearson/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-54-air-canada-mobility-aid-recovery-toronto-pearson/publication.json"
+      },
+      {
+        "caseNumber": 55,
+        "institutionName": "Lufthansa Express Rail — Frankfurt Airport",
+        "slug": "lufthansa-express-rail-frankfurt-airport",
+        "institutionType": "Integrated rail and aviation service",
+        "sector": "intermodal-transport-hospitality",
+        "canonicalPath": "khds/research/institutions/intermodal-transport-hospitality/lufthansa-express-rail-frankfurt-airport/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-55-lufthansa-express-rail-frankfurt-airport/publication.json"
+      },
+      {
+        "caseNumber": 56,
+        "institutionName": "Hilton Frankfurt Airport",
+        "slug": "hilton-frankfurt-airport",
+        "institutionType": "International airport hotel",
+        "sector": "airport-hospitality",
+        "canonicalPath": "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-56-hilton-frankfurt-airport/publication.json"
+      },
+      {
+        "caseNumber": 57,
+        "institutionName": "Premier Inn London Heathrow Airport Terminal 4",
+        "slug": "premier-inn-london-heathrow-airport-terminal-4",
+        "institutionType": "Airport hotel",
+        "sector": "airport-hospitality",
+        "canonicalPath": "khds/research/institutions/airport-hospitality/premier-inn-london-heathrow-airport-terminal-4/",
+        "dossierComplete": true,
+        "administrativeReconciliation": true,
+        "publicationJournal": "khds/staging/case-57-premier-inn-london-heathrow-airport-terminal-4/publication.json"
+      }
+    ],
+    "priorIdentities": [
+      {
+        "slug": "alinea",
+        "institutionName": "Alinea"
+      },
+      {
+        "slug": "ankole",
+        "institutionName": "Ankole"
+      },
+      {
+        "slug": "avatar-robot-cafe-dawn-tokyo",
+        "institutionName": "Avatar Robot Cafe Dawn Tokyo"
+      },
+      {
+        "slug": "bistro-lolo",
+        "institutionName": "Bistro Lolo"
+      },
+      {
+        "slug": "cultiva",
+        "institutionName": "Cultiva"
+      },
+      {
+        "slug": "dans-le-noir-london",
+        "institutionName": "Dans Le Noir London"
+      },
+      {
+        "slug": "din-tai-fung-covent-garden",
+        "institutionName": "Din Tai Fung Covent Garden"
+      },
+      {
+        "slug": "dishoom-covent-garden",
+        "institutionName": "Dishoom Covent Garden"
+      },
+      {
+        "slug": "franklin-barbecue",
+        "institutionName": "Franklin Barbecue"
+      },
+      {
+        "slug": "fyn",
+        "institutionName": "Fyn"
+      },
+      {
+        "slug": "haidilao-toronto",
+        "institutionName": "Haidilao Toronto"
+      },
+      {
+        "slug": "ichiran-shibuya",
+        "institutionName": "Ichiran Shibuya"
+      },
+      {
+        "slug": "jbj-soul-kitchen-red-bank",
+        "institutionName": "JBJ Soul Kitchen"
+      },
+      {
+        "slug": "mawimbi",
+        "institutionName": "Mawimbi"
+      },
+      {
+        "slug": "narisawa",
+        "institutionName": "Narisawa"
+      },
+      {
+        "slug": "noma-copenhagen-2026",
+        "institutionName": "Noma Copenhagen 2026"
+      },
+      {
+        "slug": "pearl-morissette-jordan-station",
+        "institutionName": "Pearl Morissette Jordan Station"
+      },
+      {
+        "slug": "refettorio-felix-london",
+        "institutionName": "Refettorio Felix"
+      },
+      {
+        "slug": "same-cafe-denver",
+        "institutionName": "SAME Caf? Denver"
+      },
+      {
+        "slug": "talisman",
+        "institutionName": "Talisman"
+      },
+      {
+        "slug": "trunk-tandoor",
+        "institutionName": "Trunk & Tandoor"
+      }
+    ]
+  }
+}
