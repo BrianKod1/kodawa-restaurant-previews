@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.marriott.com/en-us/hotels/yyzgs-sheraton-gateway-hotel-in-toronto-international-airport/overview/",
+      "sections": "Location and directions, mobile key, check-in and checkout, guaranteed early arrival promotion, club lounge and Guest Room Accessibility, including the bed-height enquiry.",
+      "accessDate": "2026-12-27",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.marriott.com/en-us/hotels/yyzgs-sheraton-gateway-hotel-in-toronto-international-airport/rooms/",
+      "sections": "Accessible Rooms tab, five cards, booking notice, generic bathroom, lighting and runway descriptions.",
+      "accessDate": "2026-12-27",
+      "sourceDate": "Undated",
+      "method": "Desktop browser with optional cookies declined, plus direct official page text. Only the active accessible tab was used for the configuration count.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.marriott.com/en-us/hotels/yyzgs-sheraton-gateway-hotel-in-toronto-international-airport/rooms/#roomPoolCode=RM2QA005",
+      "sections": "Two-queen roll-in shower room. Room Overview, Beds and Bedding, Bath and Bathroom Features, Accessible Room Features, gallery and View Rates.",
+      "accessDate": "2026-12-27",
+      "sourceDate": "Undated",
+      "method": "Opened View More on the standard two-queen roll-in card. Read room panel, selected guest bathroom slide and inspected visible vanity crop. Full shower entry was not established.",
+      "access": "partial"
+    },
+    {
+      "id": "S04",
+      "url": "https://help.marriott.com/s/article/reserve-accessible-room",
+      "sections": "Guaranteed vs. Requested Accessibility, website filters, unavailable feature guidance and later preferences.",
+      "accessDate": "2026-12-27",
+      "sourceDate": "Undated",
+      "method": "Read rendered Marriott help article after text-only reader returned a CSS error. General booking guidance. No property-specific guarantee inferred.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.marriott.com/reservation/rateListMenu.mi",
+      "sections": "YYZGS direct search for 27–28 December 2026, one adult, one room, lowest regular rate. Initial room headings, Accessible Rooms button, filter checkboxes, result heading and Room Details for RM1KLA12.",
+      "accessDate": "2026-12-27",
+      "sourceDate": "Undated",
+      "method": "Rendered desktop booking session reached from S03. Session-specific query removed. Replay via the room card. Viewed bedroom and attempted gallery page 3, which still displayed the bedroom in the captured view. Stopped before rate acceptance.",
+      "access": "partial"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.marriott.com/en-us/hotels/yyzgs-sheraton-gateway-hotel-in-toronto-international-airport/dining/",
+      "sections": "&More To Go, mobile dining and Sheraton Club service times and eligibility.",
+      "accessDate": "2026-12-27",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.torontopearson.com/en/transportation-and-parking/terminal-link-train",
+      "sections": "Terminal Link, Terminal 1 and Terminal 3 stations, hotel lobby access, travel time and timetable.",
+      "accessDate": "2026-12-27",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    }
+  ]
+}

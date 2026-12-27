@@ -422,6 +422,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-58-grand-hyatt-dfw/publication.json"
+    },
+    {
+      "caseNumber": 59,
+      "institutionName": "Sheraton Gateway Hotel in Toronto International Airport",
+      "slug": "sheraton-gateway-hotel-in-toronto-international-airport",
+      "institutionType": "Luxury airport hotel",
+      "sector": "airport-hospitality",
+      "canonicalPath": "khds/research/institutions/airport-hospitality/sheraton-gateway-hotel-in-toronto-international-airport/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-59-sheraton-gateway-hotel-in-toronto-international-airport/publication.json"
     }
   ],
   "priorIdentities": [

@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can visitors find a roll-in shower and identify what is included before choosing dates?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S02"
+      ],
+      "observations": [
+        {
+          "text": "The property lists roll-in showers, tub seating and hearing-related equipment. Its room introduction discusses walk-in showers. In the accessible tab, two cards named two queen beds and a roll-in shower, one with Club access. Three named a bathtub, with either two queens, one king, or one king with Club access. The page warns that accessible inventory can be limited.",
+          "sources": [
+            "S01",
+            "S02"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Do guests recognise that the five entries represent categories and that none has yet been secured for a date?"
+      ],
+      "rating": "partial",
+      "reason": "Someone travelling with a companion can compare two shower categories without treating a hotel-wide amenity list as a floor plan. “Walk-in” in general marketing is too imprecise to substitute for a specific roll-in selection. Club access is another choice that should remain visible separately.",
+      "nextEvidence": "Start at the overview. Ask guests to locate a two-bed roll-in option without paying for lounge access. Record the route, chosen label and the first moment they believe the hotel has committed to the layout. Repeat with keyboard and screen reader users."
+    },
+    {
+      "dimension": "reservation",
+      "question": "Can a guest tell whether a particular shower is guaranteed, requested or absent before committing to a rate?",
+      "scopeChange": "The live path ended at dated room details. Reservation review and later stages require separate evidence",
+      "sources": [
+        "S02",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "Marriott describes two routes. Choosing an accessible type with the required feature in the initial booking is its guarantee route. Adding a preference later to a standard room makes that feature subject to availability at arrival. The article also describes request-only situations. We read that advice without completing either path.\n\n1. On 27 December 2026 the researcher selected Accessible Rooms and opened the two-queen roll-in shower card without Club access. Its specific feature list excluded accessible tubs.\n2. From that panel, View Rates opened the date control. The search used 27–28 December 2026, one room, one adult and the lowest regular rate. The initial results included ordinary king and two-queen headings.\n3. The researcher activated Accessible Rooms on the results page. The filter panel showed one checked accessibility option, a bathtub. No roll-in shower option appeared there.\n4. The only accessible result displayed under “Exactly what you're looking for” was a king with Club access and a tub. Its accessibility details explicitly excluded both roll-in and transfer showers. The ordinary bathroom section also mentioned a shower.",
+          "sources": [
+            "S02",
+            "S03",
+            "S04",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a dated shower offer be selected on another night? What exact terms appear in review, payment, email and retrieval for a guaranteed selection versus a later request?"
+      ],
+      "rating": "partial",
+      "reason": "The heading can describe a match to the current bathtub filter while missing the reason the guest opened rates. The room title disclosed the bath. The material question is whether a traveller notices that the bed count and bathing arrangement both changed. The observation does not establish that the first card was a saved requirement, that the engine substituted a reservation, or why inventory differed.",
+      "nextEvidence": "Use authorised test inventory for the same dates and rate. Compare a specific accessible selection, a standard room with a later request and a no-match control. Capture labels and staff records before and after an amendment. Ask participants what is secured before they see the answer."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "Can a guest verify a bed adjustment independently of the reserved bathroom?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "The hotel invites guests in mobility-accessible rooms to enquire about lowering the bed and lists +1 905-672-7000 for accessibility questions. The detailed shower category names two queen beds and bedding characteristics. Marriott ties guarantees to features included in the selected type.",
+          "sources": [
+            "S01",
+            "S03",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which beds can staff change, what height can they achieve, and how does the guest receive a written answer before the cancellation deadline?"
+      ],
+      "rating": "partial",
+      "reason": "An enquiry about height can remain unresolved even if a specific bathing layout is secured. A traveller may need the final mattress height and the side available for transfer. Do not infer an adjustable bed from the room title or a height-adjustable desk.",
+      "nextEvidence": "With hotel permission, trace an enquiry using a functional height range. Record receipt, feasibility, commitment and completion separately. Compare with a request made outside business hours and test an accessible written channel."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Can a guest find the hotel and check a changed assignment before going upstairs?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "The hotel describes a Terminal 3 connection, an accessible main entrance, Mobile Key and a usual 3 pm check-in. Pearson identifies the hotel pedestrian bridge and elevator access between the lobby and Terminal Link. The overview also promotes a guaranteed early arrival offer.",
+          "sources": [
+            "S01",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What does the guest see before receiving a key if staff have changed the room? Is the bridge-to-desk route usable during a lift outage?"
+      ],
+      "rating": "partial",
+      "reason": "An early arrival promise concerns timing. It cannot answer whether a particular bed adjustment is ready. A mobile key can be convenient, but a traveller with an unresolved requirement needs a way to reach staff before moving luggage or leaving assistance.",
+      "nextEvidence": "Trace the route with consenting participants from both terminals. In a controlled assignment change, record whether staff and guest see the same bathroom and setup details before accepting the key. Verify alternatives with airport and hotel teams."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can a guest establish the shower configuration and transfer conditions in the room they will use?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S03",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The two-queen shower panel lists 400 square feet and mentions a shower and shower/tub combination in its general bath section. Its accessibility section specifies roll-in, excludes accessible tubs and transfer showers, and excludes hearing-accessible rooms for that type. The dated king bathtub panel also mentions a shower generically but explicitly excludes roll-in and transfer showers. The property lists hearing-accessible rooms or kits more broadly.",
+          "sources": [
+            "S01",
+            "S03",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Are the general fields shared descriptions? Which fixtures, approach dimensions, seating and hearing supports apply to each unit?"
+      ],
+      "rating": "partial",
+      "reason": "The same general word can occur in materially different rooms. For comparison, use the explicit accessible layout and surface any inconsistent wording for hotel verification. A hotel-level kit listing cannot establish a particular room’s alerting arrangements. Floor area gives no bedside clearance.",
+      "nextEvidence": "Ask the property to reconcile each room code against a dated layout sheet and representative measurements. Compare the labelled category, allocated room and setup. Test combined needs independently and let the guest assess fit."
+    },
+    {
+      "dimension": "dining",
+      "question": "Does an offer with Club access provide food at the hour a guest needs it?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S05",
+        "S06"
+      ],
+      "observations": [
+        {
+          "text": "The king tub result includes Club access. The overview describes round-the-clock lounge access. The dining page gives morning Club hours beginning at 5:30 am, &More To Go from 5 am and mobile dining from 6 am to 1 am. The latter uses an in-room QR code.",
+          "sources": [
+            "S01",
+            "S05",
+            "S06"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a guest order and collect food within that short interval, including without a smartphone, and is an accessible seating route available?"
+      ],
+      "rating": "partial",
+      "reason": "Consider an illustrative 5:15 am departure from the lobby. The takeaway counter has a published opening before departure. The listed Club breakfast and mobile service start later. A room upgrade with lounge access does not solve the breakfast timing or the shower mismatch.",
+      "nextEvidence": "Verify date-specific service with the property, distinguish door access from staffed food service, time collection with luggage and test an alternative to scanning the code. Check dietary needs separately."
+    },
+    {
+      "dimension": "departure",
+      "question": "Can an early traveller plan a Terminal 1 departure after an overnight stay at Terminal 3?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "Hotel checkout is ordinarily noon. Pearson describes 24-hour Terminal Link operation, an elevator from the hotel lobby to the platform and a two-to-eight-minute interstation travel range. The published timetable gives four-minute intervals between 3:30 and 8 am.",
+          "sources": [
+            "S01",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How long is the route with the guest’s equipment and where is any onward assistance due to begin?"
+      ],
+      "rating": "partial",
+      "reason": "At 5:15 am the interval is a scheduling input. It excludes packing, the room-to-lift route, waiting for space, alighting and reaching an airline meeting point. A room reassignment can change the first part of that journey.",
+      "nextEvidence": "Record room exit, platform arrival, boarding, station exit and arrival at a confirmed meeting point. Verify lift and rail status on the day. Agree a contingency with the relevant operator before treating a transfer as feasible."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "What can the traveller judge about light, sound and independent control?",
+      "scopeChange": "None",
+      "sources": [
+        "S02",
+        "S03",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The room page promotes soundproofing, layered lighting and a height-adjustable work surface. The two-queen detail lists individual climate control. The two inspected accessibility panels each exclude hearing-accessible rooms in those categories.",
+          "sources": [
+            "S02",
+            "S03",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Are light controls, curtains and thermostat reachable from the guest’s position? What assistance or alert equipment is actually supplied?"
+      ],
+      "rating": "partial",
+      "reason": "An airport view can be appealing while light exclusion or reachable controls matter more for rest. Marketing about quietness supplies no measured sound level. The hearing feature exclusions warrant a separate conversation about any needed alert arrangements.",
+      "nextEvidence": "Ask consenting participants to operate controls using their usual setup. Record reach, perceived comfort and time-specific noise readings without recording conversations. Have authorised staff verify any requested equipment separately."
+    },
+    {
+      "dimension": "photography",
+      "question": "Can a traveller verify a roll-in entry from the photographs associated with the selected category?",
+      "scopeChange": "Only the visible frames were assessed. Full gallery and physical layout correspondence remain open",
+      "sources": [
+        "S03",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "In the two-queen gallery the inspected bathroom crop showed folded towels, a counter, wall finishes and lighting near the mirror. It did not establish the shower entry. In the dated king panel, the captured view after choosing the third gallery control still showed a bedroom with a bed, window, chair and table. No accessible tub geometry was verified.",
+          "sources": [
+            "S03",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Is a full entrance view available elsewhere, and can someone using text alone distinguish the layouts and clearances?"
+      ],
+      "rating": "partial",
+      "reason": "A polished vanity image can communicate finish while leaving the threshold outside the frame. Neither a gallery label nor a bedroom view supplies the missing measurement. These observations concern the captured frames only.",
+      "nextEvidence": "Request representative photos from the doorway, shower approach, seat, controls and bedside. Pair them with measured dimensions and a room code. Test identifying each layout with and without images, including on mobile."
+    },
+    {
+      "dimension": "story",
+      "question": "Can someone explain what they would receive before selecting the next rate?",
+      "scopeChange": "None",
+      "sources": [
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "The original detail named a two-queen roll-in shower. The dated accessible result described one king, Club access and a tub. Marriott’s help explains that adding accessibility preferences to a standard room later follows a different commitment route.",
+          "sources": [
+            "S03",
+            "S04",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which words cause guests to assume a match, and can they explain what a later request would secure?"
+      ],
+      "rating": "partial",
+      "reason": "Illustrative scenario. Two travellers plan an overnight stop. One needs a roll-in shower and they want separate beds. One reads the match heading and starts comparing prices. The other opens the detailed features and asks, “Where did the shower go?” They need to see both changes together before they decide. The real search used one adult. This pair is fictional.",
+      "nextEvidence": "Present the journey without prompts, then ask guests to describe the beds, bathroom and guarantee in their own words. Compare with a version showing changed features beside the rate. Separate deliberate compromises from misunderstandings."
+    }
+  ]
+}

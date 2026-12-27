@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 58,
-    "institutionName": "Grand Hyatt DFW",
-    "slug": "grand-hyatt-dfw",
+    "caseNumber": 59,
+    "institutionName": "Sheraton Gateway Hotel in Toronto International Airport",
+    "slug": "sheraton-gateway-hotel-in-toronto-international-airport",
     "institutionType": "Luxury airport hotel",
     "sector": "airport-hospitality",
-    "canonicalPath": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/",
+    "canonicalPath": "khds/research/institutions/airport-hospitality/sheraton-gateway-hotel-in-toronto-international-airport/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 59,
+  "expectedNextCase": 60,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-58-grand-hyatt-dfw/publication.json",
+    "journalPath": "khds/staging/case-59-sheraton-gateway-hotel-in-toronto-international-airport/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-12-26T15:00:00.148Z",
-    "contentDigest": "d45c1cd424a1be50021359482ce4916147f970a875439d9c41f40f5949d43ae6",
+    "approvedAt": "2026-12-27T14:30:17.190Z",
+    "contentDigest": "ef851b55bee7055e18eda02a1e6ceaacc4f5c9e468d44da2a8bf9767da9fad69",
     "controlChanges": []
   },
   "historyReconciliation": {

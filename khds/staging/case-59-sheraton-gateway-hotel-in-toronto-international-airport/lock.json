@@ -1,0 +1,27 @@
+{
+  "caseNumber": 59,
+  "institutionName": "Sheraton Gateway Hotel in Toronto International Airport",
+  "slug": "sheraton-gateway-hotel-in-toronto-international-airport",
+  "institutionType": "Luxury airport hotel",
+  "sector": "airport-hospitality",
+  "canonicalPath": "khds/research/institutions/airport-hospitality/sheraton-gateway-hotel-in-toronto-international-airport/",
+  "stagingPath": "khds/staging/case-59-sheraton-gateway-hotel-in-toronto-international-airport",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-27T14:28:49.226Z",
+  "baseCommit": "aca479755f8813843bbdc55686a3c5dc71df1edb"
+}
