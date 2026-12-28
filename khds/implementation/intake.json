@@ -94,9 +94,46 @@
         "IMP-007",
         "IMP-011",
         "IMP-013",
-        "IMP-014"
+        "IMP-014",
+        "IMP-016"
       ],
       "rationale": "General availability is not a suitable offer; separate room and onward arrangements. Operational outcomes remain unmeasured."
+    },
+    {
+      "key": "case:57",
+      "source": "khds/research/institutions/airport-hospitality/premier-inn-london-heathrow-airport-terminal-4/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-016"
+      ],
+      "rationale": "Two possible bathrooms in a tier motivate showing the actual layout before booking. Fictional test only. Operational impact remains unmeasured."
+    },
+    {
+      "key": "case:58",
+      "source": "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-016"
+      ],
+      "rationale": "After a date edit a narrower shower filter disappeared. Retain choices and recalculate the offer. Fictional test only. Operational impact remains unmeasured."
+    },
+    {
+      "key": "case:59",
+      "source": "khds/research/institutions/airport-hospitality/sheraton-gateway-hotel-in-toronto-international-airport/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-016"
+      ],
+      "rationale": "Catalogue and search choices can differ. Compare the guest request against each offer separately from confirmation. Fictional test only. Operational impact remains unmeasured."
+    },
+    {
+      "key": "case:60",
+      "source": "khds/research/institutions/airport-hospitality/scandic-oslo-airport/knowledge-extraction.md",
+      "decision": "mapped",
+      "itemIds": [
+        "IMP-016"
+      ],
+      "rationale": "An 80 cm minimum leaves a 90 cm requirement open. Offer a precise question for the property. Fictional test only. Operational impact remains unmeasured."
     },
     {
       "key": "legacy:ankole",

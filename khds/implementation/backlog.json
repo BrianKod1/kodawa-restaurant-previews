@@ -570,6 +570,39 @@
       "validation": [
         "Source regression audit on pinned branch mirror: 27 routes, 40 existing source findings, 0 new findings; focused static navigation test added. Local Chromium executable not available; CI render and human review of new backstory required."
       ]
+    },
+    {
+      "id": "IMP-016",
+      "title": "Compare AVENLO Stay layouts and prepare a concierge enquiry",
+      "priority": "P0",
+      "status": "review",
+      "targets": [
+        "khds-builds/avenlo-house/index.html"
+      ],
+      "evidenceRefs": [
+        "khds/research/institutions/airport-hospitality/hilton-frankfurt-airport/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/premier-inn-london-heathrow-airport-terminal-4/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/grand-hyatt-dfw/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/sheraton-gateway-hotel-in-toronto-international-airport/knowledge-extraction.md",
+        "khds/research/institutions/airport-hospitality/scandic-oslo-airport/knowledge-extraction.md"
+      ],
+      "finding": "At 9bc30df even a reversed stay returned three room types. A visit to Dine reset Suite to Best available.",
+      "transferHypothesis": "Showing the original request next to fixture differences and unresolved measurements may help guests recognise when to ask the rooms team.",
+      "acceptanceCriteria": [
+        "Reject invalid dates and exclude layouts unavailable for the full stay or party.",
+        "Preserve choices across services. Separate exact, uncertain and different offers.",
+        "Review and edit a local enquiry. No booking, delivery or staff confirmation."
+      ],
+      "metric": {
+        "measure": "Share of unresolved scenarios correctly identified before booking in a future usability trial",
+        "status": "unmeasured"
+      },
+      "effort": "medium",
+      "owner": "Kodawa Labs",
+      "reviewer": "Brian Kodawa",
+      "validation": [
+        "Run node scripts/avenlo-stay-check.mjs with Chromium. Five widths passed locally. See the Stay pilot in khds-builds/avenlo-house/research-provenance.md for scenarios and limitations."
+      ]
     }
   ]
 }

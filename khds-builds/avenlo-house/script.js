@@ -46,55 +46,44 @@ const bookingFlows = {
     label: "Stay",
     html: `
       <h3>Find your room</h3>
-
-      <p>
-        Hotel availability is handled independently from restaurant,
-        event and membership capacity.
-      </p>
-
-      <div class="stage-grid">
-        <label>
-          <span>Arrival</span>
-          <input type="date" id="stayArrival">
-        </label>
-
-        <label>
-          <span>Departure</span>
-          <input type="date" id="stayDeparture">
-        </label>
-
-        <label>
-          <span>Guests</span>
-          <select id="stayGuests">
-            <option value="1">1 guest</option>
-            <option value="2" selected>2 guests</option>
-            <option value="3">3 guests</option>
-            <option value="4">4 guests</option>
-          </select>
-        </label>
-
-        <label>
-          <span>Room preference</span>
-          <select id="stayRoom">
-            <option>Best available</option>
-            <option>King</option>
-            <option>Corner King</option>
-            <option>Suite</option>
-          </select>
-        </label>
-      </div>
-
-      <button
-        class="stage-action"
-        data-stage-action="stay"
-      >
-        Check direct availability
-      </button>
-
-      <div class="stage-result" data-stage-result></div>
+      <p>Explore a fictional stay of up to 30 nights. Nothing is reserved or sent.</p>
+      <form id="stayForm" novalidate autocomplete="off">
+        <div class="stage-grid">
+          <label><span>Arrival</span><input required aria-describedby="stayError" type="date" id="stayArrival"></label>
+          <label><span>Departure</span><input required aria-describedby="stayError" type="date" id="stayDeparture"></label>
+          <label><span>Guests</span>
+            <select id="stayGuests">
+              <option value="1">1 guest</option><option value="2" selected>2 guests</option>
+              <option value="3">3 guests</option><option value="4">4 guests</option>
+            </select>
+          </label>
+          <label><span>Room type</span>
+            <select id="stayRoom"><option value="">Any room</option><option>King</option>
+              <option>Corner King</option><option>Suite</option></select>
+          </label>
+          <label><span>Beds</span>
+            <select id="stayBeds"><option value="">Either setup</option>
+              <option>One king</option><option>Two queens</option></select>
+          </label>
+          <label><span>Bathroom</span>
+            <select id="stayBath"><option value="">Either layout</option>
+              <option>Roll-in shower</option><option>Bathtub</option></select>
+          </label>
+          <label><span>Left of bed, lying down</span>
+            <select id="staySpace"><option value="0">No minimum</option>
+              <option value="80">At least 80 cm</option><option value="90">At least 90 cm</option>
+              <option value="100">At least 100 cm</option></select>
+          </label>
+        </div>
+        <p class="stay-hint">We check every choice together. You decide whether a layout works for you.</p>
+        <button class="stage-action" type="submit">Compare rooms</button>
+        <button class="stay-link" type="reset">Start over</button>
+        <p id="stayError" role="alert"></p>
+      </form>
+      <div id="staySummary" role="status" tabindex="-1"></div>
+      <div id="stayResults"></div>
     `
   },
-
 
   dine: {
     label: "Dine",
@@ -276,7 +265,9 @@ const bookingFlows = {
 
 function openBookingPanel(type = null) {
   bookingPanel.classList.add("is-open");
-  bookingPanel.setAttribute("aria-hidden", "false");
+  bookingPanel.showModal();
+  bookingPanel.querySelector(".booking-close").focus();
+  bookingPanel.querySelector(".booking-drawer").scrollTop = 0;
   body.classList.add("booking-open");
 
   if (type) {
@@ -287,7 +278,8 @@ function openBookingPanel(type = null) {
 
 function closeBookingPanel() {
   bookingPanel.classList.remove("is-open");
-  bookingPanel.setAttribute("aria-hidden", "true");
+  bookingPanel.close();
+  if (brief.hidden && document.activeElement === body) openBookingButtons[0].focus();
   body.classList.remove("booking-open");
 
   bookingTypeButtons.forEach((button) => {
@@ -306,9 +298,15 @@ function selectBookingType(type) {
   bookingTypeButtons.forEach((button) => {
     const active = button.dataset.bookingType === type;
     button.classList.toggle("is-active", active);
+    button.setAttribute("aria-pressed", String(active));
   });
 
-  bookingStage.innerHTML = flow.html;
+  // Preserve the actual controls and results across service changes.
+  if (type === "stay") {
+    bookingStage.replaceChildren(stayView);
+  } else {
+    bookingStage.innerHTML = flow.html;
+  }
 }
 
 
@@ -358,10 +356,9 @@ closeBookingButtons.forEach((button) => {
 });
 
 
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && bookingPanel.classList.contains("is-open")) {
-    closeBookingPanel();
-  }
+bookingPanel.addEventListener("cancel", (event) => {
+  event.preventDefault();
+  closeBookingPanel();
 });
 
 
@@ -385,28 +382,6 @@ bookingStage.addEventListener("click", (event) => {
   if (!result) {
     return;
   }
-
-  if (type === "stay") {
-    result.innerHTML = `
-      <div class="result-card">
-        <span class="result-label">Direct availability demo</span>
-
-        <strong>3 room types available</strong>
-
-        <p>
-          Booking directly would continue into live room inventory,
-          rate comparison and first-party guest capture.
-        </p>
-
-        <div class="result-meta">
-          <span>King / from $329</span>
-          <span>Corner King / from $389</span>
-          <span>Suite / from $515</span>
-        </div>
-      </div>
-    `;
-  }
-
 
   if (type === "dine") {
     const time = document.getElementById("dineTime")?.value || "19:00";
@@ -688,10 +663,17 @@ function findConciergeResponse(question) {
     return {
       type: "escalation",
       text:
-        "This needs human attention rather than an automated answer. I would connect you with the Avenlo team immediately and pass along the context you already provided so you do not need to start again."
+        "This demo cannot contact staff or emergency services. For urgent help, contact local emergency services or on-site staff directly."
     };
   }
 
+
+  if (/room comparison|wheelchair|accessible|accessibility|roll-in|shower|bathtub|bedside|clearance|room layout/.test(normalized)) {
+    return {
+      type: "rooms",
+      text: "Compare the bed, bathroom and clear space for your dates. A match uses example details only. The rooms team would need to confirm the actual layout."
+    };
+  }
 
   /* Known property knowledge */
 
@@ -737,10 +719,17 @@ if (conciergeForm) {
 
     window.setTimeout(() => {
       addMessage(answer.text, "ai");
+      if (answer.type === "rooms") {
+        const compare = document.createElement("button");
+        compare.className = "stay-link";
+        compare.textContent = "Compare rooms";
+        compare.addEventListener("click", () => openBookingPanel("stay"));
+        conciergeConversation.append(compare);
+        conciergeConversation.scrollTop = conciergeConversation.scrollHeight;
+      }
 
       if (
-        answer.type === "unknown" ||
-        answer.type === "escalation"
+        answer.type === "unknown"
       ) {
         const handoffMessage = document.createElement("div");
 
@@ -754,7 +743,7 @@ if (conciergeForm) {
             with the conversation attached.
           </p>
           <button type="button" data-demo-handoff>
-            Request assistance
+            Prepare demo request
           </button>
         `;
 
@@ -783,13 +772,13 @@ if (conciergeConversation) {
     }
 
     handoffButton.disabled = true;
-    handoffButton.textContent = "Request sent";
+    handoffButton.textContent = "Draft prepared";
 
     const confirmation = document.createElement("div");
 
     confirmation.className = "message message-ai";
     confirmation.textContent =
-      "Your request has been prepared for the guest-services team with the conversation context attached.";
+      "Demo draft ready. No request has been sent.";
 
     conciergeConversation.appendChild(confirmation);
 
@@ -808,28 +797,14 @@ function isoDateFromToday(daysFromToday) {
 
   date.setDate(date.getDate() + daysFromToday);
 
-  return date.toISOString().split("T")[0];
+  return new Date(date.getTime() - date.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 }
 
 
 document.addEventListener("click", () => {
   const todayPlusOne = isoDateFromToday(1);
-  const todayPlusTwo = isoDateFromToday(2);
-
-  const arrival = document.getElementById("stayArrival");
-  const departure = document.getElementById("stayDeparture");
   const dineDate = document.getElementById("dineDate");
   const eventDate = document.getElementById("eventDate");
-
-  if (arrival && !arrival.value) {
-    arrival.min = isoDateFromToday(0);
-    arrival.value = todayPlusOne;
-  }
-
-  if (departure && !departure.value) {
-    departure.min = todayPlusOne;
-    departure.value = todayPlusTwo;
-  }
 
   if (dineDate && !dineDate.value) {
     dineDate.min = isoDateFromToday(0);
@@ -849,3 +824,179 @@ document.addEventListener("click", () => {
 console.info(
   "Avenlo House — KHDS synthesis build 02 / Kodawa Labs"
 );
+
+/* Stay comparison · KHDS 56–60. Fixtures only, held in this page. */
+const stayView = document.createElement("div");
+stayView.innerHTML = bookingFlows.stay.html;
+const stay = id => stayView.querySelector("#stay" + id);
+const brief = document.getElementById("roomBrief");
+const draft = document.getElementById("briefText");
+const draftStatus = document.getElementById("briefStatus");
+const DAY = 86400000;
+
+// Only the Suite shower layout has simulated blackout nights.
+const layouts = [
+  { room: "King", beds: "One king", bath: "Bathtub", cm: 85, capacity: 2, rate: 329 },
+  { room: "Corner King", beds: "One king", bath: "Roll-in shower", cm: 80, minimum: true, capacity: 2, rate: 389 },
+  { room: "Suite", beds: "Two queens", bath: "Roll-in shower", cm: 95, capacity: 4, rate: 515, unavailableDay: 6 },
+  { room: "Suite", beds: "Two queens", bath: "Bathtub", cm: 100, capacity: 4, rate: 515 }
+];
+
+function compareLayout(layout, request) {
+  const differences = [];
+  for (const key of ["room", "beds", "bath"]) {
+    if (request[key] && request[key] !== layout[key]) {
+      differences.push(request[key] + " requested");
+    }
+  }
+  const short = request.space > layout.cm;
+  const uncertain = short && layout.minimum;
+  if (short && !uncertain) differences.push((request.space - layout.cm) + " cm short on the left");
+  const rank = differences.length ? 2 : uncertain ? 1 : 0;
+  const status = ["Exact match", "Check with hotel", "Different offer"][rank];
+  if (uncertain) differences.push("Ask whether the left side has " + request.space + " cm");
+  return { layout, status, rank, differences };
+}
+
+function clearBrief() {
+  brief.hidden = true;
+  draft.value = "";
+  draftStatus.textContent = "";
+  document.getElementById("briefContext").textContent = "";
+}
+
+function prepareBrief(offer, question) {
+  if (brief.hidden || brief.dataset.offer !== offer) {
+    draft.value = question;
+    draftStatus.textContent = "Editable demo. Changing stay details or choosing another room clears this draft.";
+  }
+  brief.dataset.offer = offer;
+  document.getElementById("briefContext").textContent = offer;
+  brief.hidden = false;
+  closeBookingPanel();
+  document.getElementById("briefTitle").focus({ preventScroll: true });
+  brief.scrollIntoView({ block: "center" });
+}
+
+draft.addEventListener("input", () => { draftStatus.textContent = "Edited locally. Nothing sent."; });
+document.getElementById("copyBrief").addEventListener("click", async () => {
+  if (!draft.value.trim()) {
+    draftStatus.textContent = "Enter a question to copy.";
+    draft.focus();
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(draft.value);
+    draftStatus.textContent = "Copied to your clipboard. Nothing sent.";
+  } catch {
+    draft.select();
+    draftStatus.textContent = "Use your device’s Copy command on the selected text.";
+  }
+});
+document.getElementById("discardBrief").addEventListener("click", () => {
+  clearBrief();
+  conciergeInput.focus();
+});
+document.getElementById("returnToStay").addEventListener("click", () => {
+  openBookingPanel("stay");
+  stay("Summary").focus();
+});
+
+function resetDates() {
+  stay("Arrival").min = isoDateFromToday(0);
+  stay("Arrival").defaultValue = isoDateFromToday(1);
+  stay("Departure").defaultValue = isoDateFromToday(2);
+}
+resetDates();
+
+function invalidateStay() {
+  clearBrief();
+  stay("Summary").textContent = "";
+  stay("Results").replaceChildren();
+  stay("Error").textContent = "";
+  for (const field of [stay("Arrival"), stay("Departure")]) field.removeAttribute("aria-invalid");
+}
+
+stay("Form").addEventListener("reset", () => {
+  invalidateStay();
+  resetDates();
+});
+stay("Form").addEventListener("input", () => {
+  const compared = Boolean(stay("Results").children.length);
+  invalidateStay();
+  if (compared) stay("Summary").textContent = "Choices changed. Compare again to check the new stay.";
+});
+
+function dateError(field, message) {
+  stay("Error").textContent = message;
+  field.setAttribute("aria-invalid", "true");
+  field.focus();
+}
+
+stay("Form").addEventListener("submit", event => {
+  event.preventDefault();
+  const arrival = stay("Arrival");
+  const departure = stay("Departure");
+  const nights = (departure.valueAsNumber - arrival.valueAsNumber) / DAY;
+  if (!arrival.value || arrival.valueAsNumber < Date.parse(isoDateFromToday(0))) {
+    invalidateStay();
+    return dateError(arrival, "Choose today or a later arrival.");
+  }
+  if (!departure.value || nights < 1 || nights > 30) {
+    invalidateStay();
+    return dateError(departure, "Choose a departure 1 to 30 nights after arrival.");
+  }
+
+  const request = {
+    room: stay("Room").value, beds: stay("Beds").value, bath: stay("Bath").value,
+    space: Number(stay("Space").value), guests: Number(stay("Guests").value)
+  };
+  const criteria = [request.room, request.beds, request.bath,
+    request.space && "at least " + request.space + " cm on the left when lying down"
+  ].filter(Boolean).join(", ") || "Any layout";
+  const format = new Intl.DateTimeFormat("en-CA", { dateStyle: "medium", timeZone: "UTC" });
+  const context = format.formatRange(arrival.valueAsDate, departure.valueAsDate) + " · " +
+    stay("Guests").selectedOptions[0].text + " · " + criteria;
+  const days = Array.from({ length: nights }, (_, i) =>
+    new Date(arrival.valueAsNumber + i * DAY).getUTCDay());
+  const offers = layouts
+    .filter(layout => layout.capacity >= request.guests && !days.includes(layout.unavailableDay))
+    .map(layout => compareLayout(layout, request))
+    .sort((a, b) => a.rank - b.rank);
+  const exact = offers.filter(offer => offer.rank === 0).length;
+  const summary = stay("Summary");
+  const count = document.createElement("strong");
+  count.textContent = exact + (exact === 1 ? " exact match" : " exact matches") +
+    " across " + offers.length + (offers.length === 1 ? " layout" : " layouts");
+  const details = document.createElement("p");
+  details.textContent = context;
+  const note = document.createElement("small");
+  note.textContent = "Sample rates in CAD per night. No hold or guarantee.";
+  summary.replaceChildren(count, details, note);
+  const results = stay("Results");
+  results.replaceChildren();
+  for (const { layout, status, differences, rank } of offers) {
+    const card = document.createElement("article");
+    card.className = "result-card room-offer rank-" + rank;
+    const offer = [layout.room, layout.beds, layout.bath,
+      (layout.minimum ? "At least " : "") + layout.cm + " cm on the left"].join(" · ");
+    // Only fixture data goes into markup. The editable draft stays in a textarea.
+    card.innerHTML = `
+      <span class="result-label">${status}</span>
+      <strong>${layout.room} · $${layout.rate}</strong>
+      <p>${layout.beds} · ${layout.bath}<br>
+        ${layout.minimum ? "At least " : ""}${layout.cm} cm left of bed · Sleeps ${layout.capacity}</p>
+      <p class="room-reason"></p>
+      <button type="button" class="stay-link">Review with concierge</button>`;
+    card.querySelector(".room-reason").textContent = differences.join(". ");
+    const button = card.querySelector("button");
+    button.setAttribute("aria-label", "Review with concierge · " + offer);
+    button.addEventListener("click", () => prepareBrief(offer,
+      "My stay request is " + context + ". The demo shows " + offer + " (" + status +
+      "). Can you " + (rank === 2 ? "find an alternative that meets my original choices" :
+      "verify this layout for the full stay") + " and explain which features you can guarantee in writing?"));
+    results.append(card);
+  }
+  summary.focus({ preventScroll: true });
+  summary.scrollIntoView({ block: "start" });
+});
