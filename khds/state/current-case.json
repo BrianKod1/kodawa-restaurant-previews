@@ -3,22 +3,22 @@
   "expectedBranch": "main",
   "workflowStatus": "idle",
   "latestCompletedCase": {
-    "caseNumber": 59,
-    "institutionName": "Sheraton Gateway Hotel in Toronto International Airport",
-    "slug": "sheraton-gateway-hotel-in-toronto-international-airport",
-    "institutionType": "Luxury airport hotel",
+    "caseNumber": 60,
+    "institutionName": "Scandic Oslo Airport",
+    "slug": "scandic-oslo-airport",
+    "institutionType": "Airport hotel",
     "sector": "airport-hospitality",
-    "canonicalPath": "khds/research/institutions/airport-hospitality/sheraton-gateway-hotel-in-toronto-international-airport/",
+    "canonicalPath": "khds/research/institutions/airport-hospitality/scandic-oslo-airport/",
     "dossierComplete": true,
     "administrativeReconciliation": true
   },
-  "expectedNextCase": 60,
+  "expectedNextCase": 61,
   "researchAuthorized": false,
   "authorization": null,
   "activeCase": null,
   "disagreements": [],
   "publication": {
-    "journalPath": "khds/staging/case-59-sheraton-gateway-hotel-in-toronto-international-airport/publication.json",
+    "journalPath": "khds/staging/case-60-scandic-oslo-airport/publication.json",
     "status": "promoted"
   },
   "reconciliationRecord": {
@@ -72,8 +72,8 @@
   },
   "reconciliationReview": {
     "approvedBy": "Brian Kodawa",
-    "approvedAt": "2026-12-27T14:30:17.190Z",
-    "contentDigest": "ef851b55bee7055e18eda02a1e6ceaacc4f5c9e468d44da2a8bf9767da9fad69",
+    "approvedAt": "2026-12-28T20:49:25.911Z",
+    "contentDigest": "96d4ebd9fddc7c4fc14507b62e07141c311b252eaf1d2bb4b6462bf104b3eef5",
     "controlChanges": []
   },
   "historyReconciliation": {

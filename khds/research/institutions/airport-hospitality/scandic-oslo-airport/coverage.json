@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "dimensions": [
+    {
+      "dimension": "discovery",
+      "question": "Can a visitor find physical details before choosing dates?",
+      "scopeChange": "None",
+      "sources": [
+        "S02",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "The property overview links from Amenities to accessibility information. The linked page lists 31 accessible rooms and specifies the mattress surface at 55 cm above the floor. The overview describes Standard as 15–17 m² and Superior Family as 19–24 m².",
+          "sources": [
+            "S02",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Would someone starting at a room card find the measurements before choosing a rate?"
+      ],
+      "rating": "partial",
+      "reason": "The link gives a guest a reference point for a transfer. Area alone cannot locate the free space beside a bed. The path was traceable through page links, while actual discoverability remains open.",
+      "nextEvidence": "Give first-time visitors a bed-height question on phone and desktop. Record their first click, whether they name both measurement endpoints and where they return to select dates."
+    },
+    {
+      "dimension": "reservation",
+      "question": "Can a guest identify which choices remain and what each promises?",
+      "scopeChange": "None",
+      "sources": [
+        "S03",
+        "S04",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "For one adult in one room on 28–29 December 2026, the desktop page initially showed five types. Special needs offered Accessible room and Allergy-friendly room. Applying Accessible room changed the count to three of five. Standard, Superior Family and Standard Family Four retained rates. Superior and Junior Suite remained visible with unavailable messages. The Standard dialog described a shower and twin beds subject to availability. Its text did not repeat the 55 cm mattress height or 80 cm clearance from the property page.",
+          "sources": [
+            "S03",
+            "S04",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does a selected rate carry an explicit commitment to a particular layout or particular features?"
+      ],
+      "rating": "partial",
+      "reason": "Guests can narrow the list without leaving the booking flow. Counting visible cards would overstate choice. The three results describe categories at one moment. They cannot establish the physical layout assigned to an individual reservation.",
+      "nextEvidence": "With a hotel-approved test booking, compare the selected accessible category, rate summary, confirmation and staff allocation fields. Repeat after a date change and capture any loss of the selection."
+    },
+    {
+      "dimension": "pre-arrival",
+      "question": "Can a guest prepare for the journey from the terminal with the same confidence as the room?",
+      "scopeChange": "None",
+      "sources": [
+        "S05",
+        "S06",
+        "S03"
+      ],
+      "observations": [
+        {
+          "text": "Scandic directs arrivals to the lower airport level and links to Vy. Vy places the stop below the arrivals hall and lists sales channels including the driver and hotel reception. The hotel rate page gives osloairport@scandichotels.com and +47 23 15 59 00 in Practical information.",
+          "sources": [
+            "S05",
+            "S06",
+            "S03"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which departure accepts the guest’s device and what advance arrangements apply?"
+      ],
+      "rating": "partial",
+      "reason": "A guest can locate a ticket source and a hotel contact. Boarding equipment for the intended bus and precise room configuration require answers from different teams.",
+      "nextEvidence": "Ask Vy for the exact service, boarding method, size limits and fallback for a changed vehicle. Separately request a measured room plan from the hotel. Keep each reply with its date and owner."
+    },
+    {
+      "dimension": "arrival",
+      "question": "Which parts of the route can be checked before arrival?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "Scandic gives 22.5 m from parking to entrance and lists a non-revolving entrance at least 80 cm wide. It describes a lower section of the desk, clear paths via reception and at least one lift with an 80 cm opening. The shuttle information identifies the airport pickup level.",
+          "sources": [
+            "S01",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "How far is the actual drop-off from the entrance and can a guest turn inside the relevant lift?"
+      ],
+      "rating": "partial",
+      "reason": "The parking distance has a specific origin. Substituting it for the hotel bus drop-off distance could mislead someone planning walking effort. An opening width also leaves lift depth unresolved.",
+      "nextEvidence": "Map the bus unloading point, curb transitions, resting places and lift interior on the route to an identified room. Check the return route independently."
+    },
+    {
+      "dimension": "stay",
+      "question": "Can the guest establish transfer side, bed height and shower entry independently?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "Scandic publishes a 55 cm floor-to-mattress height, adjustable leg and back sections, at least 80 cm of free space around the bed and an open room door at least 80 cm wide. It lists level bathroom and shower entries, a glass shower wall and a bathroom doorway at least 80 cm wide. A shower stool is described as available across the chain. The filtered Standard details describe a shower.",
+          "sources": [
+            "S01",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "What clearance remains on each side in the actual bed configuration, and how is the stool obtained?"
+      ],
+      "rating": "partial",
+      "reason": "Each measure answers a different question. Adjusting the backrest gives no vertical travel range. A guest needing 90 cm on the left still lacks a side-specific measurement. The stated minimum could be exceeded. A level shower entry leaves the opening beside the glass unknown.",
+      "nextEvidence": "Measure both bedside approaches with furniture in position. Identify left and right from the guest lying on the bed. Record shower opening, seat provision and any change with a second bed prepared."
+    },
+    {
+      "dimension": "dining",
+      "question": "Can a guest leaving before dawn judge whether breakfast works?",
+      "scopeChange": "None",
+      "sources": [
+        "S02",
+        "S01",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "Scandic lists Earlybird daily from 04:00 to 06:30. Regular breakfast begins at 06:30 weekdays and 07:00 weekends. The accessibility page gives a maximum buffet height of 90 cm. The filtered Standard offer described breakfast as an optional addition at the next step.",
+          "sources": [
+            "S02",
+            "S01",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Does Earlybird use the same buffet, and what is available at 06:45 on Saturday?"
+      ],
+      "rating": "partial",
+      "reason": "A guest leaving at 05:00 has an advertised service window. Its counter arrangement and the purchased meal entitlement need separate checks. The weekend schedules leave 06:30–07:00 unspecified.",
+      "nextEvidence": "Compare a weekend service plan and the rate inclusion text. Check reach to food, utensils and drinks at the early setup, and identify who can help during a changeover."
+    },
+    {
+      "dimension": "departure",
+      "question": "Can a guest coordinate a wake-up device and onward transport?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S06",
+        "S05"
+      ],
+      "observations": [
+        {
+          "text": "Scandic lists a vibrating wake-up and fire alarm device for loan at reception as a chain provision. Vy includes hotel reception among ticket outlets. The hotel shuttle page describes pickup at the airport.",
+          "sources": [
+            "S01",
+            "S06",
+            "S05"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a guest return borrowed equipment and reach an accessible departure at the required hour?"
+      ],
+      "rating": "partial",
+      "reason": "The desk is a useful place to ask two questions the evening before a flight. The information reviewed does not establish a device reservation, its return procedure or the first suitable outbound bus.",
+      "nextEvidence": "Check the overnight desk procedure and a date-specific outbound timetable. Walk the sequence with a test device and record waiting time and an alternative if the planned bus cannot be used."
+    },
+    {
+      "dimension": "atmosphere",
+      "question": "What can someone anticipate about navigation and communication?",
+      "scopeChange": "None",
+      "sources": [
+        "S01",
+        "S07"
+      ],
+      "observations": [
+        {
+          "text": "The property describes tactile Braille lift controls and spoken floor and direction cues. It lists a reception hearing loop and nearby seating under chain provisions. Scandic describes its wider design approach as incorporating adaptations into ordinary rooms.",
+          "sources": [
+            "S01",
+            "S07"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a visitor identify the loop and hear lift announcements during a group arrival?"
+      ],
+      "rating": "partial",
+      "reason": "The descriptions give a visitor choices about which cues to seek. Neither their reliability in a busy lobby nor the guest’s sense of privacy can be read from this list.",
+      "nextEvidence": "Observe a quiet period and a busy arrival with consenting participants. Record missed cues, whether staff assistance was requested and whether guests could discuss room arrangements privately."
+    },
+    {
+      "dimension": "photography",
+      "question": "Can photographs establish the configuration attached to the filtered result?",
+      "scopeChange": "None",
+      "sources": [
+        "S02",
+        "S04",
+        "S01"
+      ],
+      "observations": [
+        {
+          "text": "The overview labels an image as a Standard room. The filtered dialog retains a Standard gallery control and a room image label. The dimensions appear in the separate access information. Only labels and text were verified. A browser screenshot attempt timed out.",
+          "sources": [
+            "S02",
+            "S04",
+            "S01"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Which photographs correspond to an accessible Standard layout and which show other variants?"
+      ],
+      "rating": "partial",
+      "reason": "The category label cannot identify the measured example. No assessment of picture composition, transfer clearances or gallery completeness follows from this inspection.",
+      "nextEvidence": "Inspect the complete gallery visually and obtain a property-confirmed layout key. Pair views from the entrance, both bed sides and shower opening with a dimensioned plan and equivalent text. Test whether readers can identify the pictured variant."
+    },
+    {
+      "dimension": "story",
+      "question": "How does the promise of inclusive design translate into a decision before payment?",
+      "scopeChange": "None",
+      "sources": [
+        "S07",
+        "S01",
+        "S03",
+        "S04"
+      ],
+      "observations": [
+        {
+          "text": "Scandic describes a checklist exceeding 100 points developed with input from organisations, guests and staff. Its Oslo Airport page publishes clearance figures. The booking interface lets visitors narrow results and inspect a named category.",
+          "sources": [
+            "S07",
+            "S01",
+            "S03",
+            "S04"
+          ]
+        }
+      ],
+      "unanswered": [
+        "Can a guest distinguish what they have learned from what the property still needs to confirm?"
+      ],
+      "rating": "partial",
+      "reason": "Consider a hypothetical traveller who needs 90 cm on the left. They can find the 80 cm minimum and shortlist Standard. Their next useful step is to ask for the exact left-side space on their dates. Treating the minimum as an exact value could wrongly eliminate a usable room. Treating a filter match as a guarantee could lead to a poor choice.",
+      "nextEvidence": "Compare the existing information sequence with a card showing the measurement, layout scope and a prepared enquiry. Ask participants to explain their decision before they select a rate. This scenario describes no actual guest."
+    }
+  ]
+}

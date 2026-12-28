@@ -1,0 +1,27 @@
+{
+  "caseNumber": 60,
+  "institutionName": "Scandic Oslo Airport",
+  "slug": "scandic-oslo-airport",
+  "institutionType": "Airport hotel",
+  "sector": "airport-hospitality",
+  "canonicalPath": "khds/research/institutions/airport-hospitality/scandic-oslo-airport/",
+  "stagingPath": "khds/staging/case-60-scandic-oslo-airport",
+  "trackingChanges": [],
+  "requiredFiles": [
+    "README.md",
+    "discovery.md",
+    "reservation.md",
+    "pre-arrival.md",
+    "arrival.md",
+    "stay.md",
+    "dining.md",
+    "departure.md",
+    "atmosphere.md",
+    "photography.md",
+    "story.md",
+    "knowledge-extraction.md"
+  ],
+  "evidenceCoverageVersion": 1,
+  "lockedAt": "2026-12-28T19:52:57.496Z",
+  "baseCommit": "71b29ae3a9dd86a948a83c3c1f1621e26101f990"
+}

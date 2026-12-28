@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "url": "https://www.scandichotels.com/en/hotels/scandic-oslo-airport/special-needs",
+      "sections": "Scandic Oslo Airport · Entrance, Disability rooms and bathroom, Public areas, Parking",
+      "accessDate": "2026-12-28",
+      "sourceDate": "Undated",
+      "method": "Read official English HTML through the property accessibility link. Retained chain annotations separately from individual property figures.",
+      "access": "inspected"
+    },
+    {
+      "id": "S02",
+      "url": "https://www.scandichotels.com/en/hotels/scandic-oslo-airport",
+      "sections": "Hotel overview · Rooms, Amenities, Standard, Superior Family, Restaurant & Bar opening hours, Activities",
+      "accessDate": "2026-12-28",
+      "sourceDate": "Undated",
+      "method": "Read official English page sections including room metadata. Used the Rooms anchor on the overview after a separate /rooms address yielded no usable page. Image labels only.",
+      "access": "inspected"
+    },
+    {
+      "id": "S03",
+      "url": "https://www.scandichotels.com/en/hotelreservation/select-rate?fromdate=2026-12-28&hotel=773&room%5B0%5D.adults=1&todate=2026-12-29",
+      "sections": "Scandic direct rates · Date controls, Practical information, room count, Special needs list",
+      "accessDate": "2026-12-28",
+      "sourceDate": "Undated",
+      "method": "Followed Prices & availability from Standard. Checked public page text and rendered desktop results after loading, one room and one adult. No account or rate selection.",
+      "access": "inspected"
+    },
+    {
+      "id": "S04",
+      "url": "https://www.scandichotels.com/en/hotelreservation/select-rate?hotel=773&fromdate=2026-12-28&todate=2026-12-29&room%5B0%5D.adults=1&room%5B0%5D.packages=ACCE&bookingCodeFilter=Discounted",
+      "sections": "Filtered rates · Accessible room, five cards, Standard detail dialog and gallery label",
+      "accessDate": "2026-12-28",
+      "sourceDate": "Undated",
+      "method": "Desktop browser interaction at S03. Selected Accessible room under Special needs and applied. Waited for filter chip and revised count, read card states and opened Standard details. Final URL recorded. Screenshot timed out during earlier panel inspection. Used rendered text and control labels, no image conclusions.",
+      "access": "inspected"
+    },
+    {
+      "id": "S05",
+      "url": "https://www.scandichotels.com/en/hotels/scandic-oslo-airport/shuttle-bus",
+      "sections": "Hotel shuttle · Airport stop and ticket link",
+      "accessDate": "2026-12-28",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S06",
+      "url": "https://www.vybuss.com/airport-bus/shuttle/",
+      "sections": "Vy · Shuttle bus Oslo Airport, Price and purchase, Customer service",
+      "accessDate": "2026-12-28",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    },
+    {
+      "id": "S07",
+      "url": "https://www.scandichotels.com/en/about/accessibility",
+      "sections": "Scandic · Accessibility standard and Design for all discussion",
+      "accessDate": "2026-12-28",
+      "sourceDate": "Undated",
+      "method": "Direct reading of the identified sections on the official site.",
+      "access": "inspected"
+    }
+  ]
+}

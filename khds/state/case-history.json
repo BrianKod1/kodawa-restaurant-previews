@@ -433,6 +433,17 @@
       "dossierComplete": true,
       "administrativeReconciliation": true,
       "publicationJournal": "khds/staging/case-59-sheraton-gateway-hotel-in-toronto-international-airport/publication.json"
+    },
+    {
+      "caseNumber": 60,
+      "institutionName": "Scandic Oslo Airport",
+      "slug": "scandic-oslo-airport",
+      "institutionType": "Airport hotel",
+      "sector": "airport-hospitality",
+      "canonicalPath": "khds/research/institutions/airport-hospitality/scandic-oslo-airport/",
+      "dossierComplete": true,
+      "administrativeReconciliation": true,
+      "publicationJournal": "khds/staging/case-60-scandic-oslo-airport/publication.json"
     }
   ],
   "priorIdentities": [
