@@ -2323,3 +2323,93 @@ $patch = @'
   outline: 2px solid var(--white);
   outline-offset: 4px;
 }
+
+/* Keep the booking drawer in the native dialog focus boundary. */
+dialog.booking-panel {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--sans);
+}
+.booking-panel::backdrop { background: transparent; }
+.booking-backdrop { width: 100%; height: 100%; }
+.booking-drawer { overscroll-behavior: contain; padding-top: 12px; }
+.booking-close {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  width: 100%;
+  text-align: right;
+  box-shadow: 0 -14px 0 var(--ivory);
+  padding: 12px;
+  min-height: 44px;
+  background: var(--ivory);
+  color: var(--ink);
+  margin-bottom: 12px;
+  font-size: .72rem;
+}
+.booking-drawer h2 { max-width: none; font-size: clamp(2rem, 4vw, 3rem); }
+.booking-options { margin-top: 24px; grid-template-columns: repeat(2, minmax(0,1fr)); }
+.booking-options button { min-height: 80px; padding: 13px; }
+.booking-options small { opacity: 1; font-size: .72rem; }
+.booking-stage { margin-top: 20px; padding-top: 20px; color: var(--olive-dark); font-size: .9rem; }
+.stage-grid label, .stage-grid input, .stage-grid select { min-width: 0; }
+.stage-grid label > span { font-size: .68rem; color: var(--olive-dark); }
+.stage-grid input, .stage-grid select { font-size: 1rem; }
+.booking-stage .stage-action { font-size: .72rem; margin-right: 12px; }
+.stay-hint, #stayError { margin-top: 14px; }
+#stayError { color: #822f1b; }
+.stay-link, #roomBrief button {
+  cursor: pointer;
+  background: transparent;
+  color: var(--olive-dark);
+  min-height: 44px;
+  border: 0;
+  font: 600 .88rem var(--ui);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#staySummary { scroll-margin-top: 6px; }
+#staySummary strong { display: block; font: 500 1.55rem var(--serif); margin-bottom: 6px; }
+#staySummary small { display: block; font-size: .8rem; margin-top: 6px; }
+.booking-drawer { scroll-padding-top: 54px; }
+.room-offer .room-reason:empty { display: none; }
+#staySummary:not(:empty) { padding: 16px 4px; }
+.room-offer { margin: 12px 0; background: var(--white); border-color: var(--olive-dark); }
+.room-offer.rank-1 { border-color: var(--brass); }
+.room-offer.rank-2 { background: var(--paper); border-color: #835739; }
+.room-offer .result-label { font-size: .7rem; }
+.room-offer p, #roomBrief, .demo-note { font-size: .9rem; line-height: 1.55; color: var(--olive-dark); }
+.room-offer .room-reason { font-weight: 700; }
+.demo-note, #roomBrief { padding: 16px 24px; }
+#roomBrief { background: var(--paper); scroll-margin-top: 90px; }
+#roomBrief h3 { font: 500 1.7rem var(--serif); }
+#roomBrief label { display: block; margin-top: 12px; font-weight: bold; }
+#roomBrief textarea {
+  width: 100%; padding: 12px; resize: vertical; font: 1rem/1.5 var(--sans);
+  background: var(--white); color: var(--ink); border: 1px solid var(--olive);
+}
+#roomBrief button { margin-right: 12px; }
+.conversation { max-height: 470px; overflow-wrap: anywhere; }
+.conversation > * { flex-shrink: 0; }
+.concierge-demo, .concierge-form input { min-width: 0; }
+.booking-panel :focus-visible, .concierge-demo :focus-visible {
+  outline: 2px solid var(--espresso); outline-offset: 3px;
+}
+@media (max-width: 520px) {
+  .booking-drawer { padding-inline: 20px; }
+  .booking-options span { font-size: 1.22rem; }
+  .booking-options button { padding: 10px; }
+  .stage-grid { grid-template-columns: minmax(0,1fr); }
+  .concierge-form { padding-inline: 14px; }
+  .demo-note, #roomBrief { padding-inline: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .booking-drawer, .booking-backdrop, .booking-options button { transition: none; }
+}

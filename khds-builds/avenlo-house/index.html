@@ -198,12 +198,12 @@
         <ul class="feature-list">
           <li>Flexible arrival support</li>
           <li>Direct-booking benefits</li>
-          <li>Guest preference memory</li>
+          <li>Compare beds, bathrooms and bedside space</li>
           <li>AI-assisted pre-arrival planning</li>
         </ul>
 
         <button class="button button-dark" data-open-booking>
-          Check availability
+          Compare rooms
         </button>
       </div>
 
@@ -376,23 +376,32 @@
             <strong>Avenlo</strong>
           </div>
 
-          <small>Guest assistant</small>
+          <small>Concierge demo</small>
         </div>
 
-        <div class="conversation" id="conciergeConversation">
+        <div class="conversation" role="log" aria-label="Demo conversation" id="conciergeConversation">
 
           <div class="message message-user">
             My room is not ready yet. Where can I work?
           </div>
 
           <div class="message message-ai">
-            Your room is scheduled for 3:00 PM. I can arrange lounge access
-            while you wait. The member workspace requires separate access,
-            so I will not send you there without confirming eligibility.
+            Check-in starts at 3 pm. Ask the desk about lounge space while you wait. Member workspace access is separate.
           </div>
 
         </div>
 
+        <section id="roomBrief" hidden aria-labelledby="briefTitle">
+          <h3 id="briefTitle" tabindex="-1">Your room enquiry</h3>
+          <p id="briefContext"></p>
+          <label for="briefText">Question for the rooms team</label>
+          <textarea id="briefText" rows="5" autocomplete="off"></textarea>
+          <p id="briefStatus" role="status"></p>
+          <button id="copyBrief" type="button">Copy enquiry</button>
+          <button id="returnToStay" type="button">Back to rooms</button>
+          <button id="discardBrief" type="button">Discard draft</button>
+        </section>
+        <p class="demo-note">Fictional stay · Nothing is sent. Use sample details only.</p>
         <form class="concierge-form" id="conciergeForm">
           <label class="sr-only" for="conciergeInput">
             Ask Avenlo
@@ -406,7 +415,7 @@
           >
 
           <button type="submit">
-            Send
+            Ask
           </button>
         </form>
 
@@ -418,7 +427,7 @@
     <section class="research-proof" id="research-proof">
 
       <div class="research-heading">
-        <p class="eyebrow">KHDS synthesis / Cases 21-30</p>
+        <p class="eyebrow">KHDS / Foundation 21–30 · Stay 56–60</p>
 
         <h2>
           The research is
@@ -557,10 +566,10 @@
   </footer>
 
 
-  <div class="booking-panel" id="bookingPanel" aria-hidden="true">
+  <dialog class="booking-panel" id="bookingPanel" aria-labelledby="bookingTitle">
 
     <button
-      class="booking-backdrop"
+      class="booking-backdrop" tabindex="-1"
       data-close-booking
       aria-label="Close booking panel"
     ></button>
@@ -573,7 +582,7 @@
 
       <p class="eyebrow">Book Avenlo directly</p>
 
-      <h2>Where should we start?</h2>
+      <h2 id="bookingTitle">Where should we start?</h2>
 
       <div class="booking-options">
 
@@ -608,7 +617,7 @@
 
     </div>
 
-  </div>
+  </dialog>
 
 
   <script src="script.js"></script>

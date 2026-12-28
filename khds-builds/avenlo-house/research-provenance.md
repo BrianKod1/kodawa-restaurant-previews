@@ -6,7 +6,20 @@ Avenlo House is a fictional hospitality technology prototype created by Kodawa L
 
 It is not a real property or commissioned client project. Its purpose is to demonstrate how KHDS hospitality research can be translated into guest-facing and operator-facing digital systems.
 
-The verified synthesis population for this build is Cases #21–30.
+The original synthesis covers Cases #21–30. The Stay comparison pilot draws on Cases #56–60.
+
+## Stay pilot · IMP-016
+
+At 9bc30df the same three room types appeared for reversed dates and choosing Dine then Stay reset Suite to Best available. The new comparison tests whether guests can distinguish an exact match from a different offer or a detail requiring staff verification. The five published extractions are linked in the [implementation backlog](../../khds/implementation/backlog.json).
+
+- #56 informed the distinction between hotel inventory and an offer that fits the entire stay.
+- #57 informed separate bathroom layouts within the Suite category.
+- #58 and #59 informed retaining selections across edits and showing the requested features separately from the offered configuration.
+- #60 informed the distinction between a minimum and a measured bedside clearance.
+
+All prices, capacities and dimensions are examples. A fictional Saturday restriction on the roll-in Suite makes date changes reproducible. Departure day is excluded. A four-person Friday stay with two queens and a roll-in shower has a match. Extend through Saturday night to see the bathtub alternative. For two people, Corner King has at least 80 cm on the left. Ask for 90 cm to prepare a question. A copy stays on the device clipboard until replaced. The page has no booking, payment or staff messaging integration.
+
+Run `node scripts/avenlo-stay-check.mjs` after installing the repository dependencies and Playwright Chromium. Set AVENLO_SHOTS to a folder to capture form, results, changed dates and concierge views. Local Chromium passed at 320, 390, 768, 1280 and 1440 pixels with external fonts blocked. Keyboard entry, Escape, invalid dates, service switching, alternative offers, uncertain space, draft editing and return were exercised. Human assistive technology, live inventory and commercial outcomes remain untested. Revert the pilot commit to remove this change.
 
 ## Research population
 
