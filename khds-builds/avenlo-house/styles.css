@@ -1089,7 +1089,7 @@ a {
 .concierge-header small {
   font-size: 0.65rem;
 
-  color: #878176;
+  color: var(--olive-dark);
 }
 
 .conversation {
